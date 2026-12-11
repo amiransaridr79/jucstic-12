@@ -1,0 +1,66 @@
+{
+ "duration": 3.46,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.75,
+  0.3
+ ],
+ "base_zoom": 1.5,
+ "push": 0.06,
+ "drift": [
+  0.0,
+  -0.006
+ ],
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
+ "dust": {
+  "count": 200,
+  "color": [
+   255,
+   214,
+   150
+  ],
+  "speed": [
+   0.008,
+   -0.008
+  ]
+ },
+ "sun": {
+  "screen": true,
+  "pos": [
+   0.55,
+   0.45
+  ],
+  "radius": 0.5,
+  "color": [
+   255,
+   180,
+   90
+  ],
+  "alpha": [
+   0.08,
+   0.26
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/lamps_twelve/filled/L0_sky.jpg",
+   "depth": 0.1
+  },
+  {
+   "file": "../../layers/lamps_twelve/filled/L1_far.png",
+   "depth": 0.3
+  },
+  {
+   "file": "../../layers/lamps_twelve/filled/L2_mid.png",
+   "depth": 0.6
+  },
+  {
+   "file": "../../layers/lamps_twelve/filled/L3_front.png",
+   "depth": 1.0
+  }
+ ]
+}

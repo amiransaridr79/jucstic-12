@@ -1,0 +1,58 @@
+{
+ "duration": 2.415,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.25,
+  0.46
+ ],
+ "base_zoom": 1.8675000000000002,
+ "push": -0.06750000000000002,
+ "drift": [
+  -0.01,
+  -0.006
+ ],
+ "grade": "format=gray,format=rgb24,colorchannelmixer=rr=1:gr=0.13:br=0.08,eq=contrast=1.2,noise=alls=7:allf=t+u,vignette=PI/4",
+ "dust": {
+  "count": 110,
+  "color": [
+   255,
+   230,
+   190
+  ],
+  "speed": [
+   0.005,
+   -0.004
+  ]
+ },
+ "sun": {
+  "screen": true,
+  "pos": [
+   0.45,
+   0.35
+  ],
+  "radius": 0.55,
+  "color": [
+   255,
+   205,
+   140
+  ],
+  "alpha": [
+   0.05,
+   0.14
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/meeting4/filled/L0_sky.jpg",
+   "depth": 0.1
+  },
+  {
+   "file": "../../layers/meeting4/filled/L2_mid.png",
+   "depth": 0.6
+  }
+ ]
+}

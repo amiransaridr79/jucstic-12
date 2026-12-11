@@ -1,0 +1,22 @@
+{
+  "series_title": "دادگستر جهان",
+  "video": {"width": 1080, "height": 1920, "fps": 30, "pad_seconds": 0.45, "music_volume": 0.12},
+  "fonts": {
+    "vazir": "/usr/share/fonts/truetype/vazirmatn/Vazirmatn-{}.ttf",
+    "arabic": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf"
+  },
+  "speakers": {
+    "narrator": {"name": "راوی", "color": [120, 150, 200], "voice": "Charon",
+                 "direction": "با لحن راویِ مستندِ گرم، آرام و شمرده، فارسیِ محاوره‌ای و روان، با ریتمی کمی تندتر و پرانرژی"},
+    "hooshyar": {"name": "هوشیار", "color": [226, 186, 104], "voice": "Sadaltager",
+                 "direction": "با لحن استادی دانا، مطمئن و مهربان که با حوصله توضیح می‌دهد، فارسیِ محاوره‌ای و روان، با ریتمی کمی تندتر و پرانرژی"},
+    "mohandes": {"name": "مهندس", "color": [110, 190, 160], "voice": "Fenrir",
+                 "direction": "با لحن مردی جوان، کنجکاو و کمی تردیدآمیز که صادقانه می‌پرسد، فارسیِ محاوره‌ای و روان، با ریتمی کمی تندتر و پرانرژی"},
+    "doctor": {"name": "دکتر امامی", "color": [200, 130, 120], "voice": "Iapetus",
+               "direction": "با لحن مردی تحصیل‌کرده و جدی که پرسشی علمی طرح می‌کند، فارسیِ محاوره‌ای و روان، با ریتمی کمی تندتر و پرانرژی"},
+    "fahimi": {"name": "فهیمی", "color": [170, 140, 210], "voice": "Algenib",
+               "direction": "با لحن مردی محترم و منتقد که اشکالش را مؤدبانه می‌گوید، فارسیِ محاوره‌ای و روان، با ریتمی کمی تندتر و پرانرژی"}
+  },
+  "image_style": "Contemporary Persian miniature painting style with rich lapis-blue and gold-leaf illumination, soft painterly texture, cinematic lighting, vertical 9:16 composition. Absolutely no text, letters, calligraphy or watermark. Never depict the face of any prophet or imam; holy figures only as light. Scene: ",
+  "image_aspect": "9:16"
+}

@@ -1,0 +1,62 @@
+{
+ "medina_gathering": {
+  "exit": 0,
+  "files": 6,
+  "t": "done"
+ },
+ "companion_mosque": {
+  "exit": 7,
+  "files": 0,
+  "t": "18:10:16"
+ },
+ "desert_lone": {
+  "exit": 7,
+  "files": 0,
+  "t": "18:12:20"
+ },
+ "earth_dawn": {
+  "exit": 7,
+  "files": 0,
+  "t": "18:14:26"
+ },
+ "hadith_books": {
+  "exit": 7,
+  "files": 0,
+  "t": "18:16:42"
+ },
+ "manuscript_red": {
+  "exit": 7,
+  "files": 0,
+  "t": "18:20:16"
+ },
+ "medina_door": {
+  "exit": 7,
+  "files": 0,
+  "t": "18:22:33"
+ },
+ "radwa": {
+  "exit": 7,
+  "files": 0,
+  "t": "18:26:19"
+ },
+ "school_night": {
+  "exit": 7,
+  "files": 0,
+  "t": "18:30:16"
+ },
+ "lamps_twelve": {
+  "exit": 7,
+  "files": 0,
+  "t": "18:35:35"
+ },
+ "rope_light": {
+  "exit": 7,
+  "files": 0,
+  "t": "18:37:26"
+ },
+ "meeting4": {
+  "exit": 10,
+  "files": 0,
+  "t": "19:02:38"
+ }
+}

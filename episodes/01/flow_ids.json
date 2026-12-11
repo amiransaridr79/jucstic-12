@@ -1,0 +1,32 @@
+{
+ "desert_lone": {
+  "media_id": "7ec827e3-d996-4905-9272-4b0c40cafe21",
+  "saved": false,
+  "exit": 10
+ },
+ "school_night": {
+  "media_id": "ccc2ddea-9074-40cf-a398-d8dc31712e26",
+  "saved": false,
+  "exit": 10
+ },
+ "meeting4": {
+  "media_id": "54f4dac3-4cfc-4680-960b-ebd8c930fa39",
+  "saved": false,
+  "exit": 10
+ },
+ "radwa": {
+  "media_id": null,
+  "saved": false,
+  "exit": 7
+ },
+ "hadith_books": {
+  "media_id": "7b5cbbce-ae1a-40bc-b5fb-3db73b04ed34",
+  "saved": false,
+  "exit": 10
+ },
+ "companion_mosque": {
+  "media_id": "86dc400f-42c0-45a2-8f1a-4b276e7a6334",
+  "saved": false,
+  "exit": 10
+ }
+}

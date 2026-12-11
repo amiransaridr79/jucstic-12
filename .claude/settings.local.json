@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(fc-list)",
+      "mcp__gflow__gflow_auth_status",
+      "Bash(curl -s -o /dev/null -w \"%{http_code} %{time_total}\\\\n\" -m 20 https://labs.google/fx/tools/flow)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" -m 20 https://generativelanguage.googleapis.com/)",
+      "mcp__gflow__gflow_generate_image",
+      "Bash(ls -la ~ | grep -i gemini; find ~ -maxdepth 2 -newer /home/amir/code/jucstic-12/tools/render.py -name \"*gemini*\" 2>/dev/null | head)",
+      "Bash(python3 -)",
+      "Bash(python3 tools/images.py episodes/01 --only night)",
+      "Bash(python3 tools/render.py episodes/01 --scenes 1 --out /tmp/claude-1000/s/636619789799/scratchpad/t2.mp4)",
+      "Bash(umask 077)",
+      "Bash(python3 -c \"from PIL import Image; im=Image.open\\('episodes/01/images/night.png'\\); print\\(im.size\\)\")",
+      "Bash(timeout 280 python3 tools/tts.py episodes/01 --only 1)",
+      "Bash(python3 tools/tts.py episodes/01)",
+      "Bash(ffprobe -v error -show_entries format=duration -of csv=p=0 episodes/01/audio/01.wav)",
+      "Bash(ffmpeg -hide_banner -i episodes/01/audio/01.wav -af volumedetect -f null -)",
+      "mcp__gflow__gflow_get_credits"
+    ]
+  }
+}

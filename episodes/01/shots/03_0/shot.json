@@ -1,0 +1,66 @@
+{
+ "duration": 3.921,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.5,
+  0.3
+ ],
+ "base_zoom": 1.04,
+ "push": 0.05,
+ "drift": [
+  0.0,
+  -0.006
+ ],
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
+ "dust": {
+  "count": 300,
+  "color": [
+   255,
+   225,
+   190
+  ],
+  "speed": [
+   0.035,
+   -0.004
+  ]
+ },
+ "sun": {
+  "screen": true,
+  "pos": [
+   0.82,
+   0.13
+  ],
+  "radius": 0.55,
+  "color": [
+   215,
+   228,
+   255
+  ],
+  "alpha": [
+   0.1,
+   0.24
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/desert_lone/filled/L0_sky.jpg",
+   "depth": 0.1
+  },
+  {
+   "file": "../../layers/desert_lone/filled/L1_far.png",
+   "depth": 0.3
+  },
+  {
+   "file": "../../layers/desert_lone/filled/L2_mid.png",
+   "depth": 0.6
+  },
+  {
+   "file": "../../layers/desert_lone/filled/L3_front.png",
+   "depth": 1.0
+  }
+ ]
+}

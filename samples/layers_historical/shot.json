@@ -1,0 +1,18 @@
+{
+  "duration": 6,
+  "fps": 30,
+  "size": [1080, 1920],
+  "focal": [0.5, 0.54],
+  "base_zoom": 1.04,
+  "push": 0.07,
+  "drift": [0.0, -0.006],
+  "layers": [
+    {"file": "L0_sky.jpg", "depth": 0.1},
+    {"file": "L1_valley.png", "depth": 0.3, "fill_from": "../historical.jpg", "fill_below": 0.26},
+    {"file": "L2_wall.png", "depth": 0.6},
+    {"file": "L3_front.png", "depth": 1.0}
+  ],
+  "sun": {"screen": true, "pos": [0.88, 0.25], "radius": 0.75, "color": [255, 198, 125], "alpha": [0.12, 0.38]},
+  "dust": {"count": 220, "color": [255, 222, 178], "speed": [0.012, -0.005]},
+  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5"
+}

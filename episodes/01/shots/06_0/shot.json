@@ -1,0 +1,66 @@
+{
+ "duration": 5.19,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.55,
+  0.62
+ ],
+ "base_zoom": 2.0,
+ "push": 0.05,
+ "drift": [
+  0.0,
+  -0.006
+ ],
+ "grade": "colorbalance=rs=-0.05:bs=0.07:rm=-0.04:bm=0.05,eq=saturation=0.93,noise=alls=7:allf=t+u,vignette=PI/4.5",
+ "dust": {
+  "count": 160,
+  "color": [
+   255,
+   235,
+   190
+  ],
+  "speed": [
+   0.006,
+   -0.006
+  ]
+ },
+ "sun": {
+  "screen": true,
+  "pos": [
+   0.5,
+   0.33
+  ],
+  "radius": 0.6,
+  "color": [
+   255,
+   214,
+   150
+  ],
+  "alpha": [
+   0.05,
+   0.16
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/school_night/filled/L0_sky.jpg",
+   "depth": 0.1
+  },
+  {
+   "file": "../../layers/school_night/filled/L1_far.png",
+   "depth": 0.3
+  },
+  {
+   "file": "../../layers/school_night/filled/L2_mid.png",
+   "depth": 0.6
+  },
+  {
+   "file": "../../layers/school_night/filled/L3_front.png",
+   "depth": 1.0
+  }
+ ]
+}
