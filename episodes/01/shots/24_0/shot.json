@@ -1,5 +1,5 @@
 {
- "duration": 4.94,
+ "duration": 4.582,
  "fps": 30,
  "size": [
   1080,
@@ -7,60 +7,35 @@
  ],
  "focal": [
   0.5,
-  0.3
+  0.45
  ],
- "base_zoom": 1.2,
- "push": 0.06,
+ "base_zoom": 1.15,
+ "push": 0.05,
  "drift": [
   0.0,
   -0.006
  ],
  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
-  "count": 200,
+  "count": 230,
   "color": [
    255,
-   226,
-   180
+   222,
+   175
   ],
   "speed": [
-   0.014,
-   -0.008
-  ]
- },
- "sun": {
-  "screen": true,
-  "pos": [
-   0.3,
-   0.2
-  ],
-  "radius": 0.85,
-  "color": [
-   255,
-   205,
-   130
-  ],
-  "alpha": [
-   0.1,
-   0.34
+   0.012,
+   -0.006
   ]
  },
  "layers": [
   {
-   "file": "../../layers/earth_dawn/filled/L0_sky.jpg",
+   "file": "../../layers/lamp_flame/L0_sky.jpg",
    "depth": 0.1
   },
   {
-   "file": "../../layers/earth_dawn/filled/L1_far.png",
-   "depth": 0.3
-  },
-  {
-   "file": "../../layers/earth_dawn/filled/L2_mid.png",
+   "file": "../../layers/lamp_flame/L2_mid.png",
    "depth": 0.6
-  },
-  {
-   "file": "../../layers/earth_dawn/filled/L3_front.png",
-   "depth": 1.0
   }
  ]
 }

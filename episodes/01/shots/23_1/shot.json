@@ -1,0 +1,41 @@
+{
+ "duration": 2.945,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.5,
+  0.45
+ ],
+ "base_zoom": 1.04,
+ "push": 0.1,
+ "drift": [
+  0.0,
+  -0.006
+ ],
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
+ "dust": {
+  "count": 230,
+  "color": [
+   255,
+   222,
+   175
+  ],
+  "speed": [
+   0.012,
+   -0.006
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/lamp_flame/L0_sky.jpg",
+   "depth": 0.1
+  },
+  {
+   "file": "../../layers/lamp_flame/L2_mid.png",
+   "depth": 0.6
+  }
+ ]
+}

@@ -58,5 +58,35 @@
   "exit": 10,
   "files": 0,
   "t": "19:02:38"
+ },
+ "crowd_listening": {
+  "exit": 7,
+  "files": 0,
+  "t": "22:14:34"
+ },
+ "cu_doctor": {
+  "exit": 27,
+  "files": 0,
+  "t": "22:15:51"
+ },
+ "cu_fahimi": {
+  "exit": 1,
+  "files": 0,
+  "t": "22:16:24"
+ },
+ "cu_hooshyar": {
+  "exit": 7,
+  "files": 0,
+  "t": "22:18:42"
+ },
+ "cu_mohandes": {
+  "exit": 27,
+  "files": 0,
+  "t": "22:19:57"
+ },
+ "door_light": {
+  "exit": 27,
+  "files": 0,
+  "t": "22:21:16"
  }
 }

@@ -1,66 +1,41 @@
 {
- "duration": 4.635,
+ "duration": 3.406,
  "fps": 30,
  "size": [
   1080,
   1920
  ],
  "focal": [
-  0.45,
-  0.6599999999999999
+  0.5,
+  0.5
  ],
- "base_zoom": 1.112,
- "push": -0.07200000000000001,
+ "base_zoom": 1.04,
+ "push": 0.08,
  "drift": [
-  -0.01,
+  0.0,
   -0.006
  ],
  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
-  "count": 260,
+  "count": 230,
   "color": [
    255,
    222,
    175
   ],
   "speed": [
-   0.008,
-   -0.01
-  ]
- },
- "sun": {
-  "screen": true,
-  "pos": [
-   0.32,
-   0.5
-  ],
-  "radius": 0.5,
-  "color": [
-   255,
-   190,
-   110
-  ],
-  "alpha": [
-   0.06,
-   0.2
+   0.012,
+   -0.006
   ]
  },
  "layers": [
   {
-   "file": "../../layers/hadith_books/filled/L0_sky.jpg",
+   "file": "../../layers/library_hands/L0_sky.jpg",
    "depth": 0.1
   },
   {
-   "file": "../../layers/hadith_books/filled/L1_far.png",
-   "depth": 0.3
-  },
-  {
-   "file": "../../layers/hadith_books/filled/L2_mid.png",
+   "file": "../../layers/library_hands/L2_mid.png",
    "depth": 0.6
-  },
-  {
-   "file": "../../layers/hadith_books/filled/L3_front.png",
-   "depth": 1.0
   }
  ]
 }

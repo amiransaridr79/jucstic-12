@@ -1,18 +1,18 @@
 {
- "duration": 4.075,
+ "duration": 5.043,
  "fps": 30,
  "size": [
   1080,
   1920
  ],
  "focal": [
-  0.45,
-  0.51
+  0.5,
+  0.5
  ],
- "base_zoom": 1.103,
- "push": -0.06300000000000001,
+ "base_zoom": 1.04,
+ "push": 0.04,
  "drift": [
-  -0.01,
+  0.0,
   -0.006
  ],
  "grade": "colorbalance=rs=-0.05:bs=0.07:rm=-0.04:bm=0.05,eq=saturation=0.93,noise=alls=7:allf=t+u,vignette=PI/4.5",

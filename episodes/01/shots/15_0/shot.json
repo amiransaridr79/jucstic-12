@@ -1,5 +1,5 @@
 {
- "duration": 5.935,
+ "duration": 3.291,
  "fps": 30,
  "size": [
   1080,
@@ -7,60 +7,35 @@
  ],
  "focal": [
   0.5,
-  0.45
+  0.55
  ],
  "base_zoom": 1.04,
- "push": 0.08,
+ "push": 0.07,
  "drift": [
   0.0,
   -0.006
  ],
  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
-  "count": 320,
+  "count": 230,
   "color": [
    255,
-   235,
-   195
+   222,
+   175
   ],
   "speed": [
-   0.006,
-   -0.012
-  ]
- },
- "sun": {
-  "screen": true,
-  "pos": [
-   0.5,
-   0.22
-  ],
-  "radius": 0.7,
-  "color": [
-   255,
-   226,
-   170
-  ],
-  "alpha": [
-   0.12,
-   0.34
+   0.012,
+   -0.006
   ]
  },
  "layers": [
   {
-   "file": "../../layers/companion_mosque/filled/L0_sky.jpg",
+   "file": "../../layers/scrolls_cities/L0_sky.jpg",
    "depth": 0.1
   },
   {
-   "file": "../../layers/companion_mosque/filled/L1_far.png",
-   "depth": 0.3
-  },
-  {
-   "file": "../../layers/companion_mosque/filled/L2_mid.png",
+   "file": "../../layers/scrolls_cities/L2_mid.png",
    "depth": 0.6
-  },
-  {
-   "file": "../../layers/companion_mosque/filled/L3_front.png",
-   "depth": 1.0
   }
  ]
 }

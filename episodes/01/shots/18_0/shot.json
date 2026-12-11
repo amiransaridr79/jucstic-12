@@ -1,65 +1,65 @@
 {
- "duration": 3.84,
+ "duration": 5.505,
  "fps": 30,
  "size": [
   1080,
   1920
  ],
  "focal": [
-  0.3,
-  0.75
+  0.5,
+  0.45
  ],
- "base_zoom": 1.4,
- "push": 0.05,
+ "base_zoom": 1.04,
+ "push": 0.08,
  "drift": [
   0.0,
   -0.006
  ],
  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
-  "count": 230,
+  "count": 200,
   "color": [
    255,
-   222,
-   175
+   226,
+   180
   ],
   "speed": [
-   0.012,
-   -0.006
+   0.014,
+   -0.008
   ]
  },
  "sun": {
   "screen": true,
   "pos": [
-   0.88,
-   0.25
+   0.3,
+   0.2
   ],
-  "radius": 0.75,
+  "radius": 0.85,
   "color": [
    255,
-   198,
-   125
+   205,
+   130
   ],
   "alpha": [
-   0.12,
-   0.38
+   0.1,
+   0.34
   ]
  },
  "layers": [
   {
-   "file": "../../layers/medina_gathering/filled/L0_sky.jpg",
+   "file": "../../layers/earth_dawn/filled/L0_sky.jpg",
    "depth": 0.1
   },
   {
-   "file": "../../layers/medina_gathering/filled/L1_far.png",
+   "file": "../../layers/earth_dawn/filled/L1_far.png",
    "depth": 0.3
   },
   {
-   "file": "../../layers/medina_gathering/filled/L2_mid.png",
+   "file": "../../layers/earth_dawn/filled/L2_mid.png",
    "depth": 0.6
   },
   {
-   "file": "../../layers/medina_gathering/filled/L3_front.png",
+   "file": "../../layers/earth_dawn/filled/L3_front.png",
    "depth": 1.0
   }
  ]

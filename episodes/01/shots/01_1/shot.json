@@ -1,65 +1,65 @@
 {
- "duration": 2.667,
+ "duration": 1.453,
  "fps": 30,
  "size": [
   1080,
   1920
  ],
  "focal": [
-  0.5499999999999999,
-  0.41000000000000003
+  0.5,
+  0.5
  ],
- "base_zoom": 1.202,
- "push": -0.162,
+ "base_zoom": 1.04,
+ "push": 0.18,
  "drift": [
-  -0.01,
+  0.0,
   -0.006
  ],
- "grade": "noise=alls=7:allf=t+u,vignette=PI/5",
+ "grade": "format=gray,format=rgb24,colorchannelmixer=rr=1:rg=0:rb=0:gr=0.13:gg=0:gb=0:br=0.08:bg=0:bb=0,eq=contrast=1.25:brightness=0.03,noise=alls=7:allf=t+u,vignette=PI/4",
  "dust": {
-  "count": 260,
+  "count": 300,
   "color": [
    255,
-   170,
-   150
+   225,
+   190
   ],
   "speed": [
-   0.01,
-   -0.012
+   0.035,
+   -0.004
   ]
  },
  "sun": {
   "screen": true,
   "pos": [
-   0.3,
-   0.3
+   0.82,
+   0.13
   ],
-  "radius": 0.7,
+  "radius": 0.55,
   "color": [
-   255,
-   120,
-   100
+   215,
+   228,
+   255
   ],
   "alpha": [
    0.1,
-   0.3
+   0.24
   ]
  },
  "layers": [
   {
-   "file": "../../layers/manuscript_red/filled/L0_sky.jpg",
+   "file": "../../layers/desert_lone/filled/L0_sky.jpg",
    "depth": 0.1
   },
   {
-   "file": "../../layers/manuscript_red/filled/L1_far.png",
+   "file": "../../layers/desert_lone/filled/L1_far.png",
    "depth": 0.3
   },
   {
-   "file": "../../layers/manuscript_red/filled/L2_mid.png",
+   "file": "../../layers/desert_lone/filled/L2_mid.png",
    "depth": 0.6
   },
   {
-   "file": "../../layers/manuscript_red/filled/L3_front.png",
+   "file": "../../layers/desert_lone/filled/L3_front.png",
    "depth": 1.0
   }
  ]

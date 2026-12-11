@@ -1,18 +1,18 @@
 {
- "duration": 4.375,
+ "duration": 3.406,
  "fps": 30,
  "size": [
   1080,
   1920
  ],
  "focal": [
-  0.45,
-  0.5
+  0.5,
+  0.45
  ],
- "base_zoom": 1.103,
- "push": -0.06300000000000001,
+ "base_zoom": 1.04,
+ "push": 0.07,
  "drift": [
-  -0.01,
+  0.0,
   -0.006
  ],
  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
@@ -28,39 +28,14 @@
    -0.006
   ]
  },
- "sun": {
-  "screen": true,
-  "pos": [
-   0.88,
-   0.25
-  ],
-  "radius": 0.75,
-  "color": [
-   255,
-   198,
-   125
-  ],
-  "alpha": [
-   0.12,
-   0.38
-  ]
- },
  "layers": [
   {
-   "file": "../../layers/medina_gathering/filled/L0_sky.jpg",
+   "file": "../../layers/crowd_listening/L0_sky.jpg",
    "depth": 0.1
   },
   {
-   "file": "../../layers/medina_gathering/filled/L1_far.png",
-   "depth": 0.3
-  },
-  {
-   "file": "../../layers/medina_gathering/filled/L2_mid.png",
+   "file": "../../layers/crowd_listening/L2_mid.png",
    "depth": 0.6
-  },
-  {
-   "file": "../../layers/medina_gathering/filled/L3_front.png",
-   "depth": 1.0
   }
  ]
 }

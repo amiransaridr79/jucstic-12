@@ -1,66 +1,41 @@
 {
- "duration": 1.88,
+ "duration": 4.406,
  "fps": 30,
  "size": [
   1080,
   1920
  ],
  "focal": [
-  0.4,
-  0.5599999999999999
+  0.5,
+  0.5
  ],
- "base_zoom": 1.435,
- "push": -0.13500000000000004,
+ "base_zoom": 1.04,
+ "push": 0.08,
  "drift": [
-  -0.01,
+  0.0,
   -0.006
  ],
- "grade": "noise=alls=7:allf=t+u,vignette=PI/5",
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
-  "count": 260,
+  "count": 230,
   "color": [
    255,
-   170,
-   150
+   222,
+   175
   ],
   "speed": [
-   0.01,
-   -0.012
-  ]
- },
- "sun": {
-  "screen": true,
-  "pos": [
-   0.3,
-   0.3
-  ],
-  "radius": 0.7,
-  "color": [
-   255,
-   120,
-   100
-  ],
-  "alpha": [
-   0.1,
-   0.3
+   0.012,
+   -0.006
   ]
  },
  "layers": [
   {
-   "file": "../../layers/manuscript_red/filled/L0_sky.jpg",
+   "file": "../../layers/mosque_hands/L0_sky.jpg",
    "depth": 0.1
   },
   {
-   "file": "../../layers/manuscript_red/filled/L1_far.png",
-   "depth": 0.3
-  },
-  {
-   "file": "../../layers/manuscript_red/filled/L2_mid.png",
+   "file": "../../layers/mosque_hands/L2_mid.png",
    "depth": 0.6
-  },
-  {
-   "file": "../../layers/manuscript_red/filled/L3_front.png",
-   "depth": 1.0
   }
  ]
 }

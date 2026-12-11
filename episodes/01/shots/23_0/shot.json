@@ -1,65 +1,65 @@
 {
- "duration": 5.961,
+ "duration": 2.945,
  "fps": 30,
  "size": [
   1080,
   1920
  ],
  "focal": [
-  0.5,
-  0.35
+  0.6,
+  0.4
  ],
  "base_zoom": 1.04,
- "push": 0.09,
+ "push": 0.1,
  "drift": [
-  0,
-  -0.015
+  0.0,
+  -0.006
  ],
  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
-  "count": 320,
+  "count": 200,
   "color": [
    255,
-   215,
-   140
+   214,
+   150
   ],
   "speed": [
-   0.004,
-   -0.03
+   0.008,
+   -0.008
   ]
  },
  "sun": {
   "screen": true,
   "pos": [
-   0.5,
+   0.55,
    0.45
   ],
-  "radius": 0.6,
+  "radius": 0.5,
   "color": [
    255,
-   200,
-   110
+   180,
+   90
   ],
   "alpha": [
-   0.14,
-   0.4
+   0.08,
+   0.26
   ]
  },
  "layers": [
   {
-   "file": "../../layers/rope_light/filled/L0_sky.jpg",
+   "file": "../../layers/lamps_twelve/filled/L0_sky.jpg",
    "depth": 0.1
   },
   {
-   "file": "../../layers/rope_light/filled/L1_far.png",
+   "file": "../../layers/lamps_twelve/filled/L1_far.png",
    "depth": 0.3
   },
   {
-   "file": "../../layers/rope_light/filled/L2_mid.png",
+   "file": "../../layers/lamps_twelve/filled/L2_mid.png",
    "depth": 0.6
   },
   {
-   "file": "../../layers/rope_light/filled/L3_front.png",
+   "file": "../../layers/lamps_twelve/filled/L3_front.png",
    "depth": 1.0
   }
  ]
