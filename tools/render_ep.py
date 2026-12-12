@@ -15,14 +15,14 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from config import ROOT, settings
+from config import ROOT, path, settings
 
 CFG = settings()
 W, H, FPS = CFG["video"]["width"], CFG["video"]["height"], CFG["video"]["fps"]
 PAD = 0.12
 TEMPO = CFG["video"].get("voice_tempo", 1.08)  # speeds speech, pitch kept
-VZ = CFG["fonts"]["vazir"]
-NASKH = CFG["fonts"]["arabic"]
+VZ = path(CFG["fonts"]["vazir"])
+NASKH = path(CFG["fonts"]["arabic"])
 GOLD, IVORY, INK, RED = (226, 186, 104), (250, 244, 230), (10, 14, 24), (214, 74, 64)
 SPEAKERS = {k: (v["name"], tuple(v["color"])) for k, v in CFG["speakers"].items()}
 FA = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")

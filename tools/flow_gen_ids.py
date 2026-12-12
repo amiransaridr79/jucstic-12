@@ -11,7 +11,7 @@ Result: episodes/NN/flow_ids.json  {key: {"media_id": ..., "saved": bool}}
 import argparse, json, os, re, subprocess, sys, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from config import ROOT, env, settings
+from config import ROOT, env, gflow_bin, settings
 
 UUID = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}")
 
@@ -38,7 +38,7 @@ def main():
             time.sleep(a.gap)
         first = False
         out = ep / "images" / f"{k}.png"
-        cmd = [e["GFLOW_BIN"], "image", "t2i", prompt, "--profile", e["GFLOW_PROFILE"],
+        cmd = [gflow_bin(), "image", "t2i", prompt, "--profile", e["GFLOW_PROFILE"],
                "--project", e["GFLOW_PROJECT"], "--model", e.get("GFLOW_IMAGE_MODEL", "nano3"),
                "--aspect", "9:16", "--out-file", str(out), "--json"]
         r = subprocess.run(cmd, capture_output=True, text=True,

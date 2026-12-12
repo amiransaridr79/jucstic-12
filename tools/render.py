@@ -10,13 +10,13 @@ import argparse, json, re, subprocess, tempfile, wave
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-from config import ROOT, settings
+from config import ROOT, path, settings
 
 CFG = settings()
 W, H, FPS = CFG["video"]["width"], CFG["video"]["height"], CFG["video"]["fps"]
 PAD = CFG["video"]["pad_seconds"]  # silence after each line, seconds
-VZ = CFG["fonts"]["vazir"]
-NASKH = CFG["fonts"]["arabic"]
+VZ = path(CFG["fonts"]["vazir"])
+NASKH = path(CFG["fonts"]["arabic"])
 GOLD, IVORY, INK = (226, 186, 104), (250, 244, 230), (14, 20, 38)
 SPEAKERS = {k: (v["name"], tuple(v["color"])) for k, v in CFG["speakers"].items()}
 FA_DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")

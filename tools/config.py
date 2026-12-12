@@ -1,10 +1,32 @@
 """Project-local settings: secrets and models from ROOT/.env, everything else from ROOT/config.json.
 Nothing is read from the home directory or the shell environment."""
-import json
+import json, shutil, tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ENV_FILE = ROOT / ".env"
+
+# Temporary files stay inside the project too (never /tmp): ROOT/.cache/tmp, gitignored.
+TMP = ROOT / ".cache" / "tmp"
+TMP.mkdir(parents=True, exist_ok=True)
+tempfile.tempdir = str(TMP)
+
+
+def path(p):
+    """A path from config.json/.env: relative ones are relative to the project folder."""
+    return str(ROOT / p)
+
+
+def gflow_bin():
+    """gflow executable: GFLOW_BIN from .env if it exists on this machine, else `gflow` on PATH.
+    So the same .env works on every machine."""
+    b = env().get("GFLOW_BIN", "")
+    if b and Path(b).expanduser().exists():
+        return str(Path(b).expanduser())
+    found = shutil.which("gflow")
+    if not found:
+        raise SystemExit("gflow پیدا نشد. نصب: uv tool install gflow-cli  (یا GFLOW_BIN را در .env درست کنید)")
+    return found
 
 
 def env():

@@ -8,8 +8,8 @@
     "music_volume": 0.12
   },
   "fonts": {
-    "vazir": "/usr/share/fonts/truetype/vazirmatn/Vazirmatn-{}.ttf",
-    "arabic": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf"
+    "vazir": "assets/fonts/Vazirmatn-{}.ttf",
+    "arabic": "assets/fonts/NotoNaskhArabic-Bold.ttf"
   },
   "speakers": {
     "narrator": {

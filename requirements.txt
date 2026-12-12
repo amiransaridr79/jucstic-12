@@ -1,0 +1,3 @@
+# Python packages for tools/*.py (everything else is the standard library).
+# Ubuntu/Debian: sudo apt install python3-pil   (no pip needed)
+Pillow>=10

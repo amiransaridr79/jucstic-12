@@ -8,7 +8,7 @@ as gflow's account-safety guide advises.
 """
 import argparse, json, os, random, subprocess, sys, time
 from pathlib import Path
-from config import ROOT, env, settings
+from config import ROOT, env, gflow_bin, settings
 
 
 def main():
@@ -19,7 +19,7 @@ def main():
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
     e, cfg = env(), settings()
-    gflow = e.get("GFLOW_BIN", "/home/amir/Documents/gflow-cli/bin/gflow")
+    gflow = gflow_bin()
     profile, project = e.get("GFLOW_PROFILE", "main"), e.get("GFLOW_PROJECT")
     model = e.get("GFLOW_IMAGE_MODEL", "nano3")
     if not project:

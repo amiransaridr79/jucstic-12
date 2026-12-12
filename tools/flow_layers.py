@@ -9,7 +9,7 @@ Log: episodes/NN/layers_log.json {key: {"exit": n, "time": ...}}
 import argparse, json, os, subprocess, sys, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from config import env
+from config import env, gflow_bin
 
 HINT = ("Split into 4 depth layers from back to front: sky or far background; "
         "mid-distance scenery; main subject and objects close to the camera; foreground elements nearest the camera")
@@ -28,7 +28,7 @@ def main():
         if not first: time.sleep(a.gap)
         first = False
         out = ep / "layers" / k; out.mkdir(parents=True, exist_ok=True)
-        r = subprocess.run([e["GFLOW_BIN"], "image", "layers", str(ep / "images" / f"{k}.jpg"), "--prompt", HINT,
+        r = subprocess.run([gflow_bin(), "image", "layers", str(ep / "images" / f"{k}.jpg"), "--prompt", HINT,
                             "--project", e["GFLOW_PROJECT"], "--profile", e["GFLOW_PROFILE"],
                             "--out-dir", str(out), "--json"],
                            capture_output=True, text=True, env={**os.environ, "GFLOW_CLI_UPDATE_CHECK": "0"})
