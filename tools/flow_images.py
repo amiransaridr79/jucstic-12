@@ -25,7 +25,7 @@ def main():
     if not project:
         raise SystemExit("GFLOW_PROJECT در .env خالی است.")
     ep = Path(a.episode_dir)
-    script = json.loads((ep / "script.json").read_text())
+    script = json.loads((ep / "script.json").read_text(encoding="utf-8"))
     out = ep / "images"; out.mkdir(exist_ok=True)
     todo = [(n, p) for n, p in script["images"].items()
             if (not a.only or n == a.only) and (a.force or not (out / f"{n}.png").exists())]
@@ -41,7 +41,7 @@ def main():
         r = subprocess.run([gflow, "image", "t2i", style + prompt, "--profile", profile,
                             "--project", project, "--model", model, "--aspect", cfg["image_aspect"],
                             "--out-file", str(dest)],
-                           capture_output=True, text=True, env={**os.environ, "GFLOW_CLI_UPDATE_CHECK": "0"})
+                           capture_output=True, text=True, encoding="utf-8", errors="replace", env={**os.environ, "GFLOW_CLI_UPDATE_CHECK": "0"})
         tail = "\n".join(l for l in (r.stdout + r.stderr).splitlines() if not l.startswith("{"))[-400:]
         if dest.exists():
             print(f"OK {name}", flush=True)

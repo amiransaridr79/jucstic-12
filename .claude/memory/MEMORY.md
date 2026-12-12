@@ -1,3 +1,4 @@
 - [Dadgostar video series](dadgostar-video-series.md) — Instagram videos from «دادگستر جهان»: format, voices, Flow profile, pipeline
 - [Reply in Persian](reply-in-persian.md) — always answer the user in Persian
 - [Project files stay in project](project-files-stay-in-project.md) — nothing of this project outside its folder; Claude data symlinked into .claude/
+- [python3 + isolated .venv](python3-isolated-venv.md) — always python3, packages only in the project .venv, never system Python

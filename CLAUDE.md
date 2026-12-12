@@ -72,8 +72,21 @@ tools/               همه‌ی اسکریپت‌ها
 
 ## کار روی دو سیستم
 
-- بعد از clone یا pull: `./tools/setup.sh` — همه‌چیز را بررسی می‌کند (python3، Pillow، ffmpeg و فیلترهایش، فونت‌ها، کلیدهای `.env` بدون چاپ مقدار، gflow و ورودش، رسانه‌های هر قسمت، git) و لینک داده‌های Claude را می‌سازد. برای هر کمبود، دستور رفع را چاپ می‌کند.
-- پیش‌نیازها: `sudo apt install ffmpeg python3-pil`؛ gflow: `uv tool install gflow-cli` و سپس `gflow auth login --browser chrome --profile main`؛ افزونه‌ی Claude in Chrome در Chrome همان سیستم.
+- بعد از clone یا pull: `./tools/setup.sh` (ویندوز: `tools\run.cmd setup`) — همه‌چیز را بررسی می‌کند (Python، Pillow، ffmpeg و فیلترهایش، فونت‌ها، کلیدهای `.env` بدون چاپ مقدار، gflow و ورودش، رسانه‌های هر قسمت، git) و لینک داده‌های Claude را می‌سازد. برای هر کمبود، دستور رفع مخصوص همان سیستم‌عامل را چاپ می‌کند.
+- **پایتون همیشه `python3` است و همیشه از محیط ایزوله‌ی `.venv/` داخل پروژه** (در git نیست). هیچ پکیجی در پایتون سیستم (ویندوز یا لینوکس) نصب نمی‌شود: نه `pip install` سراسری، نه `apt install python3-*`. ساخت/به‌روزرسانی: `bash tools/venv.sh` (ویندوز: `tools\run.cmd venv`) — با uv اگر هست، کش در `.cache/uv`. اسکریپت‌های `tools/*.sh` خودشان `.venv` را اول PATH می‌گذارند؛ دستی: لینوکس `.venv/bin/python3 tools/x.py`، ویندوز `.venv\Scripts\python3 tools\x.py` یا `tools\run.cmd x.py ...`.
+- پیش‌نیازها: `sudo apt install ffmpeg python3-venv`؛ gflow: `uv tool install gflow-cli` و سپس `gflow auth login --browser chrome --profile main`؛ افزونه‌ی Claude in Chrome در Chrome همان سیستم.
+
+### ویندوز
+
+- یک سیستم ویندوز است (پروژه در `D:\claude\jucstic-12`). اسکریپت‌های `tools/*.sh` خودشان سیستم‌عامل را تشخیص می‌دهند (`tools/platform.sh`: `IS_WIN`، `PY`، `install_hint`) و روی ویندوز داخل **Git Bash** اجرا می‌شوند.
+- از PowerShell یا cmd: `tools\run.cmd <setup|build|save_key|link_claude_data|venv> [args]`، یا `tools\run.cmd <name>.py [args]` برای اجرای `tools/<name>.py` با `python3` ِ `.venv` — Git Bash را پیدا می‌کند (نه bash مربوط به WSL) و به سیاست اجرای PowerShell نیازی ندارد.
+- `python3` سراسری ویندوز فقط میان‌بُر Microsoft Store است؛ برای همین `tools/venv.sh` در `.venv\Scripts\` یک `python3.exe` می‌گذارد و همه‌جا همان صدا زده می‌شود. پایتون سیستم فقط پایه‌ی ساخت venv است.
+- پیش‌نیازها روی ویندوز: `winget install Git.Git Python.Python.3.13 Gyan.FFmpeg astral-sh.uv`، سپس `tools\run.cmd venv` و `uv tool install gflow-cli`.
+- متن راست‌به‌چپ فارسی در Pillow به FriBiDi نیاز دارد و Pillow ویندوز آن را ندارد. `tools/venv.sh` روی ویندوز `libfribidi-0.dll` را از بسته‌ی رسمی MSYS2 (`mingw-w64-ucrt-x86_64-fribidi-1.0.18`، با چک‌سام SHA-256 ثابت) در `.venv/dll` می‌گذارد و با فایل `_project_dlls.pth` در site-packages ِ venv بارش می‌کند؛ بیرون از پروژه چیزی تغییر نمی‌کند. `setup.sh` آن را بررسی می‌کند (لینوکس: `sudo apt install libfribidi0`).
+- `.gitattributes` پایان خط `*.sh` را LF نگه می‌دارد (با `core.autocrlf` ویندوز، CRLF باعث خطای bash می‌شود).
+- کد پایتون فایل‌ها را همیشه UTF-8 می‌خواند/می‌نویسد (`encoding="utf-8"` یا `config.read`/`config.write`)؛ پیش‌فرض ویندوز کدپیج ANSI است و فارسی را خراب می‌کند. در کد تازه هم همین را رعایت کن.
+- فونت‌ها: مسیرهای `config.json` نسبی‌اند (`assets/fonts/`) و روی هر دو سیستم یکی‌اند؛ اگر فایلی نبود `config.font_path()` در `C:\Windows\Fonts` و `%LOCALAPPDATA%\Microsoft\Windows\Fonts` (لینوکس: `/usr/share/fonts` و ...) می‌گردد.
+- داده‌های Claude روی ویندوز: `%USERPROFILE%\.claude\projects\D--claude-jucstic-12` و `%LOCALAPPDATA%\claude-cli-nodejs\Cache\D--claude-jucstic-12`؛ `link_claude_data.sh` به‌جای symlink از junction استفاده می‌کند (بدون نیاز به admin). بهتر است وقتی هیچ جلسه‌ی Claude این پروژه باز نیست اجرا شود.
 - `GFLOW_BIN` در `.env` اختیاری است؛ اگر آن مسیر روی سیستم نبود، `gflow` از PATH استفاده می‌شود (`config.gflow_bin()`).
 - در git: کد، تنظیمات، `.env`، متن‌ها، فونت‌ها، موسیقی، کتاب، حافظه. **خارج از git** (با Syncthing/rsync جابه‌جا شود): `*.png *.jpg *.mp4 *.wav`، `output/`، `.claude/claude-data/`.
 - روال: پیش از کار `git pull`، بعد از کار commit و `git push`. یک چت را هم‌زمان روی دو سیستم ادامه نده.

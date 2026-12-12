@@ -145,7 +145,7 @@ def main():
     model = a.model or cfg.get("tts_model") or env().get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts")
     speakers = settings()["speakers"]
     ep = Path(a.episode_dir)
-    script = json.loads((ep / "script.json").read_text())
+    script = json.loads((ep / "script.json").read_text(encoding="utf-8"))
     out = ep / "audio"; out.mkdir(exist_ok=True)
     if a.batch:
         return run_batches(a, script, speakers, keys, model, out, who)

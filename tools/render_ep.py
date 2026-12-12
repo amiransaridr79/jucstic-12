@@ -15,14 +15,14 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from config import ROOT, path, settings
+from config import ROOT, font_path, settings
 
 CFG = settings()
 W, H, FPS = CFG["video"]["width"], CFG["video"]["height"], CFG["video"]["fps"]
 PAD = 0.12
 TEMPO = CFG["video"].get("voice_tempo", 1.08)  # speeds speech, pitch kept
-VZ = path(CFG["fonts"]["vazir"])
-NASKH = path(CFG["fonts"]["arabic"])
+VZ = CFG["fonts"]["vazir"]          # one file per weight: {} = Bold, Black, ... (config.font_path)
+NASKH = font_path(CFG["fonts"]["arabic"])
 GOLD, IVORY, INK, RED = (226, 186, 104), (250, 244, 230), (10, 14, 24), (214, 74, 64)
 SPEAKERS = {k: (v["name"], tuple(v["color"])) for k, v in CFG["speakers"].items()}
 FA = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
@@ -140,8 +140,8 @@ def build_shots(ep, script, sel, silent_ok):
             sd.mkdir(parents=True, exist_ok=True)
             txt = json.dumps(cfg, indent=1)
             f = sd / "shot.json"
-            if not f.exists() or f.read_text() != txt:
-                f.write_text(txt)
+            if not f.exists() or f.read_text(encoding="utf-8") != txt:
+                f.write_text(txt, encoding="utf-8", newline="\n")
                 (sd / "clip.mp4").unlink(missing_ok=True)
             shots.append(dict(scene=i, k=k, dir=sd, dur=d))
         # drop stale sub-shots from an earlier, longer plan
@@ -157,7 +157,7 @@ def render_shot(s):
     if out.exists():
         return out
     r = subprocess.run([sys.executable, str(ROOT / "tools" / "parallax.py"), str(meta), "--out", str(out)],
-                       capture_output=True, text=True)
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode:
         print("FAIL", s["dir"], r.stderr[-400:], file=sys.stderr)
         return None
@@ -167,7 +167,7 @@ def render_shot(s):
 
 # ------------------------------------------------------------------ overlays
 
-def font(w, size): return ImageFont.truetype(VZ.format(w), size)
+def font(w, size): return ImageFont.truetype(font_path(VZ.format(w)), size)
 def tw(d, t, f): return d.textlength(t, font=f, direction="rtl", language="fa")
 
 
@@ -353,7 +353,7 @@ def run(cmd, tries=3):
         cmd = [cmd[0], "-nostdin", *cmd[1:]]
     for t in range(tries):
         try:
-            r = subprocess.run(cmd, capture_output=True, text=True, stdin=subprocess.DEVNULL, timeout=300)
+            r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", stdin=subprocess.DEVNULL, timeout=300)
             break
         except subprocess.TimeoutExpired:
             print("  ffmpeg timed out, retrying", flush=True)
@@ -366,7 +366,7 @@ def run(cmd, tries=3):
 def compose_scene(ep, i, sc, script, D, frame_png, tmp):
     clips = sorted((ep / "shots").glob(f"{i:02d}_*/clip.mp4"))
     lst = tmp / f"l{i:02d}.txt"
-    lst.write_text("".join(f"file '{c}'\n" for c in clips))
+    lst.write_text("".join(f"file '{Path(c).as_posix()}'\n" for c in clips), encoding="utf-8", newline="\n")
     audio = ep / "audio" / f"{i:02d}.wav"
     speech = wav_dur(audio) / TEMPO if audio.exists() else D - PAD
 
@@ -429,7 +429,7 @@ def compose(ep, script, sel, silent_ok):
             print(f"scene {i:02d} {D:.1f}s", flush=True)
             segs.append(compose_scene(ep, i, sc, script, D, frame_png, tmp))
         lst = tmp / "all.txt"
-        lst.write_text("".join(f"file '{s}'\n" for s in segs))
+        lst.write_text("".join(f"file '{Path(s).as_posix()}'\n" for s in segs), encoding="utf-8", newline="\n")
         music = ROOT / "assets" / "music.mp3"
         joined = tmp / "joined.mp4"
         run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)])
@@ -438,7 +438,7 @@ def compose(ep, script, sel, silent_ok):
         for sg in segs:
             starts.append(t)
             t += float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
-                                       str(sg)], capture_output=True, text=True).stdout)
+                                       str(sg)], capture_output=True, text=True, encoding="utf-8", errors="replace").stdout)
         total = t
         whoosh = tmp / "whoosh.wav"   # filtered noise swell, made here (no download)
         run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anoisesrc=d=0.7:c=pink:a=0.5:r=48000",
@@ -477,7 +477,7 @@ def main():
     ap.add_argument("--silent-ok", action="store_true")
     a = ap.parse_args()
     ep = Path(a.episode_dir).resolve()
-    script = json.loads((ep / "script.json").read_text())
+    script = json.loads((ep / "script.json").read_text(encoding="utf-8"))
     sel = {int(x) for x in a.only.split(",")} if a.only else None
     if a.step in ("shots", "all"):
         shots, skipped = build_shots(ep, script, sel, a.silent_ok)
