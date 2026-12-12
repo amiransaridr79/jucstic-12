@@ -83,15 +83,43 @@ def split_take(pcm, n, weights, rate=24000):
             i += 1
     if len(runs) < n - 1:
         return None
-    cuts = sorted(runs, reverse=True)[:n - 1]
-    cuts = sorted((i + j) // 2 for _, i, j in cuts)
+    # pick the n-1 pauses whose parts best follow the text lengths (dynamic programming)
+    import math
+    mids = sorted((i + j) // 2 for _, i, j in runs)
+    total = len(a) // win
+    tw = float(sum(weights))
+    def cost(lo, hi, w):
+        r = ((hi - lo) / total) / (w / tw)
+        return math.log(max(r, 1e-3)) ** 2
+    INF = 1e18
+    best = {}   # (k, idx) -> (cost, prev)
+    for idx, m in enumerate(mids):
+        best[(1, idx)] = (cost(0, m, weights[0]), None)
+    for k in range(2, n):
+        for idx, m in enumerate(mids):
+            for pj in range(idx):
+                if (k - 1, pj) in best:
+                    c = best[(k - 1, pj)][0] + cost(mids[pj], m, weights[k - 1])
+                    if (k, idx) not in best or c < best[(k, idx)][0]:
+                        best[(k, idx)] = (c, pj)
+    fin = None
+    for idx, m in enumerate(mids):
+        if (n - 1, idx) in best:
+            c = best[(n - 1, idx)][0] + cost(m, total, weights[n - 1])
+            if fin is None or c < fin[0]:
+                fin = (c, idx)
+    if fin is None:
+        return None
+    cuts, k, idx = [], n - 1, fin[1]
+    while idx is not None:
+        cuts.append(mids[idx]); idx = best[(k, idx)][1]; k -= 1
+    cuts = sorted(cuts)
     bounds = [0] + [c * win for c in cuts] + [len(a)]
     parts = [a[bounds[k]:bounds[k + 1]] for k in range(n)]
-    # sanity: each part's length should roughly follow its text length
     tot_len, tot_w = sum(len(p) for p in parts), sum(weights)
     for p, w in zip(parts, weights):
         r = (len(p) / tot_len) / (w / tot_w)
-        if r < 0.45 or r > 2.2:
+        if r < 0.5 or r > 2.0:
             return None
     out = []
     for p in parts:                       # trim long silence at both ends, keep 0.15 s
@@ -100,9 +128,23 @@ def split_take(pcm, n, weights, rate=24000):
     return out
 
 
+def strip_junk(a, rate=24000):
+    """The TTS output sometimes ends with ~0.2 s of near full-scale junk (heard as a hiss/crackle).
+    Cut from the first near-clipping 10 ms window in the last 0.5 s onward."""
+    win = rate // 100
+    # a lone 10 ms click at the very start
+    while len(a) > 3 * win and max(abs(x) for x in a[:win]) >= 29000 and max(abs(x) for x in a[win:2 * win]) < 0.6 * max(abs(x) for x in a[:win]):
+        a = a[win:]
+    start = max(0, len(a) - rate // 2)
+    for i in range(start, len(a), win):
+        if max(abs(x) for x in a[i:i + win] or [0]) >= 29000:
+            return a[:i]
+    return a
+
+
 def trim(pcm, rate=24000, keep=0.15):
     import array
-    a = array.array("h", pcm)
+    a = strip_junk(array.array("h", pcm), rate)
     win = rate // 100
     loud = [k for k in range(0, len(a), win) if max(abs(x) for x in a[k:k + win] or [0]) >= 500]
     if not loud:
@@ -161,7 +203,7 @@ def main():
         spk = speakers[sc["speaker"]]
         # each character always uses its own key (config.json speakers.<name>.key); no switching
         own = [keys[spk["key"] - 1]] if spk.get("key") and spk["key"] <= len(keys) else keys
-        write_wav(f, synth(sc["text"], spk, own, model))
+        write_wav(f, trim(synth(sc["text"], spk, own, model)))
     print("done")
 
 

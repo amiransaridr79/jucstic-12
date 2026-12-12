@@ -1,65 +1,65 @@
 {
- "duration": 1.829,
+ "duration": 4.584,
  "fps": 30,
  "size": [
   1080,
   1920
  ],
  "focal": [
-  0.45,
-  0.6
+  0.6,
+  0.4
  ],
- "base_zoom": 1.3,
- "push": 0.15000000000000002,
+ "base_zoom": 1.06,
+ "push": 0.191,
  "drift": [
   0.0,
-  -0.006
+  -0.0135
  ],
- "grade": "noise=alls=7:allf=t+u,vignette=PI/5",
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
+ "fx": {
+  "sway": {
+   "layer": 0,
+   "y_from": 0.45,
+   "amp": 0.005
+  },
+  "fog": {
+   "y": [
+    0.42,
+    0.8
+   ],
+   "alpha": 0.35,
+   "color": [
+    255,
+    220,
+    190
+   ],
+   "speed": 0.02
+  }
+ },
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
-  "count": 260,
+  "count": 230,
   "color": [
    255,
-   170,
-   150
+   222,
+   175
   ],
   "speed": [
-   0.01,
-   -0.012
-  ]
- },
- "sun": {
-  "screen": true,
-  "pos": [
-   0.3,
-   0.3
-  ],
-  "radius": 0.7,
-  "color": [
-   255,
-   120,
-   100
-  ],
-  "alpha": [
-   0.1,
-   0.3
+   0.012,
+   -0.006
   ]
  },
  "layers": [
   {
-   "file": "../../layers/manuscript_red/filled/L0_sky.jpg",
-   "depth": 0.1
+   "file": "../../layers/medina_dawn/L0_sky.jpg",
+   "depth": 0.15
   },
   {
-   "file": "../../layers/manuscript_red/filled/L1_far.png",
-   "depth": 0.3
-  },
-  {
-   "file": "../../layers/manuscript_red/filled/L2_mid.png",
-   "depth": 0.6
-  },
-  {
-   "file": "../../layers/manuscript_red/filled/L3_front.png",
+   "file": "../../layers/medina_dawn/L2_mid.png",
    "depth": 1.0
   }
  ]

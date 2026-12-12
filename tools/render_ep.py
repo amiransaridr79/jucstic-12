@@ -8,6 +8,11 @@ Usage:
   python3 tools/render_ep.py episodes/01 all
 Options: --only 1,2,3  (scene numbers)   --workers 6   --silent-ok (estimate time when no audio yet)
 Output: output/EPNN.mp4. Scenes whose image has no layers yet are skipped (reported).
+
+Motion: consecutive shots of one image form a run with ONE continuous camera move (never a
+cut or restart inside an image). Per-image effects: FXMAP (tools/fx.py). Scene fields in
+script.json: skip, fx {image|"*": {vertigo|orbit|focus|handheld}}, tin "light"|"page",
+tout "light", enter/exit {to, dur, amount}, punch [words shown in gold; no zoom punch].
 """
 import argparse, json, math, re, subprocess, sys, wave
 from concurrent.futures import ThreadPoolExecutor
@@ -64,6 +69,51 @@ STYLE = {
 }
 
 
+# per image: moving elements (tools/fx.py). Positions are fractions of the picture.
+FXMAP = {
+    "hourglass": {"sand": {"x": 0.5, "y0": 0.47, "y1": 0.62}, "rays": {"origin": [0.5, -0.05], "dir": 90, "spread": 22, "layer": 0, "alpha": 0.3}},
+    "book_light": {"rays": {"origin": [0.97, 0.02], "dir": 122, "spread": 16, "layer": 0, "alpha": 0.32}},
+    "manuscript_red": {"handheld": {"amp": 0.003}},
+    "desert_lone": {"fog": {"y": [0.5, 0.95], "alpha": 0.35, "color": [230, 215, 200], "speed": 0.03}},
+    "radwa": {"fog": {"y": [0.35, 0.85], "alpha": 0.45, "color": [225, 228, 235], "speed": 0.025}},
+    "earth_dawn": {"fog": {"y": [0.45, 0.9], "alpha": 0.35, "color": [255, 222, 190], "speed": 0.02}},
+    "medina_dawn": {"sway": {"layer": 0, "y_from": 0.45, "amp": 0.005},
+                    "fog": {"y": [0.42, 0.8], "alpha": 0.35, "color": [255, 220, 190], "speed": 0.02}},
+    "crowd_listening": {"rays": {"origin": [0.66, 0.18], "dir": 112, "spread": 22, "layer": 0, "alpha": 0.3}},
+    "companion_mosque": {"rays": {"origin": [0.5, 0.08], "dir": 90, "spread": 34, "layer": 0, "alpha": 0.3}},
+    "door_light": {"rays": {"origin": [0.95, -0.02], "dir": 118, "spread": 14, "layer": 0, "alpha": 0.28}},
+    "medina_door": {"rays": {"origin": [0.7, -0.05], "dir": 105, "spread": 18, "layer": 0, "alpha": 0.2}},
+    "hadith_books": {"flicker": {"lights": [[0.73, 0.66, 0.12]], "layer": 2, "alpha": 0.5}},
+    "lamps_twelve": {"flicker": {"layer": 1, "alpha": 0.55, "lights": [
+        [0.16, 0.36, 0.09, 0.2], [0.24, 0.40, 0.08, 0.45], [0.31, 0.44, 0.075, 0.7], [0.37, 0.47, 0.07, 0.95],
+        [0.42, 0.50, 0.065, 1.2], [0.47, 0.52, 0.06, 1.45], [0.51, 0.54, 0.055, 1.7], [0.55, 0.555, 0.05, 1.95],
+        [0.59, 0.57, 0.045, 2.2], [0.62, 0.58, 0.04, 2.45], [0.65, 0.59, 0.035, 2.7], [0.69, 0.60, 0.03, 2.95]]}},
+    "lamp_flame": {"flicker": {"lights": [[0.43, 0.6, 0.14], [0.6, 0.48, 0.06]], "layer": -1, "alpha": 0.55}},
+    "rope_light": {"flow": {"path": [[0.5, 0.06], [0.5, 0.3], [0.5, 0.55], [0.5, 0.82]], "radius": 0.07, "period": 2.2, "layer": 2}},
+    "scroll_chain": {"flow": {"path": [[0.5, 0.25], [0.54, 0.35], [0.47, 0.48], [0.53, 0.6], [0.49, 0.72]]},
+                     "flicker": {"lights": [[0.03, 0.35, 0.12]], "layer": 0}},
+    "meeting4": {"flicker": {"lights": [[0.56, 0.40, 0.08]], "layer": 0, "alpha": 0.4}},
+    "meeting_end": {"flicker": {"lights": [[0.56, 0.49, 0.08], [0.88, 0.5, 0.07]], "layer": 0, "alpha": 0.4}},
+    "cu_hooshyar": {"flicker": {"lights": [[0.72, 0.32, 0.08]], "layer": 0, "alpha": 0.35}},
+}
+# speech rhythm: questioners move the camera faster, the calm voices slower
+RHYTHM = {"mohandes": 1.25, "doctor": 1.2, "fahimi": 1.15, "hooshyar": 0.9, "narrator": 1.0}
+
+
+def sub_timing(ep, i, sc, D):
+    """Subtitle groups with their start / end (seconds in the scene)."""
+    audio = ep / "audio" / f"{i:02d}.wav"
+    speech = wav_dur(audio) / TEMPO if audio.exists() else D - PAD
+    groups = groups_of(sc["text"])
+    wts = [sum(len(w) + 2 for w in g.split()) + (4 if re.search(r"[.؟?!؛:،]$", g) else 0) for g in groups]
+    tot, t0, out = sum(wts), 0.04, []
+    for g, wt in zip(groups, wts):
+        dd = speech * wt / tot
+        out.append([g, t0, t0 + dd]); t0 += dd
+    out[-1][2] = D
+    return out
+
+
 # ------------------------------------------------------------------ shots
 
 def wav_dur(p):
@@ -85,56 +135,117 @@ def has_layers(ep, key):
     return d.exists() and (d / "L0_sky.jpg").exists()
 
 
+# camera moves, used in turn so the motion never repeats the same way twice in a row
+MOVES = [
+    dict(name="push", zoom=1.06, push=0.17, drift=[0.0, -0.012]),
+    dict(name="truck_r", zoom=1.16, push=0.05, drift=[0.05, 0.0]),
+    dict(name="pull", zoom=1.24, push=-0.16, drift=[0.0, 0.01]),
+    dict(name="truck_l", zoom=1.16, push=0.05, drift=[-0.05, 0.0]),
+    dict(name="rise", zoom=1.14, push=0.07, drift=[0.0, -0.045]),
+]
+TIGHT = 0.22      # extra zoom of the close framing used for every second setup of a long run
+MAX_SETUP = 8.0   # seconds before the same image cuts to a different framing
+BEAT_SETUP = 2.7
+
+
 def build_shots(ep, script, sel, silent_ok):
-    """A scene's `shot` may hold `seq`: a list of shots (each with its own image, focal,
-    zoom, push, drift) that split the scene time in order; otherwise one image is cut
-    into sub-shots of <= 6 s (2.7 s for beats)."""
+    """Timeline -> clips. Consecutive shots of the same image (also across scenes) form a run
+    with ONE continuous camera move, so nothing jumps back. A run longer than MAX_SETUP is
+    split into setups that alternate wide / close framing (a real cut, not a jump).
+    Each clip renders its own time window of its setup's move (`range` in shot.json)."""
     shots, skipped = [], []
+    timeline = []   # (scene, sh, dur, beat)
+    scene_D = {}
     for i, sc in enumerate(script["scenes"], 1):
-        if sel and i not in sel:
+        if sc.get("skip"):
             continue
         base = sc["shot"]
         D = scene_duration(ep, i, sc, silent_ok)
         if D is None:
             skipped.append((i, "no audio")); continue
-        beat = sc.get("style") in ("beat", "hook")
-        if base.get("seq"):
-            seq = [dict(base, **x) for x in base["seq"]]
-            for x in seq: x.pop("seq", None)
-            plan = [(x, 1) for x in seq]
-        else:
-            n = max(1, math.ceil(D / (2.7 if beat else 6.0)))
-            plan = [(base, k) for k in range(n)]
-        missing = [x["image"] for x, _ in plan if not has_layers(ep, x["image"])]
+        seq = [dict(base, **x) for x in base["seq"]] if base.get("seq") else [dict(base)]
+        for x in seq: x.pop("seq", None)
+        missing = [x["image"] for x in seq if not has_layers(ep, x["image"])]
         if missing:
             skipped.append((i, f"no layers for {missing}")); continue
-        wts = [x.get("w", 1.0) for x, _ in plan]
-        for k, ((sh, kk), wt) in enumerate(zip(plan, wts)):
-            d = D * wt / sum(wts)
-            key = sh["image"]
-            z, p = sh.get("zoom", 1.04), sh.get("push", 0.07) * (1.5 if beat else 1.0)
+        wts = [x.get("w", 1.0) for x in seq]
+        beat = sc.get("style") in ("beat", "hook")
+        for x, wt in zip(seq, wts):
+            timeline.append((i, x, D * wt / sum(wts), beat))
+        scene_D[i] = D
+
+    runs = []
+    for item in timeline:
+        if runs and runs[-1][-1][1]["image"] == item[1]["image"]:
+            runs[-1].append(item)
+        else:
+            runs.append([item])
+
+    move_n = 0
+    pieces = {}   # scene -> list of piece configs in order
+    for run in runs:
+        T = sum(d for _, _, d, _ in run)
+        beat = any(bt for *_, bt in run)
+        # one setup per run: cutting within the same image reads as a jump, so never do it;
+        # a longer run gets a longer travel instead (up to 1.5x)
+        m = 1
+        L = T
+        run_amp = min(1.5, max(1.0, T / 7.0)) * RHYTHM.get(script["scenes"][run[0][0] - 1]["speaker"], 1.0)
+        cam = run[0][1]   # one aim point / move for the whole run (scenes may differ)
+        # setup boundaries and scene boundaries both cut the run into pieces
+        t = 0.0
+        for (i, sh, d, _) in run:
+            t0, t1 = t, t + d
+            cuts = sorted({t0, t1, *[k * L for k in range(1, m) if t0 < k * L < t1]})
+            for c0, c1 in zip(cuts, cuts[1:]):
+                j = min(m - 1, int((c0 + 1e-6) // L))
+                pieces.setdefault(i, []).append(dict(sh=dict(sh, focal=cam["focal"], motion=cam.get("motion", 1.0) * run_amp),
+                                                     dur=c1 - c0, setup=move_n + j, tight=(j % 2 == 1),
+                                                     rng=[(c0 - j * L) / L, (c1 - j * L) / L], toff=c0 - j * L,
+                                                     beat=beat))
+            t = t1
+        move_n += m
+
+    for i, plist in pieces.items():
+        if sel and i not in sel:
+            continue
+        sc = script["scenes"][i - 1]
+        t_in = 0.0
+        for k, pc in enumerate(plist):
+            sh, key = pc["sh"], pc["sh"]["image"]
+            mv = MOVES[pc["setup"] % len(MOVES)]
+            amp = sh.get("motion", 1.0) * (1.25 if pc["beat"] else 1.0)
+            z = mv["zoom"] + (TIGHT if pc["tight"] else 0.0)
             fx, fy = sh["focal"]
-            dr = sh.get("drift", [0.0, -0.006])
-            sgn = 1 if (kk if not base.get("seq") else 0) % 2 == 0 else -1
-            off = 0 if base.get("seq") or kk == 0 else 1
-            fcl = [min(0.9, max(0.1, fx + 0.05 * sgn * off)), min(0.9, max(0.1, fy + 0.04 * sgn * off))]
-            cfg = dict(duration=round(d, 3), fps=FPS, size=[W, H], focal=fcl)
-            if sgn == 1 and not sh.get("pull"):
-                cfg.update(base_zoom=z, push=p, drift=dr)
-            else:  # pull back for variety
-                cfg.update(base_zoom=z + p * 0.9, push=-p * 0.9, drift=[-dr[0] - 0.01, dr[1]])
+            cfg = dict(duration=round(pc["dur"], 3), fps=FPS, size=[W, H], focal=[fx, fy],
+                       base_zoom=round(z, 3), push=round(mv["push"] * amp, 3),
+                       drift=[round(v * amp, 4) for v in mv["drift"]],
+                       range=[round(pc["rng"][0], 4), round(pc["rng"][1], 4)], t_offset=round(pc["toff"], 3))
+            fx = dict(FXMAP.get(key, {}))
+            fx.update(sc.get("fx", {}).get(key, sc.get("fx", {}).get("*", {})))
+            for nm in ("enter", "exit"):
+                fx.pop(nm, None)
+            if k == 0 and sc.get("enter"): fx["enter"] = sc["enter"]
+            if k == len(plist) - 1 and sc.get("exit"): fx["exit"] = sc["exit"]
+            # key words are shown in gold only; the zoom punch on them was dropped (felt like a jolt)
+            if "vertigo" in fx: cfg["base_zoom"] = round(cfg["base_zoom"] + fx["vertigo"].get("amount", 0.16), 3)
+            if fx: cfg["fx"] = fx
+            t_in += pc["dur"]
             st = STYLE.get(key, dict(grade="warm", dust=WARMDUST, sun=None))
             grade = sh.get("grade", st["grade"])
-            if sc.get("style") in ("beat", "hook") and key != "manuscript_red":
+            if sc.get("style") == "hook" and key != "manuscript_red" and not key.startswith("cu_"):
                 grade = "red"
             cfg["grade"] = GRADES[grade]
             if st.get("dust"): cfg["dust"] = st["dust"]
             if st.get("sun"): cfg["sun"] = st["sun"]
             fd = "filled/" if (ep / "layers" / key / "filled").exists() else ""
+            present = [n_ for n_ in ("L0_sky", "L1_far", "L2_mid", "L3_front")
+                       if (ep / "layers" / key / f"{n_}.{'jpg' if n_ == 'L0_sky' else 'png'}").exists()]
+            two = present == ["L0_sky", "L2_mid"]   # plate + subject: separate them more
             cfg["layers"] = [
-                {"file": f"../../layers/{key}/{fd}{n_}.{'jpg' if n_ == 'L0_sky' else 'png'}", "depth": DEPTH[n_]}
-                for n_ in ("L0_sky", "L1_far", "L2_mid", "L3_front")
-                if (ep / "layers" / key / f"{n_}.{'jpg' if n_ == 'L0_sky' else 'png'}").exists()
+                {"file": f"../../layers/{key}/{fd}{n_}.{'jpg' if n_ == 'L0_sky' else 'png'}",
+                 "depth": ({"L0_sky": 0.15, "L2_mid": 1.0}[n_] if two else DEPTH[n_])}
+                for n_ in present
             ]
             sd = ep / "shots" / f"{i:02d}_{k}"
             sd.mkdir(parents=True, exist_ok=True)
@@ -143,11 +254,14 @@ def build_shots(ep, script, sel, silent_ok):
             if not f.exists() or f.read_text() != txt:
                 f.write_text(txt)
                 (sd / "clip.mp4").unlink(missing_ok=True)
-            shots.append(dict(scene=i, k=k, dir=sd, dur=d))
-        # drop stale sub-shots from an earlier, longer plan
+            shots.append(dict(scene=i, k=k, dir=sd, dur=pc["dur"]))
         for old in (ep / "shots").glob(f"{i:02d}_*"):
-            if int(old.name.split("_")[1]) >= len(plan):
+            if int(old.name.split("_")[1]) >= len(plist):
                 import shutil; shutil.rmtree(old)
+    # scenes that are skipped now leave no clips behind
+    for old in (ep / "shots").glob("*_*"):
+        if int(old.name.split("_")[0]) not in pieces and not sel:
+            import shutil; shutil.rmtree(old)
     return shots, skipped
 
 
@@ -202,11 +316,11 @@ def frame_overlay(script):
     sh = Image.new("RGBA", (W, H), INK + (255,)); sh.putalpha(g.resize((W, H)))
     im = Image.alpha_composite(im, sh)
     d = ImageDraw.Draw(im)
-    f = font("SemiBold", 30)
+    f = font("Bold", 44)
     badge = f"{CFG['series_title']}  ·  {script['subtitle']}"
-    bw = int(tw(d, badge, f)) + 56
-    im.alpha_composite(panel((bw, 60), 30, INK + (150,), GOLD, 2), (56, 230))
-    put(d, badge, f, 56 + bw / 2, 239, GOLD)
+    bw = int(tw(d, badge, f)) + 70
+    im.alpha_composite(panel((bw, 84), 42, INK + (170,), GOLD, 3), (56, 210))
+    put(d, badge, f, 56 + bw / 2, 222, GOLD)
     return im
 
 
@@ -227,7 +341,13 @@ def groups_of(text):
     return [" ".join(g) for g in out]
 
 
-def sub_image(speaker, text):
+SUB_Y = CFG["video"].get("sub_y", 1250)   # top of the subtitle strip (text starts ~90 px lower)
+
+
+GOLD = (255, 214, 120)
+
+
+def sub_image(speaker, text, color=(255, 255, 255)):
     im = Image.new("RGBA", (W, 420), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     f = font("Black", 92)
@@ -235,10 +355,10 @@ def sub_image(speaker, text):
     y = 90
     if speaker != "narrator":
         name, col = SPEAKERS[speaker]
-        nf = font("Bold", 34)
-        nw = int(tw(d, name, nf)) + 50
-        im.alpha_composite(panel((nw, 54), 27, col + (255,)), ((W - nw) // 2, 8))
-        put(d, name, nf, W / 2, 14, INK)
+        nf = font("Bold", 48)
+        nw = int(tw(d, name, nf)) + 64
+        im.alpha_composite(panel((nw, 72), 36, col + (255,)), ((W - nw) // 2, 0))
+        put(d, name, nf, W / 2, 7, INK)
     shadow = Image.new("RGBA", im.size, (0, 0, 0, 0))
     sd = ImageDraw.Draw(shadow)
     yy = y
@@ -248,7 +368,7 @@ def sub_image(speaker, text):
     im.alpha_composite(shadow)
     d = ImageDraw.Draw(im)
     for ln in lines:
-        put(d, ln, f, W / 2, y, (255, 255, 255), 7, (8, 10, 16)); y += 120
+        put(d, ln, f, W / 2, y, color, 7, (8, 10, 16)); y += 120
     return im
 
 
@@ -363,39 +483,56 @@ def run(cmd, tries=3):
         raise SystemExit(r.stderr[-2500:])
 
 
-def compose_scene(ep, i, sc, script, D, frame_png, tmp):
-    clips = sorted((ep / "shots").glob(f"{i:02d}_*/clip.mp4"))
+LIGHT = "0xFFE6B4"   # colour of the light transition
+
+
+def compose_scene(ep, i, sc, script, D, frame_png, tmp, prev=None):
+    clips = sorted((ep / "shots").glob(f"{i:02d}_*/clip.mp4"), key=lambda c: int(c.parent.name.split("_")[1]))
     lst = tmp / f"l{i:02d}.txt"
     lst.write_text("".join(f"file '{c}'\n" for c in clips))
     audio = ep / "audio" / f"{i:02d}.wav"
-    speech = wav_dur(audio) / TEMPO if audio.exists() else D - PAD
 
-    groups = groups_of(sc["text"])
-    wts = [sum(len(w) + 2 for w in g.split()) + (4 if re.search(r"[.؟?!؛:،]$", g) else 0) for g in groups]
-    tot, t0, timed = sum(wts), 0.04, []
-    avail = speech
-    for g, wt in zip(groups, wts):
-        dd = avail * wt / tot
+    timed = []
+    for g, t0, t1 in sub_timing(ep, i, sc, D):
         p = tmp / f"s{i:02d}_{len(timed)}.png"
-        sub_image(sc["speaker"], g).save(p)
-        timed.append((p, t0, t0 + dd)); t0 += dd
-    timed[-1] = (timed[-1][0], timed[-1][1], D)
-    if sc.get("card", {}).get("type") in ("title", "hook"):
+        hit = any(w in g for w in sc.get("punch", []))
+        sub_image(sc["speaker"], g, GOLD if hit else (255, 255, 255)).save(p)
+        timed.append((p, t0, t1))
+
+    if sc.get("card", {}).get("type") in ("title", "hook") and not sc["card"].get("dur"):
         timed = []   # the card already says it; no duplicate subtitle
 
     inputs = ["-f", "concat", "-safe", "0", "-i", str(lst), "-loop", "1", "-framerate", str(FPS), "-i", str(frame_png)]
     chain = [f"[0:v]fps={FPS},tpad=stop_mode=clone:stop_duration=1,trim=duration={D:.3f},setpts=PTS-STARTPTS[v0]",
              "[v0][1:v]overlay=0:0:shortest=0[v1]"]
     last, idx = "v1", 2
+    if sc.get("tin") == "page" and prev:
+        # the previous picture turns away like a page (to the right, as a Persian book does)
+        pg = tmp / f"pg{i:02d}.png"
+        run(["ffmpeg", "-y", "-loglevel", "error", "-sseof", "-0.1", "-i", str(prev), "-frames:v", "1", "-update", "1", str(pg)])
+        inputs += ["-loop", "1", "-framerate", str(FPS), "-t", "0.7", "-i", str(pg)]
+        chain.append(f"[{idx}:v]format=rgba,colorchannelmixer=aa=1,fade=t=out:st=0.35:d=0.3:alpha=1[pg]")
+        chain.append(f"[{last}][pg]overlay=x='{W}*pow(min(t/0.6,1),1.8)':y=0:eof_action=pass:shortest=0[vp]")
+        last = "vp"; idx += 1
+    fades = []
+    if sc.get("tin") == "light":
+        fades.append(f"fade=t=in:st=0:d=0.45:color={LIGHT}")
+    if sc.get("tout") == "light":
+        fades.append(f"fade=t=out:st={D - 0.3:.3f}:d=0.3:color={LIGHT}")
+    if fades:
+        chain.append(f"[{last}]{','.join(fades)}[vf]"); last = "vf"
     if sc.get("card"):
         p = tmp / f"c{i:02d}.png"
         card_image(sc["card"], sc["text"]).save(p)
         inputs += ["-loop", "1", "-framerate", str(FPS), "-i", str(p)]
-        chain.append(f"[{idx}:v]format=rgba,fade=t=in:st={0 if sc["card"]["type"] == "hook" else 0.15}:d={0.01 if sc["card"]["type"] == "hook" else 0.3}:alpha=1,fade=t=out:st={D-0.35:.2f}:d=0.3:alpha=1[cd]")
+        wo = ""
+        if sc["card"]["type"] in ("source", "arabic"):
+            wo = f"geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='alpha(X,Y)*clip((X-{W}*(1-T/1.4))/60,0,1)',"
+        chain.append(f"[{idx}:v]format=rgba,{wo}fade=t=in:st={0 if sc["card"]["type"] == "hook" else 0.15}:d={0.01 if sc["card"]["type"] == "hook" else 0.3}:alpha=1,fade=t=out:st={min(D, sc["card"].get("dur", D)) - 0.35:.2f}:d=0.3:alpha=1[cd]")
         chain.append(f"[{last}][cd]overlay=0:0:shortest=0[vc]"); last = "vc"; idx += 1
     for j, (p, a, b) in enumerate(timed):
         inputs += ["-loop", "1", "-framerate", str(FPS), "-i", str(p)]
-        chain.append(f"[{last}][{idx}:v]overlay=0:1130:enable='between(t,{a:.3f},{b:.3f})':shortest=0[sb{j}]")
+        chain.append(f"[{last}][{idx}:v]overlay=0:{SUB_Y}:enable='between(t,{a:.3f},{b:.3f})':shortest=0[sb{j}]")
         last = f"sb{j}"; idx += 1
     chain.append(f"[{last}]format=yuv420p[v]")
     if audio.exists():
@@ -421,13 +558,15 @@ def compose(ep, script, sel, silent_ok):
         frame_png = tmp / "frame.png"; frame_overlay(script).save(frame_png)
         segs = []
         for i, sc in enumerate(script["scenes"], 1):
+            if sc.get("skip"):
+                continue
             if sel and i not in sel:
                 continue
             D = scene_duration(ep, i, sc, silent_ok)
             if D is None or not list((ep / "shots").glob(f"{i:02d}_*/clip.mp4")):
                 print(f"scene {i:02d}: skipped (no clip or audio)"); continue
             print(f"scene {i:02d} {D:.1f}s", flush=True)
-            segs.append(compose_scene(ep, i, sc, script, D, frame_png, tmp))
+            segs.append(compose_scene(ep, i, sc, script, D, frame_png, tmp, segs[-1] if segs else None))
         lst = tmp / "all.txt"
         lst.write_text("".join(f"file '{s}'\n" for s in segs))
         music = ROOT / "assets" / "music.mp3"
@@ -441,8 +580,9 @@ def compose(ep, script, sel, silent_ok):
                                        str(sg)], capture_output=True, text=True).stdout)
         total = t
         whoosh = tmp / "whoosh.wav"   # filtered noise swell, made here (no download)
-        run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anoisesrc=d=0.7:c=pink:a=0.5:r=48000",
-             "-af", "highpass=f=300,lowpass=f=4500,afade=t=in:d=0.45:curve=exp,afade=t=out:st=0.45:d=0.25,volume=0.35",
+        run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anoisesrc=d=0.7:c=brown:a=0.6:r=48000",
+             "-af", "highpass=f=120,lowpass=f=1600,afade=t=in:d=0.45:curve=exp,afade=t=out:st=0.45:d=0.25,"
+                    f"volume={CFG['video'].get('whoosh_volume', 0.18)}",
              "-ac", "2", str(whoosh)])
         cuts = [x for x in starts[1:]]
         ins = ["-i", str(joined)]
@@ -462,7 +602,7 @@ def compose(ep, script, sel, silent_ok):
             ins += ["-i", str(whoosh)]
             flt.append(f"[{wi + n}:a]adelay={max(0, int((c - 0.45) * 1000))}:all=1[w{n}]")
             mix.append(f"[w{n}]")
-        flt.append(f"{''.join(mix)}amix=inputs={len(mix)}:duration=first:normalize=0,alimiter=limit=0.95[a]")
+        flt.append(f"{''.join(mix)}amix=inputs={len(mix)}:duration=first:normalize=0,alimiter=limit=0.84:level=disabled[a]")
         run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", ";".join(flt),
              "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)])
     print(out)

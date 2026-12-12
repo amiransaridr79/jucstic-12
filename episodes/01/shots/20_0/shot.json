@@ -1,5 +1,5 @@
 {
- "duration": 4.658,
+ "duration": 4.44,
  "fps": 30,
  "size": [
   1080,
@@ -7,14 +7,28 @@
  ],
  "focal": [
   0.5,
-  0.4
+  0.45
  ],
- "base_zoom": 1.15,
- "push": 0.05,
+ "base_zoom": 1.16,
+ "push": 0.06,
  "drift": [
-  0.0,
-  -0.006
+  -0.06,
+  0.0
  ],
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
+ "fx": {
+  "focus": {
+   "to": "fg",
+   "max": 7
+  },
+  "handheld": {
+   "amp": 0.0035
+  }
+ },
  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
   "count": 230,
@@ -30,12 +44,12 @@
  },
  "layers": [
   {
-   "file": "../../layers/cu_doctor/L0_sky.jpg",
-   "depth": 0.1
+   "file": "../../layers/doctor_question/L0_sky.jpg",
+   "depth": 0.15
   },
   {
-   "file": "../../layers/cu_doctor/L2_mid.png",
-   "depth": 0.6
+   "file": "../../layers/doctor_question/L2_mid.png",
+   "depth": 1.0
   }
  ]
 }

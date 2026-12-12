@@ -1,65 +1,57 @@
 {
- "duration": 1.453,
+ "duration": 2.295,
  "fps": 30,
  "size": [
   1080,
   1920
  ],
  "focal": [
-  0.6,
-  0.4
+  0.45,
+  0.5
  ],
- "base_zoom": 1.04,
- "push": 0.18,
+ "base_zoom": 1.24,
+ "push": -0.2,
  "drift": [
   0.0,
-  -0.006
+  0.0125
  ],
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
+ "fx": {
+  "rays": {
+   "origin": [
+    0.97,
+    0.02
+   ],
+   "dir": 122,
+   "spread": 16,
+   "layer": 0,
+   "alpha": 0.32
+  }
+ },
  "grade": "format=gray,format=rgb24,colorchannelmixer=rr=1:rg=0:rb=0:gr=0.13:gg=0:gb=0:br=0.08:bg=0:bb=0,eq=contrast=1.25:brightness=0.03,noise=alls=7:allf=t+u,vignette=PI/4",
  "dust": {
-  "count": 200,
+  "count": 230,
   "color": [
    255,
-   214,
-   150
+   222,
+   175
   ],
   "speed": [
-   0.008,
-   -0.008
-  ]
- },
- "sun": {
-  "screen": true,
-  "pos": [
-   0.55,
-   0.45
-  ],
-  "radius": 0.5,
-  "color": [
-   255,
-   180,
-   90
-  ],
-  "alpha": [
-   0.08,
-   0.26
+   0.012,
+   -0.006
   ]
  },
  "layers": [
   {
-   "file": "../../layers/lamps_twelve/filled/L0_sky.jpg",
-   "depth": 0.1
+   "file": "../../layers/book_light/L0_sky.jpg",
+   "depth": 0.15
   },
   {
-   "file": "../../layers/lamps_twelve/filled/L1_far.png",
-   "depth": 0.3
-  },
-  {
-   "file": "../../layers/lamps_twelve/filled/L2_mid.png",
-   "depth": 0.6
-  },
-  {
-   "file": "../../layers/lamps_twelve/filled/L3_front.png",
+   "file": "../../layers/book_light/L2_mid.png",
    "depth": 1.0
   }
  ]

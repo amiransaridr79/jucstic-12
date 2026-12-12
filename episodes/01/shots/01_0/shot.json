@@ -1,5 +1,5 @@
 {
- "duration": 1.453,
+ "duration": 2.295,
  "fps": 30,
  "size": [
   1080,
@@ -9,12 +9,25 @@
   0.6,
   0.45
  ],
- "base_zoom": 1.04,
- "push": 0.18,
+ "base_zoom": 1.2,
+ "push": 0.213,
  "drift": [
   0.0,
-  -0.006
+  -0.015
  ],
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
+ "fx": {
+  "handheld": {
+   "amp": 0.003
+  },
+  "vertigo": {
+   "amount": 0.14
+  }
+ },
  "grade": "noise=alls=7:allf=t+u,vignette=PI/5",
  "dust": {
   "count": 260,

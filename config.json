@@ -5,7 +5,10 @@
     "height": 1920,
     "fps": 30,
     "pad_seconds": 0.45,
-    "music_volume": 0.12
+    "music_volume": 0.12,
+    "whoosh_volume": 0.18,
+    "sub_y": 1400,
+    "voice_tempo": 1.1
   },
   "fonts": {
     "vazir": "assets/fonts/Vazirmatn-{}.ttf",

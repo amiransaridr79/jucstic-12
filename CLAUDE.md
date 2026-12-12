@@ -16,7 +16,9 @@
 ## سبک نهایی (جزئیات: `docs/style-guide.md`)
 
 سینمایی فوتورئال با حرکت پارالاکس چندلایه (2.5D)، گرد و نور و دانه‌ی فیلم، زیرنویس کلمه‌به‌کلمه‌ی درشت سفید (Vazirmatn)، آیات/احادیث با Noto Naskh Arabic. قسمت‌ها کوتاه و پرسرعت.
-رد شده (دوباره پیشنهاد نده): مینیاتور لاجوردی‌طلایی با Ken Burns (پایلوت اول)، واقع‌گرایی سینمایی ساده، انیمیشن سه‌بعدی، موشن‌گرافیک، آبرنگ.
+رد شده (دوباره پیشنهاد نده): مینیاتور لاجوردی‌طلایی با Ken Burns (پایلوت اول)، واقع‌گرایی سینمایی ساده، انیمیشن سه‌بعدی، موشن‌گرافیک، آبرنگ؛ و در حرکت: **حرکتی که جلو می‌رود و به عقب می‌پرد** و **ضربه‌ی زوم روی کلمه‌ی کلیدی** (کلمه‌ی کلیدی فقط طلایی می‌شود).
+
+**حرکت (۱۲ دسامبر ۲۰۲۶، تأییدشده):** یک تصویر که پشت‌سرهم می‌آید (حتی در چند صحنه) یک حرکت پیوسته‌ی دوربین با یک نقطه‌ی نشانه دارد؛ هرگز داخل یک تصویر برش یا شروع دوباره نیست. نوع حرکت به نوبت عوض می‌شود (نزدیک، راست، دور، چپ، بالا) و حرکت حدود دو برابر قبل است. سؤال‌کننده‌ها (مهندس، دکتر، فهیمی) دوربین تندتر، هوشیار آرام‌تر. افکت‌های داخل تصویر (`tools/fx.py`): سوسوی شعله، روشن شدن چراغ‌ها یکی‌یکی، ریزش شن، پرتو نور، مه، نور جاری روی خط، تاب خوردن نخل/پارچه، دالی‌زوم، چرخش، تغییر فوکوس، لرزش دستی، زوم به داخل/بیرون از یک نقطه. گذارها: فلش نور طلایی، ورق خوردن صفحه، نوشته شدن کارت حدیث از راست به چپ. زیرنویس پایین‌تر (`sub_y` = ۱۴۰۰). جزئیات و فیلدهای script.json در `docs/style-guide.md`.
 توجه: `image_style` در `config.json` هنوز متن مینیاتورِ پایلوت اول است و فقط `tools/images.py` آن را می‌خواند؛ پرامپت‌های تصویرِ مسیر فعلی کامل داخل `script.json` هستند. پیش از استفاده از `images.py` با کاربر هماهنگ کن.
 
 ## ساختار
@@ -29,7 +31,7 @@ source/034.pdf       کتاب
 assets/fonts/        فونت‌ها (داخل پروژه تا روی هر سیستمی یکسان رندر شود)
 assets/music.mp3     موسیقی زمینه (+ music_CREDIT.txt)
 episodes/NN/
-  script.json        متن قسمت: images{key: {file|prompt}}، scenes[{speaker,text,shot,style,card}]
+  script.json        متن قسمت: images{key: {file|prompt}}، scenes[{speaker,text,shot,style,card,skip,fx,tin,tout,enter,exit,punch}]
   script.md          نسخه‌ی خواندنی متن
   images/            تصویر هر key (از Flow nano3)
   edits/             <key>_green.jpg و <key>_plate.jpg (روش لایه‌ی Chrome)
@@ -38,7 +40,7 @@ episodes/NN/
   audio/             NN.wav صدای هر صحنه
   flow_ids.json, layers_log.json
 output/EPNN.mp4      خروجی نهایی (در git نیست)
-tools/               همه‌ی اسکریپت‌ها
+tools/               همه‌ی اسکریپت‌ها (parallax.py حرکت لایه‌ها، fx.py افکت‌ها، render_ep.py برنامه‌ریزی نماها و ترکیب)
 .claude/memory/      حافظه‌ی Claude (در git)
 .claude/claude-data/ چت‌ها و داده‌ی جلسه‌ها (در git نیست؛ با Syncthing/rsync منتقل شود)
 ```
@@ -50,7 +52,8 @@ tools/               همه‌ی اسکریپت‌ها
 3. **تصویر**: در Google Flow با مدل nano3، پروژه‌ی `GFLOW_PROJECT` در `.env`. از طریق Claude in Chrome (پایین). مسیر gflow: `tools/flow_gen_ids.py` / `tools/flow_images.py`.
 4. **لایه‌ها**: `python3 tools/flow_layers.py episodes/NN` (`gflow image layers`)؛ اگر نشد روش Chrome: دو edit در Flow ← `edits/` ← `python3 tools/green_layers.py episodes/NN` → `L0_sky.jpg` و `L2_mid.png`.
 5. **پر کردن درز لایه‌ها**: `python3 tools/fill_holes.py episodes/NN`.
-6. **رندر**: `python3 tools/render_ep.py episodes/NN shots` (کلیپ‌های پارالاکس، موازی، کش‌شده) سپس `... compose` (زیرنویس، کارت‌ها، صدا، موسیقی) → `output/EPNN.mp4`. یا `all`. گزینه‌ها: `--only 1,2` `--workers 6` `--silent-ok`.
+6. **افکت‌ها**: افکت هر تصویر در `FXMAP` داخل `tools/render_ep.py` (مختصات = کسری از تصویر)، افکت هر صحنه و گذارها در `script.json`. برای تصویر تازه جای شعله/نور/خط را با یک شبکه‌ی مختصات روی تصویر پیدا کن.
+7. **رندر**: `python3 tools/render_ep.py episodes/NN shots` (کلیپ‌های پارالاکس، موازی، کش‌شده) سپس `... compose` (زیرنویس، کارت‌ها، صدا، موسیقی) → `output/EPNN.mp4`. یا `all`. گزینه‌ها: `--only 1,2` `--workers 6` `--silent-ok`.
 
 قدیمی (پایلوت اول، سبک رد‌شده): `tools/build.sh` = `images.py` (Gemini image) + `tts.py` + `render.py` (Ken Burns). فقط اگر کاربر خواست.
 

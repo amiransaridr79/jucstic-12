@@ -1,5 +1,5 @@
 {
- "duration": 1.56,
+ "duration": 5.076,
  "fps": 30,
  "size": [
   1080,
@@ -9,13 +9,35 @@
   0.5,
   0.4
  ],
- "base_zoom": 1.04,
- "push": 0.135,
+ "base_zoom": 1.16,
+ "push": 0.056,
  "drift": [
-  0.0,
-  -0.006
+  0.0563,
+  0.0
  ],
- "grade": "format=gray,format=rgb24,colorchannelmixer=rr=1:rg=0:rb=0:gr=0.13:gg=0:gb=0:br=0.08:bg=0:bb=0,eq=contrast=1.25:brightness=0.03,noise=alls=7:allf=t+u,vignette=PI/4",
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
+ "fx": {
+  "flicker": {
+   "lights": [
+    [
+     0.72,
+     0.32,
+     0.08
+    ]
+   ],
+   "layer": 0,
+   "alpha": 0.35
+  },
+  "focus": {
+   "to": "fg",
+   "max": 7
+  }
+ },
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
   "count": 230,
   "color": [
@@ -31,11 +53,11 @@
  "layers": [
   {
    "file": "../../layers/cu_hooshyar/L0_sky.jpg",
-   "depth": 0.1
+   "depth": 0.15
   },
   {
    "file": "../../layers/cu_hooshyar/L2_mid.png",
-   "depth": 0.6
+   "depth": 1.0
   }
  ]
 }

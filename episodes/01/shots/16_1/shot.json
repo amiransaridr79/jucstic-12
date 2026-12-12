@@ -1,5 +1,5 @@
 {
- "duration": 4.406,
+ "duration": 4.805,
  "fps": 30,
  "size": [
   1080,
@@ -9,12 +9,17 @@
   0.5,
   0.5
  ],
- "base_zoom": 1.04,
- "push": 0.08,
+ "base_zoom": 1.14,
+ "push": 0.063,
  "drift": [
   0.0,
-  -0.006
+  -0.0405
  ],
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
   "count": 230,
@@ -31,11 +36,11 @@
  "layers": [
   {
    "file": "../../layers/mosque_hands/L0_sky.jpg",
-   "depth": 0.1
+   "depth": 0.15
   },
   {
    "file": "../../layers/mosque_hands/L2_mid.png",
-   "depth": 0.6
+   "depth": 1.0
   }
  ]
 }

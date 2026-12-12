@@ -25,6 +25,7 @@ SHOT.json (paths relative to the json file):
 import argparse, json, math, random, subprocess, sys
 from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
+import fx as FX
 
 
 def ease(t):  # smooth start and stop
@@ -48,11 +49,16 @@ def load_layer(spec, base):
 
 
 def view_box(W, H, s, focal, shift):
-    """Source rectangle seen at zoom s, pushing toward `focal`, shifted by `shift`."""
+    """Source rectangle seen at zoom s, pushing toward `focal`, shifted by `shift`.
+    Kept inside the image so a move never shows an empty edge."""
     fx, fy = focal[0] * W, focal[1] * H
+    w, h = W / s, H / s
     x0 = fx * (1 - 1 / s) + shift[0] * W
     y0 = fy * (1 - 1 / s) + shift[1] * H
-    return (x0, y0, x0 + W / s, y0 + H / s)
+    if s >= 1:
+        x0 = min(max(x0, 0), W - w)
+        y0 = min(max(y0, 0), H - h)
+    return (x0, y0, x0 + w, y0 + h)
 
 
 def dot_sprite(r, color, blur):
@@ -118,16 +124,33 @@ def main():
           "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", str(out)]
     proc = subprocess.Popen(ff, stdin=subprocess.PIPE)
 
+    # "range": the part [a, b] of one longer camera move that this clip shows, so clips
+    # cut from the same move join without a jump; "t_offset": seconds into that move (dust)
+    ra, rb = S.get("range", [0.0, 1.0])
+    t_off = S.get("t_offset", 0.0)
+    fxs = S.get("fx", {})
+    els = FX.Elements(fxs, OW, OH)
+    clip_len = n / fps
     for i in range(n):
         t = i / max(1, n - 1)
-        e = ease(t)
+        e = ease(ra + (rb - ra) * (i / n))
         frame = Image.new("RGBA", (OW, OH), (0, 0, 0, 255))
         boxes = []
-        for im, d in layers:
-            s = z0 + push * d * e
-            box = view_box(W, H, s, focal, (drift[0] * d * e, drift[1] * d * e))
+        sec_all = t_off + i / fps
+        for li, (im, d) in enumerate(layers):
+            dz, dx, dy, foc = FX.layer_motion(fxs, d, e, sec_all, i / fps, clip_len)
+            s = max(1.0, z0 + push * d * e + dz)
+            box = view_box(W, H, s, foc or focal, (drift[0] * d * e + dx, drift[1] * d * e + dy))
             boxes.append(box)
-            frame.alpha_composite(im.transform((OW, OH), Image.EXTENT, box, Image.BILINEAR))
+            lay = im.transform((OW, OH), Image.EXTENT, box, Image.BILINEAR)
+            lay = els.sway(lay, sec_all, li)
+            br = FX.focus_blur(fxs, d, e)
+            if br > 0.3:
+                small = lay.resize((OW // 4, OH // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(br / 4))
+                lay = small.resize((OW, OH), Image.BILINEAR)
+            frame.alpha_composite(lay)
+            if li == 0:
+                els.after_back(frame, sec_all)
             if glow and not sun.get("screen") and len(boxes) - 1 == sun.get("layer", 0):
                 bx = boxes[-1]
                 sx = (sun["pos"][0] * W - bx[0]) / (bx[2] - bx[0]) * OW
@@ -144,9 +167,10 @@ def main():
             g = glow.copy()
             g.putalpha(g.getchannel("A").point(lambda v: int(v * k)))
             frame.alpha_composite(g, (int(sun["pos"][0] * OW - g.width / 2), int(sun["pos"][1] * OH - g.height / 2)))
+        els.front(frame, sec_all, e, boxes, W, H)
         if dust:
             vx, vy = dust.get("speed", [0.01, -0.005])
-            sec = i / fps
+            sec = t_off + i / fps
             for p in parts:
                 x = (p["x"] + vx * p["sp"] * sec + p["wob"] * math.sin(sec * 0.9 + p["ph"])) % 1.0
                 y = (p["y"] + vy * p["sp"] * sec + p["wob"] * math.cos(sec * 0.7 + p["ph"])) % 1.0

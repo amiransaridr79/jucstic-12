@@ -1,5 +1,5 @@
 {
- "duration": 3.889,
+ "duration": 5.638,
  "fps": 30,
  "size": [
   1080,
@@ -9,12 +9,37 @@
   0.5,
   0.4
  ],
- "base_zoom": 1.5,
- "push": 0.06,
+ "base_zoom": 1.16,
+ "push": 0.045,
  "drift": [
-  0.0,
-  -0.006
+  0.045,
+  0.0
  ],
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
+ "fx": {
+  "rays": {
+   "origin": [
+    0.7,
+    -0.05
+   ],
+   "dir": 105,
+   "spread": 18,
+   "layer": 0,
+   "alpha": 0.2
+  },
+  "exit": {
+   "to": [
+    0.62,
+    0.45
+   ],
+   "dur": 0.55,
+   "amount": 1.1
+  }
+ },
  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
   "count": 230,

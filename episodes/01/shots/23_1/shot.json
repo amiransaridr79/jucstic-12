@@ -1,5 +1,5 @@
 {
- "duration": 2.945,
+ "duration": 4.074,
  "fps": 30,
  "size": [
   1080,
@@ -9,12 +9,35 @@
   0.5,
   0.45
  ],
- "base_zoom": 1.04,
- "push": 0.1,
+ "base_zoom": 1.16,
+ "push": 0.068,
  "drift": [
-  0.0,
-  -0.006
+  -0.0675,
+  0.0
  ],
+ "range": [
+  0.0,
+  0.3852
+ ],
+ "t_offset": 0.0,
+ "fx": {
+  "flicker": {
+   "lights": [
+    [
+     0.43,
+     0.6,
+     0.14
+    ],
+    [
+     0.6,
+     0.48,
+     0.06
+    ]
+   ],
+   "layer": -1,
+   "alpha": 0.55
+  }
+ },
  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
   "count": 230,
@@ -31,11 +54,11 @@
  "layers": [
   {
    "file": "../../layers/lamp_flame/L0_sky.jpg",
-   "depth": 0.1
+   "depth": 0.15
   },
   {
    "file": "../../layers/lamp_flame/L2_mid.png",
-   "depth": 0.6
+   "depth": 1.0
   }
  ]
 }

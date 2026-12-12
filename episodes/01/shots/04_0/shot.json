@@ -1,5 +1,5 @@
 {
- "duration": 2.63,
+ "duration": 3.461,
  "fps": 30,
  "size": [
   1080,
@@ -9,12 +9,17 @@
   0.5,
   0.6
  ],
- "base_zoom": 1.04,
- "push": 0.08,
+ "base_zoom": 1.14,
+ "push": 0.07,
  "drift": [
   0.0,
-  -0.006
+  -0.045
  ],
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
  "grade": "colorbalance=rs=-0.05:bs=0.07:rm=-0.04:bm=0.05,eq=saturation=0.93,noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
   "count": 160,
