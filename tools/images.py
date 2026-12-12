@@ -46,7 +46,7 @@ def main():
     model = env().get("GEMINI_IMAGE_MODEL", "gemini-2.5-flash-image")
     cfg = settings()
     ep = Path(a.episode_dir)
-    script = json.loads((ep / "script.json").read_text())
+    script = json.loads((ep / "script.json").read_text(encoding="utf-8"))
     out = ep / "images"; out.mkdir(exist_ok=True)
     for name, prompt in script["images"].items():
         if a.only and name != a.only:

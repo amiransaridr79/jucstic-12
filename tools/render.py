@@ -10,20 +10,20 @@ import argparse, json, re, subprocess, tempfile, wave
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-from config import ROOT, path, settings
+from config import ROOT, font_path, settings
 
 CFG = settings()
 W, H, FPS = CFG["video"]["width"], CFG["video"]["height"], CFG["video"]["fps"]
 PAD = CFG["video"]["pad_seconds"]  # silence after each line, seconds
-VZ = path(CFG["fonts"]["vazir"])
-NASKH = path(CFG["fonts"]["arabic"])
+VZ = CFG["fonts"]["vazir"]          # one file per weight: {} = Bold, Black, ... (config.font_path)
+NASKH = font_path(CFG["fonts"]["arabic"])
 GOLD, IVORY, INK = (226, 186, 104), (250, 244, 230), (14, 20, 38)
 SPEAKERS = {k: (v["name"], tuple(v["color"])) for k, v in CFG["speakers"].items()}
 FA_DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
 
 
 def font(weight, size):
-    return ImageFont.truetype(VZ.format(weight), size)
+    return ImageFont.truetype(font_path(VZ.format(weight)), size)
 
 
 def tw(draw, text, f):
@@ -203,7 +203,7 @@ def wav_dur(p):
 
 
 def run(cmd):
-    r = subprocess.run(cmd, capture_output=True, text=True)
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode:
         raise SystemExit(r.stderr[-2000:])
 
@@ -271,7 +271,7 @@ def main():
     ap.add_argument("--scenes", help="e.g. 1-3")
     a = ap.parse_args()
     ep = Path(a.episode_dir).resolve()
-    script = json.loads((ep / "script.json").read_text())
+    script = json.loads((ep / "script.json").read_text(encoding="utf-8"))
     out = Path(a.out or ROOT / "output" / f"EP{script['episode']:02d}.mp4").resolve()
     out.parent.mkdir(parents=True, exist_ok=True)
     sel = None
@@ -286,7 +286,7 @@ def main():
                 continue
             print(f"scene {i:02d}"); segs.append(render_scene(i, sc, ep, tmp, frame_png, script))
         lst = tmp / "list.txt"
-        lst.write_text("".join(f"file '{s}'\n" for s in segs))
+        lst.write_text("".join(f"file '{Path(s).as_posix()}'\n" for s in segs), encoding="utf-8", newline="\n")
         joined = tmp / "joined.mp4"
         run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
              "-c", "copy", str(joined)])

@@ -23,11 +23,11 @@ def main():
     ap.add_argument("--only")
     a = ap.parse_args()
     ep = Path(a.episode_dir).resolve()
-    script = json.loads((ep / "script.json").read_text())
+    script = json.loads((ep / "script.json").read_text(encoding="utf-8"))
     e = env()
     style_tail = ""  # prompts in script.json are already complete
     ids_path = ep / "flow_ids.json"
-    ids = json.loads(ids_path.read_text()) if ids_path.exists() else {}
+    ids = json.loads(ids_path.read_text(encoding="utf-8")) if ids_path.exists() else {}
     only = set(a.only.split(",")) if a.only else None
     todo = [(k, v["prompt"]) for k, v in script["images"].items()
             if "prompt" in v and k not in ids and (not only or k in only)]
@@ -41,7 +41,7 @@ def main():
         cmd = [gflow_bin(), "image", "t2i", prompt, "--profile", e["GFLOW_PROFILE"],
                "--project", e["GFLOW_PROJECT"], "--model", e.get("GFLOW_IMAGE_MODEL", "nano3"),
                "--aspect", "9:16", "--out-file", str(out), "--json"]
-        r = subprocess.run(cmd, capture_output=True, text=True,
+        r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace",
                            env={**os.environ, "GFLOW_CLI_UPDATE_CHECK": "0"})
         text = r.stdout + r.stderr
         m = UUID.findall(re.sub(r".*?image/", "image/", text)) if "image/" in text else []
@@ -53,7 +53,7 @@ def main():
             mj = re.search(r'"media_id"\s*:\s*"(' + UUID.pattern + ')"', text)
             mid = mj.group(1) if mj else None
         ids[k] = {"media_id": mid, "saved": out.exists(), "exit": r.returncode}
-        ids_path.write_text(json.dumps(ids, ensure_ascii=False, indent=1))
+        ids_path.write_text(json.dumps(ids, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
         print(f"{k}: media_id={mid} saved={out.exists()} exit={r.returncode}", flush=True)
         if mid is None and not out.exists():
             print("   no id and no file; tail:", text[-300:].replace("\n", " "), flush=True)

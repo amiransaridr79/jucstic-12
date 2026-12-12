@@ -86,7 +86,7 @@ def main():
 
     shot_path = Path(a.shot).resolve()
     base = shot_path.parent
-    S = json.loads(shot_path.read_text())
+    S = json.loads(shot_path.read_text(encoding="utf-8"))
     OW, OH = S.get("size", [1080, 1920])
     fps = S.get("fps", 30)
     if a.preview:
