@@ -10,3 +10,7 @@ __pycache__/
 *.wav
 *.png
 *.jpg
+
+# داده‌های Claude برای این پروژه (چت‌ها، تاریخچه، لاگ‌ها) — داخل پروژه نگه داشته می‌شوند ولی در git نمی‌روند.
+# حافظه (.claude/memory) ردیابی می‌شود. راه‌اندازی روی سیستم جدید: tools/link_claude_data.sh
+.claude/claude-data/
