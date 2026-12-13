@@ -121,10 +121,38 @@ def api_keys():
     return out
 
 
+_AMF = None
+
+
+def amf_works():
+    """True if ffmpeg can really encode with h264_amf on this machine (AMD GPU + driver).
+    config.json is shared by every machine, so "amf" there must not break one without it.
+    Checked once with a tiny test encode; the answer is kept per machine in .cache/."""
+    global _AMF
+    if _AMF is None:
+        import platform, subprocess
+        mark = ROOT / ".cache" / f"amf_{platform.node() or 'host'}.txt"
+        if mark.exists():
+            _AMF = read(mark).strip() == "yes"
+        else:
+            try:
+                r = subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "color=black:s=256x256:d=0.2",
+                                    "-c:v", "h264_amf", "-f", "null", "-"],
+                                   capture_output=True, stdin=subprocess.DEVNULL, timeout=30)
+                _AMF = r.returncode == 0
+            except (OSError, subprocess.TimeoutExpired):
+                _AMF = False
+            write(mark, "yes\n" if _AMF else "no\n")
+            if not _AMF:
+                print("h264_amf روی این سیستم کار نمی‌کند؛ خروجی با libx264 (CPU) ساخته می‌شود.", file=sys.stderr)
+    return _AMF
+
+
 def video_codec_args(crf=18, maxrate=None):
     """ffmpeg video-encoder arguments. config.json -> video.encoder: "amf" uses the AMD GPU
-    (h264_amf, constant-QP), anything else the CPU (libx264, CRF)."""
-    if settings().get("video", {}).get("encoder") == "amf":
+    (h264_amf, constant-QP) where it works (amf_works), else and for any other value the CPU
+    (libx264, CRF). Delete .cache/amf_<machine>.txt to check the GPU again (e.g. after a driver fix)."""
+    if settings().get("video", {}).get("encoder") == "amf" and amf_works():
         q = int(crf) - 2
         return ["-c:v", "h264_amf", "-quality", "quality", "-rc", "cqp",
                 "-qp_i", str(q), "-qp_p", str(q + 2), "-qp_b", str(q + 4), "-pix_fmt", "yuv420p"]
