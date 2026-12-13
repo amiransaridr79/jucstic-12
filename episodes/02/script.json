@@ -1,0 +1,1168 @@
+{
+ "episode": 2,
+ "version": 2,
+ "title": "احادیث مهدی در کتب اهل سنت",
+ "subtitle": "قسمت دوم",
+ "book_pages": "۲۵ تا ۳۹",
+ "series_nav": [
+  "آغاز عقیده به مهدی",
+  "احادیث در کتب اهل سنت",
+  "مهدی‌های دروغین",
+  "…"
+ ],
+ "images": {
+  "meeting4": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Present-day Tehran, night, a warm Iranian living room lit by a single floor lamp. Four men sit in a circle on armchairs around a low table with tea glasses and a fruit bowl: a calm grey-bearded teacher in his sixties in a dark jacket and white shirt holding an old open book and speaking; a curious engineer in his thirties in a dark sweater leaning forward; a serious doctor in his fifties with glasses and arms crossed; and a dignified older man with a short white beard in a grey suit listening thoughtfully. Persian carpet, bookshelves with old volumes, teal blue shadows from the window against amber lamplight, shallow depth of field, film grain, intimate documentary mood. No text, no letters, no watermark.",
+   "reuse_from": "01"
+  },
+  "cu_fahimi": {
+   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). Close-up of the elderly man with white beard in the grey suit, polite but sceptical expression, warm lamp light. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
+   "ref": "meeting4",
+   "reuse_from": "01"
+  },
+  "cu_hooshyar": {
+   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). Close-up of the grey-bearded man in the dark jacket and white shirt holding an open book, calm kind expression, warm lamp light, living-room bokeh behind. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
+   "ref": "meeting4",
+   "reuse_from": "01"
+  },
+  "cu_doctor": {
+   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). Close-up of the man with glasses and grey hair in the dark navy jacket, arms crossed, serious thoughtful expression, warm lamp light. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
+   "ref": "meeting4",
+   "reuse_from": "01"
+  },
+  "library_hands": {
+   "prompt": "Extreme close-up of an old scholar's weathered hands turning the page of an ancient hand-written manuscript by the light of a brass oil lamp, dust in the light, the script is blurred and unreadable. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
+   "ref": null,
+   "reuse_from": "01"
+  },
+  "scrolls_cities": {
+   "prompt": "Many ancient scrolls and leather-bound books from different lands piled on a wooden table over an old hand-drawn map, candle light, warm amber tones, writing blurred and unreadable. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
+   "ref": null,
+   "reuse_from": "01"
+  },
+  "earth_dawn": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Dawn breaking over a vast landscape of old cities, rivers and mountains seen from a high cliff; golden sunlight sweeps across the land pushing away a dark storm that still covers the far edge of the horizon, rays of light through clouds, sense of hope and justice arriving, epic scale, film grain. No people in close view. No text, no watermark.",
+   "reuse_from": "01"
+  },
+  "hadith_books": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. An ancient library at night: towering wooden shelves full of old leather-bound Arabic manuscripts and scrolls from many different lands, several open manuscripts on a reading desk in the foreground under a single oil lamp, warm amber pools of light, deep shadows, floating dust in light beams, shallow depth of field, film grain. No readable text in focus, no watermark.",
+   "reuse_from": "01"
+  },
+  "meeting_end": {
+   "prompt": "Same four men as in the reference image; wide shot of them around the low table late at night, tea glasses, lamps.",
+   "reuse_from": "01"
+  },
+  "sahih_volumes": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Two massive ancient leather-bound hadith volumes with gilded Islamic geometric tooling lie closed on a carved wooden folding lectern in a dark stone hall of an old madrasa; a single shaft of dusty light from a high window falls on them, deep teal shadows against warm gold, dust particles floating. No people. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "caliph_court": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A dim torch-lit hall of an early Islamic caliph's palace: armed guards with spears stand in a row in the shadows, heavy dark red curtains, and small in the foreground a robed scholar kneels with his head bowed, holding a closed book against his chest. Oppressive, fearful mood, faces in shadow. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "tirmidhi_scribe": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A medieval hadith scholar in a white turban, seen from behind over his shoulder, copying an Arabic manuscript by an oil lamp in a mud-brick room of an old Central Asian town at night, reed pens and inkwell, stacks of manuscripts, the script blurred and unreadable, warm amber light against cold blue window. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "last_sun": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A giant red sun sinking at the edge of a vast empty desert; in the foreground an antique brass hourglass half buried in sand, its last grains falling, long shadows, wind lifting fine sand, epic and solemn. No people. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "rain_earth": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Heavy silver rain falling over a vast valley where cracked desert ground turns into lush green fields and wildflowers, sunbeams breaking through dark clouds, a river overflowing with life, hopeful and majestic. No people. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "ibn_khaldun": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A 14th-century North African Muslim historian in a white turban and cream burnous writes at a low desk in a Maghrebi study with horseshoe arches and zellige tiles, night, candle and oil lamp, stacks of manuscripts, seen in three-quarter back view, quill in hand, contemplative. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "quill_strike": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Extreme close-up of a reed pen drawing a harsh black ink line through one entry of an old handwritten Arabic list of names, ink bleeding into the paper, candlelight, the script blurred and unreadable, dramatic and cold. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "kufa_teacher": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. An old hadith teacher sits on a reed mat in the courtyard of an early mosque in Kufa at dawn, students around him writing on parchment, mud-brick walls and palm-trunk columns, seen from behind and from a distance, soft blue morning light and dust. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "karbala_commander": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. An armored early-Islamic army commander on a dark horse seen strictly from behind on a ridge at dusk, looking down on a vast army camp, dark banners and smoke rising over a desert plain near a river, blood-red sky, ominous and heavy. Face never visible. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "balance_scale": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. An antique brass balance scale standing in darkness; on one pan lies an old closed manuscript, the other pan is empty and raised high, dramatic gold rim light, floating dust, judgment and fairness. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "minaret_light": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Dawn over an ancient walled Middle Eastern city with a tall white stone minaret; a vertical column of brilliant white light descends from parted clouds onto the top of the minaret, birds circling, pale gold and soft blue tones, sacred and calm. No people visible. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "medina_hand": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Torch-lit courtyard of a medieval governor's palace in Medina at night: two guards grip the arm of a robed scholar whose hand is held out over a wooden block, a raised sword gleaming, other robed jurists on their knees pleading, faces in shadow, tense dramatic moment. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "torn_page": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A single page torn out of an ancient handwritten book drifts down through darkness, its edges glowing with tiny embers, the script blurred and unreadable, warm orange against deep black. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "candle_out": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A candle that has just been snuffed out beside an old closed book on a wooden desk, a thin ribbon of grey smoke curling up through a dim shaft of light, dark teal shadows. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "sahih_shelf": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A towering old library wall of thousands of handwritten manuscripts on wooden shelves; at eye level two great gilded volumes stand among countless others, a soft beam of light on them, dust floating, vast and humbling. No people. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "chain_broken": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Close-up of a long golden chain lying across an old parchment on a dark table; one link in the middle is cracked open and dark while the rest shine in candlelight, the script on the parchment blurred and unreadable. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "khaldun_hand": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Extreme close-up of a medieval historian's hand with a reed pen drawing a small mark beside a few lines of an old Arabic manuscript by candlelight, the rest of the page in shadow, the script blurred and unreadable. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "fahimi_question": {
+   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). Medium close-up of the dignified older man with the short white beard in the grey suit leaning forward and raising one finger as he objects, the others soft in the background, warm lamp light. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "ref": "meeting4"
+  },
+  "hooshyar_book": {
+   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). Over-the-shoulder close shot of the grey-bearded teacher in the dark jacket opening his old book and pointing to a line on the page, the page blurred and unreadable, warm lamp light, the others listening out of focus. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "ref": "meeting4"
+  },
+  "world_light": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Aerial view of a vast ancient city of domes and flat roofs at dawn; a wave of golden sunlight sweeps across the rooftops from the horizon, pushing back the blue night shadows, mist in the streets, hopeful and epic. No people visible. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "city_watch": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Seen from behind, a crowd of robed people of many ages stands on the flat rooftops and walls of an ancient city at dawn, all looking up toward a distant column of white light in the sky, cloaks moving in the wind, awe. No faces visible. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "medina_waiting": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Night in old Medina: robed men and women stand on the flat mud-brick rooftops holding small oil lanterns, all looking toward the dark horizon as if waiting for someone, palm trees and a thin moon, deep blue night with warm lantern dots. Seen from behind, no faces visible. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "scholars_judging": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Medieval scholars in turbans sit around a low table covered with open manuscripts in a dim madrasa room; one of them points sternly at a line on a page while the others lean in, candlelight, faces in half shadow, the script blurred and unreadable. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "book_light": {
+   "prompt": "A closed ancient leather-bound book on a wooden lectern, a narrow beam of golden light from a high window, dust in the beam.",
+   "reuse_from": "01"
+  }
+ },
+ "scenes": [
+  {
+   "speaker": "narrator",
+   "text": "معتبرترین کتاب‌های حدیثِ اهل سنت، حتی یه بار هم اسمِ «مهدی» رو نیاوردن.",
+   "shot": {
+    "image": "torn_page",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.12,
+    "seq": [
+     {
+      "image": "torn_page",
+      "focal": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "image": "candle_out",
+      "focal": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "image": "sahih_volumes",
+      "focal": [
+       0.5,
+       0.55
+      ]
+     }
+    ]
+   },
+   "style": "hook",
+   "fx": {
+    "torn_page": {
+     "vertigo": {
+      "amount": 0.14
+     }
+    }
+   },
+   "card": {
+    "type": "hook",
+    "fa": "معتبرترین کتاب‌های اهل سنت، اسمِ مهدی رو نیاوردن!"
+   }
+  },
+  {
+   "speaker": "narrator",
+   "text": "پس مهدی، فقط یه باورِ شیعیه؟ چیزی که بعدها ساختن؟",
+   "shot": {
+    "image": "sahih_volumes",
+    "focal": [
+     0.5,
+     0.55
+    ],
+    "push": 0.08
+   },
+   "punch": [
+    "شیعی"
+   ]
+  },
+  {
+   "speaker": "narrator",
+   "text": "دادگسترِ جهان. قسمت دوم.",
+   "shot": {
+    "image": "sahih_volumes",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.05
+   },
+   "skip": true,
+   "card": {
+    "type": "title",
+    "ar": "دادگستر جهان",
+    "fa": "قسمت دوم · احادیث مهدی در کتب اهل سنت",
+    "en": "THE JUST RULER OF THE WORLD"
+   }
+  },
+  {
+   "speaker": "narrator",
+   "text": "همون شب، خونه‌ی آقای مهندس. این بار نوبتِ آقای فهیمی بود، که سنی‌مذهبه.",
+   "shot": {
+    "image": "meeting4",
+    "focal": [
+     0.5,
+     0.55
+    ],
+    "push": 0.07
+   },
+   "tin": "light",
+   "fx": {
+    "*": {
+     "handheld": {
+      "amp": 0.0025
+     }
+    }
+   },
+   "card": {
+    "type": "title",
+    "ar": "دادگستر جهان",
+    "fa": "قسمت دوم · احادیث مهدی در کتب اهل سنت",
+    "en": "THE JUST RULER OF THE WORLD",
+    "dur": 2.8
+   }
+  },
+  {
+   "speaker": "fahimi",
+   "text": "آقای هوشیار، من سنی‌ام؛ و به حدیث‌های شیعه خوش‌بین نیستم.",
+   "shot": {
+    "image": "cu_fahimi",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.05
+   },
+   "fx": {
+    "*": {
+     "handheld": {
+      "amp": 0.003
+     }
+    }
+   },
+   "punch": [
+    "خوش‌بین"
+   ]
+  },
+  {
+   "speaker": "fahimi",
+   "text": "شاید شیعه‌ها اول به مهدی معتقد شدن، بعد براش حدیث ساختن؛ چون توی صحاحِ ما، ازش اثری نیست.",
+   "shot": {
+    "image": "cu_fahimi",
+    "focal": [
+     0.5,
+     0.36
+    ],
+    "push": 0.05
+   },
+   "fx": {
+    "*": {
+     "vertigo": {
+      "amount": 0.16
+     }
+    }
+   },
+   "punch": [
+    "ساختن"
+   ],
+   "card": {
+    "type": "claim",
+    "fa": "ادعا: احادیث مهدی را شیعیان ساخته‌اند"
+   }
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "توی دوره‌ی بنی‌امیه و بنی‌عباس، حرف از اهل‌بیت خطرناک بود. با این حال، کتاب‌های معتبرِ شما بابی دارن به اسمِ مهدی.",
+   "shot": {
+    "image": "cu_hooshyar",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.07,
+    "seq": [
+     {
+      "image": "cu_hooshyar",
+      "focal": [
+       0.5,
+       0.4
+      ],
+      "w": 0.8
+     },
+     {
+      "image": "caliph_court",
+      "focal": [
+       0.5,
+       0.6
+      ]
+     }
+    ]
+   },
+   "fx": {
+    "cu_hooshyar": {
+     "focus": {
+      "to": "fg",
+      "max": 7
+     }
+    }
+   },
+   "punch": [
+    "بابی"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "ترمذی نقل می‌کنه که پیامبر فرمود: دنیا به پایان نمی‌رسد، تا مردی از اهل‌بیتِ من که همنامِ من است، بر عرب حکومت کند. و خودش می‌گه: این حدیث صحیحه.",
+   "shot": {
+    "image": "tirmidhi_scribe",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.07,
+    "seq": [
+     {
+      "image": "tirmidhi_scribe",
+      "focal": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "image": "library_hands",
+      "focal": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "tin": "page",
+   "fx": {
+    "tirmidhi_scribe": {
+     "focus": {
+      "to": "bg",
+      "max": 6
+     }
+    }
+   },
+   "punch": [
+    "صحیحه"
+   ],
+   "card": {
+    "type": "source",
+    "fa": "صحیح ترمذی، ج ۹، باب ما جاء فی المهدی"
+   }
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "ابوداود از امام علی نقل می‌کنه: اگر از عمرِ دنیا فقط یک روز مانده باشد، خدا مردی از اهل‌بیتِ مرا برمی‌انگیزد، تا زمین را پر از عدل کند.",
+   "shot": {
+    "image": "last_sun",
+    "focal": [
+     0.5,
+     0.6
+    ],
+    "push": 0.09,
+    "seq": [
+     {
+      "image": "last_sun",
+      "focal": [
+       0.5,
+       0.6
+      ]
+     },
+     {
+      "image": "world_light",
+      "focal": [
+       0.5,
+       0.45
+      ]
+     }
+    ]
+   },
+   "punch": [
+    "روز"
+   ],
+   "card": {
+    "type": "source",
+    "fa": "سنن ابی داود، ج ۲، کتاب المهدی، ص ۲۰۷"
+   }
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "در زمانِ او، آسمان بارانش را پی‌درپی می‌فرستد، زمین همه‌ی گیاهانش را می‌رویاند، و مُرده‌ها آرزو می‌کنند کاش زنده بودند.",
+   "shot": {
+    "image": "rain_earth",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.07
+   },
+   "tin": "light",
+   "punch": [
+    "زنده"
+   ],
+   "card": {
+    "type": "source",
+    "fa": "البیان، ص ۷۲"
+   }
+  },
+  {
+   "speaker": "fahimi",
+   "text": "ولی نویسنده‌ی «المهدیة فی الاسلام» می‌گه بخاری و مسلم این حدیث‌ها رو نیاوردن، و ابن‌خلدون ضعیف دونستشون.",
+   "shot": {
+    "image": "fahimi_question",
+    "focal": [
+     0.5,
+     0.42
+    ],
+    "push": 0.07,
+    "seq": [
+     {
+      "image": "fahimi_question",
+      "focal": [
+       0.5,
+       0.42
+      ]
+     },
+     {
+      "image": "ibn_khaldun",
+      "focal": [
+       0.5,
+       0.45
+      ]
+     }
+    ]
+   },
+   "fx": {
+    "fahimi_question": {
+     "vertigo": {
+      "amount": 0.16
+     },
+     "handheld": {
+      "amp": 0.0035
+     }
+    }
+   },
+   "punch": [
+    "ضعیف"
+   ],
+   "card": {
+    "type": "claim",
+    "fa": "ادعا: بخاری و مسلم نیاورده‌اند و ابن‌خلدون رد کرده"
+   }
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "اتفاقاً خودِ ابن‌خلدون توی «مقدمه» نوشته: بینِ همه‌ی مسلمون‌ها مشهوره، که آخرالزمان مردی از اهل‌بیتِ پیامبر ظهور می‌کنه.",
+   "shot": {
+    "image": "ibn_khaldun",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.07
+   },
+   "fx": {
+    "*": {
+     "orbit": {
+      "amount": 0.05
+     }
+    }
+   },
+   "punch": [
+    "مشهوره"
+   ],
+   "card": {
+    "type": "source",
+    "fa": "مقدمه ابن خلدون، ص ۳۱۱"
+   }
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "حرفش این بود: اگه یکی از راویانِ یه حدیث ایراد داشت، کلِ حدیث کنار بره. ولی ایرادِ این راوی‌ها چی بود؟",
+   "shot": {
+    "image": "chain_broken",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.07,
+    "seq": [
+     {
+      "image": "chain_broken",
+      "focal": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "image": "scholars_judging",
+      "focal": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "tin": "page",
+   "punch": [
+    "ایراد"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "مثلاً فِطر بن خلیفه. ابن‌خلدون ردش کرده، چون گفتن کمی به تشیع تمایل داشته.",
+   "shot": {
+    "image": "kufa_teacher",
+    "focal": [
+     0.5,
+     0.55
+    ],
+    "push": 0.07
+   },
+   "punch": [
+    "تشیع"
+   ],
+   "card": {
+    "type": "source",
+    "fa": "مقدمه ابن خلدون، ص ۳۱۳"
+   }
+  },
+  {
+   "speaker": "narrator",
+   "text": "یعنی جرمش دروغ‌گویی نبود. جرمش، شیعه بودن بود.",
+   "shot": {
+    "image": "quill_strike",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.1
+   },
+   "style": "beat",
+   "fx": {
+    "*": {
+     "vertigo": {
+      "amount": 0.12
+     }
+    }
+   },
+   "punch": [
+    "شیعه"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "در حالی که عِجلی، از علمای رجال، عمر بن سعد رو «مورد اعتماد» دونسته.",
+   "shot": {
+    "image": "hooshyar_book",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.07
+   },
+   "fx": {
+    "*": {
+     "focus": {
+      "to": "fg",
+      "max": 7
+     }
+    }
+   },
+   "punch": [
+    "اعتماد"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "عمر بن سعد؛ قاتلِ حسین بن علی.",
+   "shot": {
+    "image": "karbala_commander",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.12
+   },
+   "style": "beat",
+   "fx": {
+    "*": {
+     "focus": {
+      "to": "bg",
+      "max": 6
+     }
+    }
+   },
+   "punch": [
+    "قاتلِ"
+   ]
+  },
+  {
+   "speaker": "doctor",
+   "text": "یعنی معیار، راست‌گویی نبود. مذهب بود.",
+   "shot": {
+    "image": "cu_doctor",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.05
+   },
+   "fx": {
+    "*": {
+     "handheld": {
+      "amp": 0.0035
+     }
+    }
+   },
+   "punch": [
+    "مذهب"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "ابن‌حجرِ عسقلانی، از بزرگانِ اهل سنت، خودش نوشته: اگه بینِ منتقد و راوی دشمنیِ عقیده‌ای باشه، نقدش پذیرفته نیست.",
+   "shot": {
+    "image": "balance_scale",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.07
+   },
+   "tin": "page",
+   "punch": [
+    "دشمنیِ"
+   ],
+   "card": {
+    "type": "source",
+    "fa": "لسان المیزان، ج ۱، ص ۱۶"
+   }
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "خیلی از علمای اهل سنت هم این حدیث‌ها رو متواتر، یعنی یقینی، دونستن.",
+   "shot": {
+    "image": "hadith_books",
+    "focal": [
+     0.5,
+     0.7
+    ],
+    "push": 0.07
+   },
+   "fx": {
+    "*": {
+     "focus": {
+      "to": "bg",
+      "max": 7
+     }
+    }
+   },
+   "punch": [
+    "متواتر"
+   ],
+   "card": {
+    "type": "define",
+    "fa": "متواتر"
+   }
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "خیلی از صحابه نقلش کردن، از علی و ابن‌عباس تا سلمان فارسی؛ و دست‌کم هفتاد و دو عالمِ سنی نوشتنش.",
+   "shot": {
+    "image": "scrolls_cities",
+    "focal": [
+     0.5,
+     0.55
+    ],
+    "push": 0.07
+   },
+   "fx": {
+    "*": {
+     "orbit": {
+      "amount": 0.05
+     }
+    }
+   },
+   "punch": [
+    "هفتاد"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "بخاری و مسلم هم هیچ‌وقت قصد نداشتن همه‌ی حدیث‌های صحیح رو جمع کنن.",
+   "shot": {
+    "image": "sahih_shelf",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.07
+   },
+   "fx": {
+    "*": {
+     "focus": {
+      "to": "fg",
+      "max": 6
+     }
+    }
+   },
+   "punch": [
+    "همه‌ی"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "ولی همین دو کتاب، بدونِ اسمِ مهدی، این حدیث رو دارن: چگونه خواهید بود، وقتی عیسی بن مریم میانِ شما فرود آید، و امامتان از خودتان باشد؟",
+   "shot": {
+    "image": "city_watch",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.09,
+    "seq": [
+     {
+      "image": "city_watch",
+      "focal": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "image": "minaret_light",
+      "focal": [
+       0.5,
+       0.4
+      ]
+     }
+    ]
+   },
+   "tin": "light",
+   "punch": [
+    "امامتان"
+   ],
+   "card": {
+    "type": "arabic",
+    "ar": "کَیفَ أنتُم إذا نَزَلَ ابنُ مَریَمَ فیکُم وإمامُکُم مِنکُم",
+    "fa": "صحیح بخاری، ج ۴، باب نزول عیسی · صحیح مسلم، ج ۲"
+   }
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "و حتی ابن‌خلدون، بعد از همه‌ی ایرادهاش، قبول کرده که چند تا از این حدیث‌ها سالمه.",
+   "shot": {
+    "image": "khaldun_hand",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.07
+   },
+   "punch": [
+    "سالمه"
+   ],
+   "card": {
+    "type": "source",
+    "fa": "مقدمه ابن خلدون، ص ۳۲۲"
+   }
+  },
+  {
+   "speaker": "narrator",
+   "text": "پس طبقِ این کتاب: حدیثِ مهدی توی کتاب‌های اهل سنت هست، خیلی از علماشون متواترش دونستن، و بعضی ردها فقط به جرمِ شیعه بودنِ راوی بود.",
+   "shot": {
+    "image": "earth_dawn",
+    "focal": [
+     0.5,
+     0.3
+    ],
+    "push": 0.06,
+    "zoom": 1.2,
+    "seq": [
+     {
+      "image": "earth_dawn",
+      "focal": [
+       0.5,
+       0.3
+      ]
+     },
+     {
+      "image": "book_light",
+      "focal": [
+       0.45,
+       0.5
+      ]
+     }
+    ]
+   },
+   "tin": "page",
+   "punch": [
+    "متواترش"
+   ],
+   "card": {
+    "type": "summary"
+   }
+  },
+  {
+   "speaker": "narrator",
+   "text": "مردم اون‌قدر منتظرِ مهدی بودن، که چند بار اشتباهی یکی رو مهدی دونستن. یه فقیهِ مدینه سرِ همین، حکمِ قطعِ دست گرفت.",
+   "shot": {
+    "image": "medina_waiting",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.1,
+    "seq": [
+     {
+      "image": "medina_waiting",
+      "focal": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "image": "medina_hand",
+      "focal": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "tin": "light",
+   "fx": {
+    "medina_hand": {
+     "handheld": {
+      "amp": 0.004
+     }
+    }
+   },
+   "punch": [
+    "قطعِ"
+   ]
+  },
+  {
+   "speaker": "narrator",
+   "text": "داستانِ مهدی‌های دروغین، قسمتِ بعد. ذخیره کن که از دستت نره.",
+   "shot": {
+    "image": "meeting_end",
+    "focal": [
+     0.5,
+     0.55
+    ],
+    "push": 0.04
+   },
+   "card": {
+    "type": "next",
+    "fa": "قسمت بعد: مهدی‌های دروغین"
+   }
+  }
+ ],
+ "notes": "کتاب (ص ۳۰) «قطن بن خلیفه» چاپ کرده؛ در مقدمه‌ی ابن‌خلدون «فطر بن خلیفه» است. صحنه‌ی وصف چهره (ابوسعید: پیشانی بلند، بینی باریک) برای کوتاهی حذف شد.",
+ "fxmap": {
+  "candle_out": {
+   "rays": {
+    "origin": [
+     0.02,
+     0.0
+    ],
+    "dir": 58,
+    "spread": 16,
+    "layer": 0,
+    "alpha": 0.3
+   },
+   "fog": {
+    "y": [
+     0.0,
+     0.5
+    ],
+    "alpha": 0.18,
+    "color": [
+     190,
+     205,
+     215
+    ],
+    "speed": 0.015
+   }
+  },
+  "tirmidhi_scribe": {
+   "flicker": {
+    "lights": [
+     [
+      0.76,
+      0.56,
+      0.09
+     ]
+    ],
+    "layer": -1,
+    "alpha": 0.55
+   }
+  },
+  "hadith_books": {
+   "flicker": {
+    "lights": [
+     [
+      0.39,
+      0.65,
+      0.1
+     ]
+    ],
+    "layer": -1,
+    "alpha": 0.55
+   }
+  },
+  "ibn_khaldun": {
+   "flicker": {
+    "lights": [
+     [
+      0.83,
+      0.56,
+      0.08
+     ],
+     [
+      0.97,
+      0.6,
+      0.06
+     ]
+    ],
+    "layer": -1,
+    "alpha": 0.5
+   }
+  },
+  "medina_waiting": {
+   "flicker": {
+    "lights": [
+     [
+      0.15,
+      0.65,
+      0.06
+     ],
+     [
+      0.41,
+      0.71,
+      0.06
+     ],
+     [
+      0.5,
+      0.7,
+      0.06
+     ],
+     [
+      0.76,
+      0.65,
+      0.06
+     ]
+    ],
+    "layer": -1,
+    "alpha": 0.55
+   },
+   "sway": {
+    "layer": 0,
+    "y_from": 0.25,
+    "amp": 0.004
+   }
+  },
+  "scholars_judging": {
+   "flicker": {
+    "lights": [
+     [
+      0.78,
+      0.55,
+      0.08
+     ]
+    ],
+    "layer": -1,
+    "alpha": 0.5
+   }
+  },
+  "caliph_court": {
+   "flicker": {
+    "lights": [
+     [
+      0.55,
+      0.42,
+      0.06
+     ],
+     [
+      0.05,
+      0.4,
+      0.06
+     ],
+     [
+      0.97,
+      0.5,
+      0.06
+     ]
+    ],
+    "layer": 0,
+    "alpha": 0.5
+   }
+  },
+  "torn_page": {
+   "flicker": {
+    "lights": [
+     [
+      0.5,
+      0.45,
+      0.3
+     ]
+    ],
+    "layer": -1,
+    "alpha": 0.4
+   }
+  },
+  "minaret_light": {
+   "rays": {
+    "origin": [
+     0.5,
+     -0.02
+    ],
+    "dir": 90,
+    "spread": 12,
+    "layer": 0,
+    "alpha": 0.3
+   }
+  },
+  "city_watch": {
+   "rays": {
+    "origin": [
+     0.5,
+     -0.02
+    ],
+    "dir": 90,
+    "spread": 14,
+    "layer": 0,
+    "alpha": 0.28
+   }
+  },
+  "rain_earth": {
+   "fog": {
+    "y": [
+     0.35,
+     0.8
+    ],
+    "alpha": 0.3,
+    "color": [
+     225,
+     230,
+     235
+    ],
+    "speed": 0.025
+   }
+  },
+  "world_light": {
+   "fog": {
+    "y": [
+     0.5,
+     0.9
+    ],
+    "alpha": 0.35,
+    "color": [
+     255,
+     225,
+     195
+    ],
+    "speed": 0.02
+   }
+  },
+  "last_sun": {
+   "sand": {
+    "x": 0.52,
+    "y0": 0.6,
+    "y1": 0.76
+   },
+   "fog": {
+    "y": [
+     0.5,
+     0.95
+    ],
+    "alpha": 0.3,
+    "color": [
+     235,
+     210,
+     180
+    ],
+    "speed": 0.03
+   }
+  },
+  "sahih_volumes": {
+   "rays": {
+    "origin": [
+     0.8,
+     -0.02
+    ],
+    "dir": 115,
+    "spread": 14,
+    "layer": 0,
+    "alpha": 0.3
+   }
+  },
+  "sahih_shelf": {
+   "rays": {
+    "origin": [
+     0.9,
+     0.0
+    ],
+    "dir": 110,
+    "spread": 18,
+    "layer": 0,
+    "alpha": 0.25
+   }
+  },
+  "karbala_commander": {
+   "fog": {
+    "y": [
+     0.5,
+     0.95
+    ],
+    "alpha": 0.3,
+    "color": [
+     205,
+     165,
+     145
+    ],
+    "speed": 0.025
+   }
+  },
+  "quill_strike": {
+   "handheld": {
+    "amp": 0.003
+   }
+  },
+  "earth_dawn": {
+   "fog": {
+    "y": [
+     0.45,
+     0.9
+    ],
+    "alpha": 0.35,
+    "color": [
+     255,
+     222,
+     190
+    ],
+    "speed": 0.02
+   }
+  }
+ }
+}

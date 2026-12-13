@@ -20,7 +20,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from config import ROOT, font_path, settings
+from config import ROOT, font_path, settings, video_codec_args
 
 CFG = settings()
 W, H, FPS = CFG["video"]["width"], CFG["video"]["height"], CFG["video"]["fps"]
@@ -100,15 +100,66 @@ FXMAP = {
 RHYTHM = {"mohandes": 1.25, "doctor": 1.2, "fahimi": 1.15, "hooshyar": 0.9, "narrator": 1.0}
 
 
+def voiced_track(audio):
+    """(frame seconds, voiced flags) of a wav, in video time (speech is sped up by TEMPO)."""
+    import numpy as np
+    with wave.open(str(audio)) as w:
+        sr, n, ch = w.getframerate(), w.getnframes(), w.getnchannels()
+        x = np.frombuffer(w.readframes(n), dtype=np.int16).astype(np.float32)
+    if ch > 1:
+        x = x.reshape(-1, ch).mean(1)
+    hop = max(1, sr // 100)                       # 10 ms frames
+    m = len(x) // hop
+    rms = np.sqrt((x[:m * hop].reshape(m, hop) ** 2).mean(1))
+    thr = max(0.04 * np.percentile(rms, 95), 1.0)
+    voiced = np.convolve((rms > thr).astype(float), np.ones(5) / 5, mode="same") > 0.4
+    return hop / sr / TEMPO, voiced
+
+
 def sub_timing(ep, i, sc, D):
-    """Subtitle groups with their start / end (seconds in the scene)."""
+    """Subtitle groups with their start / end (seconds in the scene). Words are spread over the
+    time that is really voiced in the recording (pauses and leading silence take no weight),
+    so the text follows the voice instead of an even guess over the whole clip."""
     audio = ep / "audio" / f"{i:02d}.wav"
-    speech = wav_dur(audio) / TEMPO if audio.exists() else D - PAD
     groups = groups_of(sc["text"])
-    wts = [sum(len(w) + 2 for w in g.split()) + (4 if re.search(r"[.؟?!؛:،]$", g) else 0) for g in groups]
+    wts = [max(1, sum(len(w) for w in g.split())) for g in groups]
+    if not audio.exists():
+        speech = D - PAD
+        tot, t0, out = sum(wts), 0.04, []
+        for g, wt in zip(groups, wts):
+            dd = speech * wt / tot
+            out.append([g, t0, t0 + dd]); t0 += dd
+        out[-1][2] = D
+        return out
+    fs, voiced = voiced_track(audio)
+    idx = [k for k, v in enumerate(voiced) if v]
+    if not idx:
+        return [[g, 0.04, D] for g in groups][:1] if len(groups) == 1 else sub_timing_flat(groups, wts, D)
+    vt = [k * fs for k in idx]                    # times (video seconds) of every voiced frame
+    tot, cum, starts = sum(wts), 0.0, []
+    for wt in wts:
+        k = min(len(vt) - 1, int(len(vt) * cum / tot))
+        starts.append(max(0.0, vt[k] - 0.03)); cum += wt
+    starts[0] = max(0.0, vt[0] - 0.06)
+    # snap each inner boundary to the voice onset after a real pause (>= 0.25 s) when one is near
+    onsets = [vt[k] for k in range(1, len(vt)) if vt[k] - vt[k - 1] >= 0.25]
+    used = -1.0
+    for k in range(1, len(starts)):
+        near = [o for o in onsets if abs(o - starts[k]) <= 0.8 and o > used + 0.2]
+        if near:
+            starts[k] = min(near, key=lambda o: abs(o - starts[k])) - 0.03
+        starts[k] = max(starts[k], starts[k - 1] + 0.25)
+        used = starts[k]
+    out = []
+    for k, g in enumerate(groups):
+        out.append([g, starts[k], starts[k + 1] if k + 1 < len(groups) else D])
+    return out
+
+
+def sub_timing_flat(groups, wts, D):
     tot, t0, out = sum(wts), 0.04, []
     for g, wt in zip(groups, wts):
-        dd = speech * wt / tot
+        dd = (D - PAD) * wt / tot
         out.append([g, t0, t0 + dd]); t0 += dd
     out[-1][2] = D
     return out
@@ -221,7 +272,7 @@ def build_shots(ep, script, sel, silent_ok):
                        base_zoom=round(z, 3), push=round(mv["push"] * amp, 3),
                        drift=[round(v * amp, 4) for v in mv["drift"]],
                        range=[round(pc["rng"][0], 4), round(pc["rng"][1], 4)], t_offset=round(pc["toff"], 3))
-            fx = dict(FXMAP.get(key, {}))
+            fx = dict(script.get("fxmap", {}).get(key, FXMAP.get(key, {})))   # per-episode override first
             fx.update(sc.get("fx", {}).get(key, sc.get("fx", {}).get("*", {})))
             for nm in ("enter", "exit"):
                 fx.pop(nm, None)
@@ -544,7 +595,7 @@ def compose_scene(ep, i, sc, script, D, frame_png, tmp, prev=None):
         chain.append(f"[{idx}:a]anull[a]")
     out = tmp / f"scene_{i:02d}.mp4"
     run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(chain), "-map", "[v]", "-map", "[a]",
-         "-t", f"{D:.3f}", "-r", str(FPS), "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-maxrate", "9M", "-bufsize", "18M",
+         "-t", f"{D:.3f}", "-r", str(FPS), *video_codec_args(22, "9M"),
          "-c:a", "aac", "-b:a", "192k", "-ac", "2", str(out)])
     return out
 

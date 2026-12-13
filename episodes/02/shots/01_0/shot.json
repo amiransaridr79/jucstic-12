@@ -1,0 +1,62 @@
+{
+ "duration": 1.822,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.5,
+  0.5
+ ],
+ "base_zoom": 1.2,
+ "push": 0.213,
+ "drift": [
+  0.0,
+  -0.015
+ ],
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
+ "fx": {
+  "flicker": {
+   "lights": [
+    [
+     0.5,
+     0.45,
+     0.3
+    ]
+   ],
+   "layer": -1,
+   "alpha": 0.4
+  },
+  "vertigo": {
+   "amount": 0.14
+  }
+ },
+ "grade": "format=gray,format=rgb24,colorchannelmixer=rr=1:rg=0:rb=0:gr=0.13:gg=0:gb=0:br=0.08:bg=0:bb=0,eq=contrast=1.25:brightness=0.03,noise=alls=7:allf=t+u,vignette=PI/4",
+ "dust": {
+  "count": 230,
+  "color": [
+   255,
+   222,
+   175
+  ],
+  "speed": [
+   0.012,
+   -0.006
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/torn_page/filled/L0_sky.jpg",
+   "depth": 0.15
+  },
+  {
+   "file": "../../layers/torn_page/filled/L2_mid.png",
+   "depth": 1.0
+  }
+ ]
+}

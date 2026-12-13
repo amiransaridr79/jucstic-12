@@ -1,0 +1,67 @@
+{
+ "duration": 9.531,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.5,
+  0.45
+ ],
+ "base_zoom": 1.16,
+ "push": 0.086,
+ "drift": [
+  -0.0862,
+  0.0
+ ],
+ "range": [
+  0.273,
+  1.0
+ ],
+ "t_offset": 3.578,
+ "fx": {
+  "flicker": {
+   "lights": [
+    [
+     0.83,
+     0.56,
+     0.08
+    ],
+    [
+     0.97,
+     0.6,
+     0.06
+    ]
+   ],
+   "layer": -1,
+   "alpha": 0.5
+  },
+  "orbit": {
+   "amount": 0.05
+  }
+ },
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
+ "dust": {
+  "count": 230,
+  "color": [
+   255,
+   222,
+   175
+  ],
+  "speed": [
+   0.012,
+   -0.006
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/ibn_khaldun/filled/L0_sky.jpg",
+   "depth": 0.15
+  },
+  {
+   "file": "../../layers/ibn_khaldun/filled/L2_mid.png",
+   "depth": 1.0
+  }
+ ]
+}

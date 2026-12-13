@@ -119,3 +119,17 @@ def api_keys():
     if not out:
         raise SystemExit(f"GEMINI_API_KEY در {ENV_FILE} خالی است.")
     return out
+
+
+def video_codec_args(crf=18, maxrate=None):
+    """ffmpeg video-encoder arguments. config.json -> video.encoder: "amf" uses the AMD GPU
+    (h264_amf, constant-QP), anything else the CPU (libx264, CRF)."""
+    if settings().get("video", {}).get("encoder") == "amf":
+        q = int(crf) - 2
+        return ["-c:v", "h264_amf", "-quality", "quality", "-rc", "cqp",
+                "-qp_i", str(q), "-qp_p", str(q + 2), "-qp_b", str(q + 4), "-pix_fmt", "yuv420p"]
+    a = ["-c:v", "libx264", "-preset", "medium", "-crf", str(crf), "-pix_fmt", "yuv420p"]
+    if maxrate:
+        a += ["-maxrate", maxrate, "-bufsize", str(2 * int(maxrate.rstrip("M"))) + "M"]
+    return a
+

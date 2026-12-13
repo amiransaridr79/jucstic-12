@@ -2,3 +2,5 @@
 # Installed only into the project's isolated .venv, never into the system's Python:
 #   bash tools/venv.sh        (Windows: tools\run.cmd venv)
 Pillow>=10
+numpy>=1.26     # voice detection for subtitle timing (tools/render_ep.py)
+PyMuPDF>=1.24   # renders pages of the scanned book (source/034.pdf) for reading

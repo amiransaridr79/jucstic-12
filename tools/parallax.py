@@ -26,6 +26,7 @@ import argparse, json, math, random, subprocess, sys
 from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 import fx as FX
+from config import video_codec_args
 
 
 def ease(t):  # smooth start and stop
@@ -121,7 +122,7 @@ def main():
     ff = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
           "-s", f"{OW}x{OH}", "-r", str(fps), "-i", "-",
           "-vf", S.get("grade", "noise=alls=7:allf=t+u,vignette=PI/4.5"),
-          "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", str(out)]
+          *video_codec_args(18), str(out)]
     proc = subprocess.Popen(ff, stdin=subprocess.PIPE)
 
     # "range": the part [a, b] of one longer camera move that this clip shows, so clips

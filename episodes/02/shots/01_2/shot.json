@@ -1,0 +1,58 @@
+{
+ "duration": 1.822,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.5,
+  0.55
+ ],
+ "base_zoom": 1.24,
+ "push": -0.2,
+ "drift": [
+  0.0,
+  0.0125
+ ],
+ "range": [
+  0.0,
+  0.2966
+ ],
+ "t_offset": 0.0,
+ "fx": {
+  "rays": {
+   "origin": [
+    0.8,
+    -0.02
+   ],
+   "dir": 115,
+   "spread": 14,
+   "layer": 0,
+   "alpha": 0.3
+  }
+ },
+ "grade": "format=gray,format=rgb24,colorchannelmixer=rr=1:rg=0:rb=0:gr=0.13:gg=0:gb=0:br=0.08:bg=0:bb=0,eq=contrast=1.25:brightness=0.03,noise=alls=7:allf=t+u,vignette=PI/4",
+ "dust": {
+  "count": 230,
+  "color": [
+   255,
+   222,
+   175
+  ],
+  "speed": [
+   0.012,
+   -0.006
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/sahih_volumes/filled/L0_sky.jpg",
+   "depth": 0.15
+  },
+  {
+   "file": "../../layers/sahih_volumes/filled/L2_mid.png",
+   "depth": 1.0
+  }
+ ]
+}

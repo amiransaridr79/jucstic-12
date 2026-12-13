@@ -8,7 +8,8 @@
     "music_volume": 0.12,
     "whoosh_volume": 0.18,
     "sub_y": 1400,
-    "voice_tempo": 1.1
+    "voice_tempo": 1.1,
+    "encoder": "amf"
   },
   "fonts": {
     "vazir": "assets/fonts/Vazirmatn-{}.ttf",

@@ -2,3 +2,6 @@
 - [Reply in Persian](reply-in-persian.md) — always answer the user in Persian
 - [Project files stay in project](project-files-stay-in-project.md) — nothing of this project outside its folder; Claude data symlinked into .claude/
 - [python3 + isolated .venv](python3-isolated-venv.md) — always python3, packages only in the project .venv, never system Python
+- [Flow "unusual activity" limit](flow-unusual-activity-limit.md) — rapid edits in Flow get flagged; pace slowly, never switch browser to bypass
+- [Windows GPU driver broken](windows-gpu-driver-broken.md) — RX 5700 XT driver in Error state; no AMF/Vulkan encode, use CPU libx264
+- [Flow account order](flow-account-order.md) — use account S first, paced 20-30 s; then A and h

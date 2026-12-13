@@ -1,0 +1,78 @@
+{
+ "duration": 5.51,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.5,
+  0.3
+ ],
+ "base_zoom": 1.16,
+ "push": 0.05,
+ "drift": [
+  -0.05,
+  0.0
+ ],
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
+ "fx": {
+  "fog": {
+   "y": [
+    0.45,
+    0.9
+   ],
+   "alpha": 0.35,
+   "color": [
+    255,
+    222,
+    190
+   ],
+   "speed": 0.02
+  }
+ },
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
+ "dust": {
+  "count": 200,
+  "color": [
+   255,
+   226,
+   180
+  ],
+  "speed": [
+   0.014,
+   -0.008
+  ]
+ },
+ "sun": {
+  "screen": true,
+  "pos": [
+   0.3,
+   0.2
+  ],
+  "radius": 0.85,
+  "color": [
+   255,
+   205,
+   130
+  ],
+  "alpha": [
+   0.1,
+   0.34
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/earth_dawn/filled/L0_sky.jpg",
+   "depth": 0.15
+  },
+  {
+   "file": "../../layers/earth_dawn/filled/L2_mid.png",
+   "depth": 1.0
+  }
+ ]
+}
