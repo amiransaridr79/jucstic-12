@@ -30,9 +30,11 @@
    "ref": "meeting4"
   },
   "cu_doctor": {
-   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). Close-up of the man with glasses and grey hair in the dark navy jacket, arms crossed, serious thoughtful expression, warm lamp light. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
-   "ref": "meeting4",
-   "reuse_from": "01"
+   "prompt": "Close-up of the doctor (glasses, grey hair, navy jacket over a dark shirt) sitting in the same living room as meeting4, arms crossed, serious thoughtful expression, glancing toward the left where the teacher sits off-screen, floor lamp and bookshelves softly blurred behind. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "refs": [
+    "meeting4 empty-room plate",
+    ".cache/refs/ref_doctor.jpg"
+   ]
   },
   "library_hands": {
    "prompt": "Extreme close-up of an old scholar's weathered hands turning the page of an ancient hand-written manuscript by the light of a brass oil lamp, dust in the light, the script is blurred and unreadable. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
@@ -1242,6 +1244,19 @@
     "spread": 12,
     "layer": 0,
     "alpha": 0.22
+   }
+  },
+  "cu_doctor": {
+   "flicker": {
+    "lights": [
+     [
+      0.44,
+      0.14,
+      0.08
+     ]
+    ],
+    "layer": 0,
+    "alpha": 0.35
    }
   }
  }

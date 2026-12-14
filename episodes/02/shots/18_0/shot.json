@@ -21,6 +21,17 @@
  ],
  "t_offset": 0.0,
  "fx": {
+  "flicker": {
+   "lights": [
+    [
+     0.44,
+     0.14,
+     0.08
+    ]
+   ],
+   "layer": 0,
+   "alpha": 0.35
+  },
   "handheld": {
    "amp": 0.0035
   }
