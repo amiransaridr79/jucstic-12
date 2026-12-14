@@ -21,6 +21,17 @@
  ],
  "t_offset": 0.0,
  "fx": {
+  "flicker": {
+   "lights": [
+    [
+     0.46,
+     0.35,
+     0.08
+    ]
+   ],
+   "layer": 0,
+   "alpha": 0.35
+  },
   "vertigo": {
    "amount": 0.16
   },

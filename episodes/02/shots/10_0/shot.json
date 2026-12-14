@@ -35,7 +35,7 @@
    "speed": 0.025
   }
  },
- "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/5",
  "dust": {
   "count": 230,
   "color": [

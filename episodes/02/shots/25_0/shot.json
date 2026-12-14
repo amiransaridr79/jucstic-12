@@ -20,21 +20,6 @@
   1.0
  ],
  "t_offset": 0.0,
- "fx": {
-  "fog": {
-   "y": [
-    0.45,
-    0.9
-   ],
-   "alpha": 0.35,
-   "color": [
-    255,
-    222,
-    190
-   ],
-   "speed": 0.02
-  }
- },
  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
   "count": 200,
