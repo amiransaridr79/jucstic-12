@@ -376,7 +376,8 @@ def frame_overlay(script):
 
 
 def groups_of(text):
-    words = text.split()
+    # a «quoted title» stays in one subtitle group (split, its guillemets land in different groups)
+    words = re.findall(r"\S*«[^»]*»\S*|\S+", text)
     out, cur = [], []
     for w in words:
         cur.append(w)

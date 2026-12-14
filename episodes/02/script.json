@@ -12,19 +12,21 @@
  ],
  "images": {
   "meeting4": {
-   "prompt": "Cinematic photorealistic film still, vertical frame. Present-day Tehran, night, a warm Iranian living room lit by a single floor lamp. Four men sit in a circle on armchairs around a low table with tea glasses and a fruit bowl: the teacher about fifty with rimless glasses, black hair and a short dark beard, dark jacket and white shirt, holding an old open book and speaking; a curious engineer in his thirties in a dark sweater; a serious doctor in his fifties with glasses and arms crossed; and the Sunni jurist in his sixties with a white knitted cap, white beard and no moustache, grey jacket over a collarless white shirt, listening thoughtfully. Persian carpet, bookshelves, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "prompt": "Wide shot, present-day Tehran living room at night. Four men in a tight circle around one low table: on the LEFT, facing right, the teacher (rimless glasses, black hair, short dark beard) holding an old open book; on the RIGHT, facing left directly across from him, the elderly Sunni jurist (white knitted cap, white chin beard, NO moustache, grey jacket); between them on the far side the young engineer in a black sweater and the doctor with glasses and grey hair, arms crossed. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
    "refs": [
     "candidates/hooshyar_a.jpg",
     "candidates/fahimi_new.jpg",
-    "old meeting4 (engineer, doctor, room)"
-   ]
+    ".cache/refs/ref_engineer.jpg",
+    ".cache/refs/ref_doctor.jpg"
+   ],
+   "note": "seating fixed 15 Dec 2026: teacher and jurist face each other"
   },
   "cu_fahimi": {
-   "prompt": "Same four men and the same living room as in the reference image (same faces, hair, beards, glasses, caps and clothes). Close-up of the Sunni jurist in his sixties with a white knitted cap, white beard and no moustache, grey jacket over a collarless white shirt, polite but sceptical expression, warm lamp light. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "prompt": "Same four men, same seats and the same living room as in the reference image (the elderly jurist has a white beard on the chin and jaw only and a clean-shaven upper lip with no moustache). The teacher with glasses sits on the left facing right, the jurist sits on the right facing left directly across the table from him, the engineer and the doctor sit between them on the far side. Close-up of the jurist, three-quarter view turned toward the left where the teacher sits off-screen, polite but sceptical. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
    "ref": "meeting4"
   },
   "cu_hooshyar": {
-   "prompt": "Same four men and the same living room as in the reference image (same faces, hair, beards, glasses, caps and clothes). Close-up of the teacher about fifty with rimless glasses, black hair and a short dark beard, dark jacket and white shirt, holding his old open book, calm kind intelligent expression, warm lamp light. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "prompt": "Same four men, same seats and the same living room as in the reference image (the elderly jurist has a white beard on the chin and jaw only and a clean-shaven upper lip with no moustache). The teacher with glasses sits on the left facing right, the jurist sits on the right facing left directly across the table from him, the engineer and the doctor sit between them on the far side. Close-up of the teacher holding his open book, three-quarter view turned toward the right where the jurist sits off-screen. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
    "ref": "meeting4"
   },
   "cu_doctor": {
@@ -50,7 +52,7 @@
    "reuse_from": "01"
   },
   "meeting_end": {
-   "prompt": "Same four men and the same living room as in the reference image (same faces, hair, beards, glasses, caps and clothes). Wide shot of the four of them around the low table late at night, tea glasses half empty, lamps glowing, the teacher closing his old book, calm and reflective mood. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "prompt": "Same four men, same seats and the same living room as in the reference image (the elderly jurist has a white beard on the chin and jaw only and a clean-shaven upper lip with no moustache). The teacher with glasses sits on the left facing right, the jurist sits on the right facing left directly across the table from him, the engineer and the doctor sit between them on the far side. Wide shot of the four of them late at night, tea half drunk, the teacher closing his book. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
    "ref": "meeting4"
   },
   "sahih_volumes": {
@@ -105,11 +107,11 @@
    "prompt": "Cinematic photorealistic film still, vertical frame. Extreme close-up of a medieval historian's hand with a reed pen drawing a small mark beside a few lines of an old Arabic manuscript by candlelight, the rest of the page in shadow, the script blurred and unreadable. Shallow depth of field, film grain. No text, no letters, no watermark."
   },
   "fahimi_question": {
-   "prompt": "Same four men and the same living room as in the reference image (same faces, hair, beards, glasses, caps and clothes). Medium close-up of the Sunni jurist in his sixties with a white knitted cap, white beard and no moustache, grey jacket over a collarless white shirt, leaning forward and raising one finger as he objects, the others soft in the background. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "prompt": "Same four men, same seats and the same living room as in the reference image (the elderly jurist has a white beard on the chin and jaw only and a clean-shaven upper lip with no moustache). The teacher with glasses sits on the left facing right, the jurist sits on the right facing left directly across the table from him, the engineer and the doctor sit between them on the far side. Medium close-up of the jurist leaning toward the left and raising one finger as he objects; the teacher's shoulder soft at the left edge. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
    "ref": "meeting4"
   },
   "hooshyar_book": {
-   "prompt": "Same four men and the same living room as in the reference image (same faces, hair, beards, glasses, caps and clothes). Over-the-shoulder close shot of the teacher about fifty with rimless glasses, black hair and a short dark beard, dark jacket and white shirt, opening his old book and pointing to a line, the page blurred and unreadable, the others listening out of focus. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "prompt": "Same four men, same seats and the same living room as in the reference image (the elderly jurist has a white beard on the chin and jaw only and a clean-shaven upper lip with no moustache). The teacher with glasses sits on the left facing right, the jurist sits on the right facing left directly across the table from him, the engineer and the doctor sit between them on the far side. Over the jurist's shoulder (soft, right foreground): the teacher opens his book and points to a line, the page unreadable. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
    "ref": "meeting4"
   },
   "world_light": {
@@ -1157,7 +1159,7 @@
     "lights": [
      [
       0.56,
-      0.38,
+      0.35,
       0.08
      ]
     ],
@@ -1170,13 +1172,8 @@
     "lights": [
      [
       0.55,
-      0.38,
+      0.34,
       0.08
-     ],
-     [
-      0.79,
-      0.53,
-      0.06
      ]
     ],
     "layer": 0,
@@ -1187,8 +1184,8 @@
    "flicker": {
     "lights": [
      [
-      0.33,
-      0.33,
+      0.37,
+      0.19,
       0.09
      ]
     ],
@@ -1200,8 +1197,8 @@
    "flicker": {
     "lights": [
      [
-      0.73,
-      0.36,
+      0.75,
+      0.24,
       0.08
      ]
     ],
@@ -1213,9 +1210,9 @@
    "flicker": {
     "lights": [
      [
-      0.46,
-      0.35,
-      0.08
+      0.55,
+      0.34,
+      0.07
      ]
     ],
     "layer": 0,
@@ -1226,8 +1223,8 @@
    "flicker": {
     "lights": [
      [
-      0.47,
-      0.23,
+      0.56,
+      0.34,
       0.07
      ]
     ],
