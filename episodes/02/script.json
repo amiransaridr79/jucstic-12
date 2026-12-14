@@ -12,18 +12,20 @@
  ],
  "images": {
   "meeting4": {
-   "prompt": "Cinematic photorealistic film still, vertical frame. Present-day Tehran, night, a warm Iranian living room lit by a single floor lamp. Four men sit in a circle on armchairs around a low table with tea glasses and a fruit bowl: a calm grey-bearded teacher in his sixties in a dark jacket and white shirt holding an old open book and speaking; a curious engineer in his thirties in a dark sweater leaning forward; a serious doctor in his fifties with glasses and arms crossed; and a dignified older man with a short white beard in a grey suit listening thoughtfully. Persian carpet, bookshelves with old volumes, teal blue shadows from the window against amber lamplight, shallow depth of field, film grain, intimate documentary mood. No text, no letters, no watermark.",
-   "reuse_from": "01"
+   "prompt": "Cinematic photorealistic film still, vertical frame. Present-day Tehran, night, a warm Iranian living room lit by a single floor lamp. Four men sit in a circle on armchairs around a low table with tea glasses and a fruit bowl: the teacher about fifty with rimless glasses, black hair and a short dark beard, dark jacket and white shirt, holding an old open book and speaking; a curious engineer in his thirties in a dark sweater; a serious doctor in his fifties with glasses and arms crossed; and the Sunni jurist in his sixties with a white knitted cap, white beard and no moustache, grey jacket over a collarless white shirt, listening thoughtfully. Persian carpet, bookshelves, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "refs": [
+    "candidates/hooshyar_a.jpg",
+    "candidates/fahimi_new.jpg",
+    "old meeting4 (engineer, doctor, room)"
+   ]
   },
   "cu_fahimi": {
-   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). Close-up of the elderly man with white beard in the grey suit, polite but sceptical expression, warm lamp light. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
-   "ref": "meeting4",
-   "reuse_from": "01"
+   "prompt": "Same four men and the same living room as in the reference image (same faces, hair, beards, glasses, caps and clothes). Close-up of the Sunni jurist in his sixties with a white knitted cap, white beard and no moustache, grey jacket over a collarless white shirt, polite but sceptical expression, warm lamp light. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "ref": "meeting4"
   },
   "cu_hooshyar": {
-   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). Close-up of the grey-bearded man in the dark jacket and white shirt holding an open book, calm kind expression, warm lamp light, living-room bokeh behind. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
-   "ref": "meeting4",
-   "reuse_from": "01"
+   "prompt": "Same four men and the same living room as in the reference image (same faces, hair, beards, glasses, caps and clothes). Close-up of the teacher about fifty with rimless glasses, black hair and a short dark beard, dark jacket and white shirt, holding his old open book, calm kind intelligent expression, warm lamp light. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "ref": "meeting4"
   },
   "cu_doctor": {
    "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). Close-up of the man with glasses and grey hair in the dark navy jacket, arms crossed, serious thoughtful expression, warm lamp light. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
@@ -41,16 +43,15 @@
    "reuse_from": "01"
   },
   "earth_dawn": {
-   "prompt": "Cinematic photorealistic film still, vertical frame. Dawn breaking over a vast landscape of old cities, rivers and mountains seen from a high cliff; golden sunlight sweeps across the land pushing away a dark storm that still covers the far edge of the horizon, rays of light through clouds, sense of hope and justice arriving, epic scale, film grain. No people in close view. No text, no watermark.",
-   "reuse_from": "01"
+   "prompt": "Cinematic photorealistic film still, vertical frame. Planet Earth seen from orbit at the moment of sunrise; a golden line of dawn light sweeps across the continents, the night side glowing with city lights and thin lines of data networks, satellites in the foreground, epic and hopeful. No text, no letters, no watermark."
   },
   "hadith_books": {
    "prompt": "Cinematic photorealistic film still, vertical frame. An ancient library at night: towering wooden shelves full of old leather-bound Arabic manuscripts and scrolls from many different lands, several open manuscripts on a reading desk in the foreground under a single oil lamp, warm amber pools of light, deep shadows, floating dust in light beams, shallow depth of field, film grain. No readable text in focus, no watermark.",
    "reuse_from": "01"
   },
   "meeting_end": {
-   "prompt": "Same four men as in the reference image; wide shot of them around the low table late at night, tea glasses, lamps.",
-   "reuse_from": "01"
+   "prompt": "Same four men and the same living room as in the reference image (same faces, hair, beards, glasses, caps and clothes). Wide shot of the four of them around the low table late at night, tea glasses half empty, lamps glowing, the teacher closing his old book, calm and reflective mood. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "ref": "meeting4"
   },
   "sahih_volumes": {
    "prompt": "Cinematic photorealistic film still, vertical frame. Two massive ancient leather-bound hadith volumes with gilded Islamic geometric tooling lie closed on a carved wooden folding lectern in a dark stone hall of an old madrasa; a single shaft of dusty light from a high window falls on them, deep teal shadows against warm gold, dust particles floating. No people. Shallow depth of field, film grain. No text, no letters, no watermark."
@@ -65,7 +66,7 @@
    "prompt": "Cinematic photorealistic film still, vertical frame. A giant red sun sinking at the edge of a vast empty desert; in the foreground an antique brass hourglass half buried in sand, its last grains falling, long shadows, wind lifting fine sand, epic and solemn. No people. Shallow depth of field, film grain. No text, no letters, no watermark."
   },
   "rain_earth": {
-   "prompt": "Cinematic photorealistic film still, vertical frame. Heavy silver rain falling over a vast valley where cracked desert ground turns into lush green fields and wildflowers, sunbeams breaking through dark clouds, a river overflowing with life, hopeful and majestic. No people. Shallow depth of field, film grain. No text, no letters, no watermark."
+   "prompt": "Cinematic photorealistic film still, vertical frame. Gentle silver rain falling over a vast spring valley full of fresh vivid emerald-green grass and colourful wildflowers, lush green trees, a clear sparkling river flowing full of life, sunbeams breaking through parting clouds, everything fresh, wet and blooming. No yellow or dry grass, no desert. No people. Shallow depth of field, film grain. No text, no letters, no watermark."
   },
   "ibn_khaldun": {
    "prompt": "Cinematic photorealistic film still, vertical frame. A 14th-century North African Muslim historian in a white turban and cream burnous writes at a low desk in a Maghrebi study with horseshoe arches and zellige tiles, night, candle and oil lamp, stacks of manuscripts, seen in three-quarter back view, quill in hand, contemplative. Shallow depth of field, film grain. No text, no letters, no watermark."
@@ -80,7 +81,7 @@
    "prompt": "Cinematic photorealistic film still, vertical frame. An armored early-Islamic army commander on a dark horse seen strictly from behind on a ridge at dusk, looking down on a vast army camp, dark banners and smoke rising over a desert plain near a river, blood-red sky, ominous and heavy. Face never visible. Shallow depth of field, film grain. No text, no letters, no watermark."
   },
   "balance_scale": {
-   "prompt": "Cinematic photorealistic film still, vertical frame. An antique brass balance scale standing in darkness; on one pan lies an old closed manuscript, the other pan is empty and raised high, dramatic gold rim light, floating dust, judgment and fairness. Shallow depth of field, film grain. No text, no letters, no watermark."
+   "prompt": "Cinematic photorealistic film still, vertical frame. A vast futuristic AI data center hall with rows of glowing servers and a large balanced scale made of light in the middle, a soft column of warm white light pouring down from a skylight onto the scale, sense of fairness, knowledge and hope, clean and majestic. No people. Shallow depth of field, film grain. No text, no letters, no watermark."
   },
   "minaret_light": {
    "prompt": "Cinematic photorealistic film still, vertical frame. Dawn over an ancient walled Middle Eastern city with a tall white stone minaret; a vertical column of brilliant white light descends from parted clouds onto the top of the minaret, birds circling, pale gold and soft blue tones, sacred and calm. No people visible. Shallow depth of field, film grain. No text, no letters, no watermark."
@@ -104,18 +105,18 @@
    "prompt": "Cinematic photorealistic film still, vertical frame. Extreme close-up of a medieval historian's hand with a reed pen drawing a small mark beside a few lines of an old Arabic manuscript by candlelight, the rest of the page in shadow, the script blurred and unreadable. Shallow depth of field, film grain. No text, no letters, no watermark."
   },
   "fahimi_question": {
-   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). Medium close-up of the dignified older man with the short white beard in the grey suit leaning forward and raising one finger as he objects, the others soft in the background, warm lamp light. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "prompt": "Same four men and the same living room as in the reference image (same faces, hair, beards, glasses, caps and clothes). Medium close-up of the Sunni jurist in his sixties with a white knitted cap, white beard and no moustache, grey jacket over a collarless white shirt, leaning forward and raising one finger as he objects, the others soft in the background. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
    "ref": "meeting4"
   },
   "hooshyar_book": {
-   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). Over-the-shoulder close shot of the grey-bearded teacher in the dark jacket opening his old book and pointing to a line on the page, the page blurred and unreadable, warm lamp light, the others listening out of focus. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "prompt": "Same four men and the same living room as in the reference image (same faces, hair, beards, glasses, caps and clothes). Over-the-shoulder close shot of the teacher about fifty with rimless glasses, black hair and a short dark beard, dark jacket and white shirt, opening his old book and pointing to a line, the page blurred and unreadable, the others listening out of focus. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
    "ref": "meeting4"
   },
   "world_light": {
-   "prompt": "Cinematic photorealistic film still, vertical frame. Aerial view of a vast ancient city of domes and flat roofs at dawn; a wave of golden sunlight sweeps across the rooftops from the horizon, pushing back the blue night shadows, mist in the streets, hopeful and epic. No people visible. Shallow depth of field, film grain. No text, no letters, no watermark."
+   "prompt": "Cinematic photorealistic film still, vertical frame. Aerial view at dawn over a vast present-day and future megacity where glass skyscrapers, ancient domes and minarets stand side by side; a wave of golden sunlight sweeps across the city from the horizon pushing back the blue night, small delivery drones with tiny lights hovering, mist between towers, hopeful and epic. No people visible. Shallow depth of field, film grain. No text, no letters, no watermark."
   },
   "city_watch": {
-   "prompt": "Cinematic photorealistic film still, vertical frame. Seen from behind, a crowd of robed people of many ages stands on the flat rooftops and walls of an ancient city at dawn, all looking up toward a distant column of white light in the sky, cloaks moving in the wind, awe. No faces visible. Shallow depth of field, film grain. No text, no letters, no watermark."
+   "prompt": "Cinematic photorealistic film still, vertical frame. Seen from behind, a large crowd of people of many ages and nations in modern clothes stands in a futuristic city square at dawn, many holding up glowing smartphones, giant blank screens on the towers, drones in the sky, all looking up at a distant vertical column of pure white light descending from the clouds, awe and hope. No faces visible. Shallow depth of field, film grain. No text, no letters, no watermark."
   },
   "medina_waiting": {
    "prompt": "Cinematic photorealistic film still, vertical frame. Night in old Medina: robed men and women stand on the flat mud-brick rooftops holding small oil lanterns, all looking toward the dark horizon as if waiting for someone, palm trees and a thin moon, deep blue night with warm lantern dots. Seen from behind, no faces visible. Shallow depth of field, film grain. No text, no letters, no watermark."
@@ -413,7 +414,8 @@
      0.5,
      0.5
     ],
-    "push": 0.07
+    "push": 0.07,
+    "grade": "none"
    },
    "tin": "light",
    "punch": [
@@ -1149,19 +1151,100 @@
     "amp": 0.003
    }
   },
-  "earth_dawn": {
-   "fog": {
-    "y": [
-     0.45,
-     0.9
+  "earth_dawn": {},
+  "meeting4": {
+   "flicker": {
+    "lights": [
+     [
+      0.56,
+      0.38,
+      0.08
+     ]
     ],
-    "alpha": 0.35,
-    "color": [
-     255,
-     222,
-     190
+    "layer": 0,
+    "alpha": 0.4
+   }
+  },
+  "meeting_end": {
+   "flicker": {
+    "lights": [
+     [
+      0.55,
+      0.38,
+      0.08
+     ],
+     [
+      0.79,
+      0.53,
+      0.06
+     ]
     ],
-    "speed": 0.02
+    "layer": 0,
+    "alpha": 0.4
+   }
+  },
+  "cu_fahimi": {
+   "flicker": {
+    "lights": [
+     [
+      0.33,
+      0.33,
+      0.09
+     ]
+    ],
+    "layer": 0,
+    "alpha": 0.35
+   }
+  },
+  "cu_hooshyar": {
+   "flicker": {
+    "lights": [
+     [
+      0.73,
+      0.36,
+      0.08
+     ]
+    ],
+    "layer": 0,
+    "alpha": 0.35
+   }
+  },
+  "fahimi_question": {
+   "flicker": {
+    "lights": [
+     [
+      0.46,
+      0.35,
+      0.08
+     ]
+    ],
+    "layer": 0,
+    "alpha": 0.35
+   }
+  },
+  "hooshyar_book": {
+   "flicker": {
+    "lights": [
+     [
+      0.47,
+      0.23,
+      0.07
+     ]
+    ],
+    "layer": 0,
+    "alpha": 0.35
+   }
+  },
+  "balance_scale": {
+   "rays": {
+    "origin": [
+     0.5,
+     -0.02
+    ],
+    "dir": 90,
+    "spread": 12,
+    "layer": 0,
+    "alpha": 0.22
    }
   }
  }
