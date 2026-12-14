@@ -7,3 +7,4 @@
 - [Flow account order](flow-account-order.md) — use account S first, paced 20-30 s; then A and h
 - [EP02 character choices](ep02-character-choices.md) — new Fahimi (F3, no moustache) / Hooshyar (H1) and modern scenes; on hold until user says go
 - [Flow character consistency](flow-character-consistency.md) — per-person refs + seating in words; group ref copies old layout and re-adds moustache
+- [Change only what was asked](change-only-what-asked.md) — never alter text/voice/subtitles/etc. the user did not mention; announce unavoidable side effects first
