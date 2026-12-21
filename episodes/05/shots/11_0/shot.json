@@ -1,0 +1,42 @@
+{
+ "duration": 8.642,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.5,
+  0.55
+ ],
+ "base_zoom": 1.14,
+ "push": 0.07,
+ "drift": [
+  0.0,
+  -0.045
+ ],
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
+ "dust": {
+  "count": 230,
+  "color": [
+   255,
+   222,
+   175
+  ],
+  "speed": [
+   0.012,
+   -0.006
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/converging_paths/L0_sky.jpg",
+   "depth": 0.1
+  }
+ ]
+}

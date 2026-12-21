@@ -1,0 +1,636 @@
+{
+ "episode": 4,
+ "version": 1,
+ "title": "مهدی، افسانه‌ای از ایران و یهود؟",
+ "subtitle": "قسمت چهارم",
+ "book_pages": "۶۱ تا ۶۵",
+ "series_nav": [
+  "احادیث در کتب اهل سنت",
+  "مهدی‌های دروغین",
+  "افسانه‌ای از ایران و یهود؟",
+  "…"
+ ],
+ "images": {
+  "meeting4": {
+   "reuse_from": "02"
+  },
+  "cu_hooshyar": {
+   "reuse_from": "02"
+  },
+  "cu_doctor": {
+   "reuse_from": "02"
+  },
+  "cu_fahimi": {
+   "reuse_from": "02"
+  },
+  "meeting_end": {
+   "reuse_from": "02"
+  },
+  "hooshyar_book": {
+   "reuse_from": "02"
+  },
+  "sahih_volumes": {
+   "reuse_from": "02"
+  },
+  "cu_mohandes": {
+   "reuse_from": "01"
+  },
+  "doctor_question": {
+   "reuse_from": "01"
+  },
+  "saoshyant_fire": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Interior of an ancient Sasanian Persian fire temple at night, 4th century: a Zoroastrian priest in a white robe and white cap with a white veil over his mouth, seen strictly from behind, stands before a tall stone fire altar with a large living flame, square domed chamber of rough stone and lime plaster, smoke curling, deep shadows and orange firelight, mysterious and ancient. Shallow depth of field, film grain. No text, no letters, no watermark. No European medieval knights, no plate armour, no Gothic or Romanesque architecture, no castles, no crusader or Viking look, no cathedral."
+  },
+  "relief_dust": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. An ancient Achaemenid Persian stone relief of a winged sun-disc figure carved into a weathered cliff at dusk, desert wind blowing fine sand across it, half of the carving eroded, a pale low sun behind, warm dust in the air, a sense of a very old promise. No people. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "babylon_captives": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Ancient Mesopotamia, 6th century BC: a long line of exhausted captives in plain wool tunics and head cloths, wrists bound with rope, walking away from the camera along a dusty road toward the towering blue-glazed brick walls of Babylon, Assyrian-Babylonian soldiers with spears and conical helmets at the edges, hot hazy sun, faces not visible. Shallow depth of field, film grain. No text, no letters, no watermark. No European medieval knights, no plate armour, no Gothic or Romanesque architecture, no castles, no crusader or Viking look, no cathedral."
+  },
+  "persepolis_dawn": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. The ruined columns and carved stairways of Persepolis in ancient Persia at golden dawn, long shadows across the stone terrace, a few birds in the sky, warm light, calm and dignified, no people. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "lamp_search": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A hand holding a small clay oil lamp reaches into a dark ancient archive in a Middle Eastern library: shelves of rolled scrolls, clay tablets and leather-bound codices in mud-brick niches, warm lamplight on dust floating in the air, a sense of searching for the original source. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "karbala_dusk": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. The empty plain of Karbala in Iraq in 680 AD at dusk: a few burnt and torn tents of camel-hair cloth in the distance, a broken spear and a torn green banner lying in the sand in the foreground, a smoky blood-red sky over the desert and a line of palm trees by the Euphrates far away, mournful and silent. No people. Shallow depth of field, film grain. No text, no letters, no watermark. No European medieval knights, no plate armour, no Gothic or Romanesque architecture, no castles, no crusader or Viking look, no cathedral."
+  },
+  "kufa_prison": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A dark Umayyad-era prison cell in Kufa, Iraq, 7th century, built of mud brick with a low pointed arch: a prisoner in a plain robe sits on the earthen floor seen from behind, his wrists in iron chains, a single thin ray of light falling through a tiny high window onto the floor, dust in the beam, hopeless yet waiting. Shallow depth of field, film grain. No text, no letters, no watermark. No European medieval knights, no plate armour, no Gothic or Romanesque architecture, no castles, no crusader or Viking look, no cathedral."
+  },
+  "whisper_alley": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A narrow mud-brick alley in Kufa, Iraq, at night in the 7th century: a man in a dark cloak and turban leans in to whisper to a small huddled group of men in robes and head cloths, all faces hidden in shadow, a single hanging oil lantern, a secretive and uneasy mood. Shallow depth of field, film grain. No text, no letters, no watermark. No European medieval knights, no plate armour, no Gothic or Romanesque architecture, no castles, no crusader or Viking look, no cathedral."
+  },
+  "ghost_figure": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A robed figure in a turban standing in an empty mud-brick street of early Islamic Kufa at dawn, but his body is made of grey smoke that is dissolving and drifting away in the wind, seen from behind, mist and soft light, the feeling of a man who may never have existed. Shallow depth of field, film grain. No text, no letters, no watermark. No European medieval knights, no plate armour, no Gothic or Romanesque architecture, no castles, no crusader or Viking look, no cathedral."
+  },
+  "medina_siege": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Medina in 656 AD at night: an angry crowd of men in robes, turbans and head cloths holding torches and spears surrounds a two-storey mud-brick house with palm-trunk beams, seen from behind and from a distance, smoke and torchlight on the walls, palm trees silhouetted, tense and chaotic, faces hidden. Shallow depth of field, film grain. No text, no letters, no watermark. No European medieval knights, no plate armour, no Gothic or Romanesque architecture, no castles, no crusader or Viking look, no cathedral."
+  },
+  "desert_dawn_path": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A single footpath crossing a wide desert of the Hijaz toward an enormous rising sun, the sky turning from deep blue to gold, a few small palm trees and mud-brick houses of an oasis on the horizon, clean warm light, hopeful and clear. No people. Shallow depth of field, film grain. No text, no letters, no watermark."
+  }
+ },
+ "scenes": [
+  {
+   "speaker": "narrator",
+   "text": "قرن‌ها پیش از اسلام، زرتشتی‌ها منتظرِ مردی بودن که اهریمن رو می‌کشه و دنیا رو از بدی پاک می‌کنه. اسمش: سوشیانت.",
+   "shot": {
+    "image": "saoshyant_fire",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.12
+   },
+   "style": "hook",
+   "card": {
+    "type": "hook",
+    "fa": "زرتشتی‌ها هم منتظرِ یه نجات‌دهنده بودن!"
+   },
+   "fx": {
+    "saoshyant_fire": {
+     "vertigo": {
+      "amount": 0.14
+     }
+    }
+   },
+   "punch": [
+    "سوشیانت"
+   ]
+  },
+  {
+   "speaker": "narrator",
+   "text": "حالا سؤالِ جدی اینه: نکنه مهدی همون سوشیانت باشه، که فقط اسمش عوض شده؟",
+   "shot": {
+    "image": "relief_dust",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.08
+   },
+   "tin": "light",
+   "punch": [
+    "اسمش عوض شده"
+   ]
+  },
+  {
+   "speaker": "narrator",
+   "text": "دادگسترِ جهان. قسمت چهارم.",
+   "shot": {
+    "image": "relief_dust",
+    "focal": [
+     0.5,
+     0.3
+    ],
+    "push": 0.05
+   },
+   "card": {
+    "type": "title",
+    "ar": "دادگستر جهان",
+    "fa": "قسمت چهارم · مهدی، افسانه‌ای از ایران و یهود؟",
+    "en": "THE JUST RULER OF THE WORLD",
+    "dur": 2.8
+   },
+   "skip": true
+  },
+  {
+   "speaker": "narrator",
+   "text": "شنبه‌شب، جلسه‌ی بعد. این بار مهندس اولین سؤال رو پرسید.",
+   "shot": {
+    "image": "meeting4",
+    "focal": [
+     0.5,
+     0.55
+    ],
+    "push": 0.07
+   },
+   "card": {
+    "type": "title",
+    "ar": "دادگستر جهان",
+    "fa": "قسمت چهارم · مهدی، افسانه‌ای از ایران و یهود؟",
+    "en": "THE JUST RULER OF THE WORLD",
+    "dur": 2.8
+   },
+   "tin": "light",
+   "fx": {
+    "*": {
+     "handheld": {
+      "amp": 0.0025
+     }
+    }
+   }
+  },
+  {
+   "speaker": "mohandes",
+   "text": "یه نویسنده نوشته: این باور مالِ ایرانی‌های قدیمه؛ همون سوشیانتِ زرتشتی.",
+   "shot": {
+    "image": "cu_mohandes",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.06
+   },
+   "fx": {
+    "*": {
+     "handheld": {
+      "amp": 0.004
+     }
+    }
+   },
+   "punch": [
+    "ایرانی‌های قدیم"
+   ]
+  },
+  {
+   "speaker": "mohandes",
+   "text": "یهودی‌ها هم وقتی اسیرِ کَلده و آشور شدن، پیامبرشون وعده‌ی یه پادشاهِ نجات‌دهنده داد. پس مهدی همون افسانه‌ست که رسیده به مسلمونا!",
+   "shot": {
+    "image": "babylon_captives",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.09
+   },
+   "tin": "page",
+   "punch": [
+    "افسانه"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "درسته؛ این باور پیشِ ملت‌های دیگه هم بوده. ولی مگه هر چی توی اسلامه، باید با گذشتگان فرق داشته باشه تا درست باشه؟",
+   "shot": {
+    "image": "cu_hooshyar",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.06
+   },
+   "fx": {
+    "cu_hooshyar": {
+     "focus": {
+      "to": "fg",
+      "max": 7
+     }
+    }
+   },
+   "punch": [
+    "فرق داشته باشه"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "ایرانی‌های قدیم خداپرست بودن و راستی رو ارج می‌ذاشتن. پس خداپرستی و راستگویی هم افسانه‌ست؟",
+   "shot": {
+    "image": "persepolis_dawn",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.08
+   },
+   "tin": "light",
+   "punch": [
+    "راستگویی"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "اینکه دیگران هم منتظرِ نجات‌دهنده بودن، نه دلیلِ باطل بودنشه، نه دلیلِ درست بودنش. محقق باید بره سراغِ منبعِ اصلی.",
+   "shot": {
+    "image": "lamp_search",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.08
+   },
+   "card": {
+    "type": "source",
+    "fa": "دادگستر جهان، ص ۶۱ و ۶۲"
+   },
+   "punch": [
+    "منبعِ اصلی"
+   ]
+  },
+  {
+   "speaker": "fahimi",
+   "text": "یه نویسنده ریشه‌ی این باور رو خوب توضیح داده. اجازه بدید خلاصه‌ش رو بگم.",
+   "shot": {
+    "image": "cu_fahimi",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.05
+   },
+   "tin": "page",
+   "fx": {
+    "*": {
+     "focus": {
+      "to": "fg",
+      "max": 6
+     },
+     "handheld": {
+      "amp": 0.003
+     }
+    }
+   },
+   "punch": [
+    "ریشه"
+   ]
+  },
+  {
+   "speaker": "fahimi",
+   "text": "بعد از پیامبر، خلافت از خاندانش بیرون رفت. علی شهید شد، حسن رو مسموم کردن، و حسین رو در کربلا کشتن.",
+   "shot": {
+    "image": "karbala_dusk",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.08
+   },
+   "card": {
+    "type": "source",
+    "fa": "المهدیة فی الاسلام، ص ۴۸ تا ۶۸"
+   },
+   "punch": [
+    "کربلا"
+   ]
+  },
+  {
+   "speaker": "fahimi",
+   "text": "طرفدارانشون زیرِ شکنجه و تبعید، از همه‌جا ناامید شدن و دنبالِ یه روزنه‌ی امید می‌گشتن.",
+   "shot": {
+    "image": "kufa_prison",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.09
+   },
+   "punch": [
+    "روزنه‌ی امید"
+   ]
+  },
+  {
+   "speaker": "fahimi",
+   "text": "همون موقع، یهودی‌های تازه‌مسلمون مثلِ عبدالله بن سبا، باورِ نجات‌دهنده رو بینشون پخش کردن؛ و اونا گفتن: حتماً از اهل‌بیته!",
+   "shot": {
+    "image": "whisper_alley",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.09
+   },
+   "fx": {
+    "*": {
+     "orbit": {
+      "amount": 0.05
+     }
+    }
+   },
+   "punch": [
+    "عبدالله بن سبا"
+   ]
+  },
+  {
+   "speaker": "doctor",
+   "text": "منطقی به نظر می‌رسه، نه؟",
+   "shot": {
+    "image": "cu_doctor",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.05
+   },
+   "fx": {
+    "*": {
+     "handheld": {
+      "amp": 0.0035
+     }
+    }
+   },
+   "punch": [
+    "منطقی"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "اون ظلم‌ها همه‌ش راسته. ولی این توضیح وقتی لازم بود که ندونیم این باور از کجا اومده.",
+   "shot": {
+    "image": "hooshyar_book",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.06
+   },
+   "tin": "light",
+   "punch": [
+    "از کجا اومده"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "ما نشون دادیم که خودِ پیامبر این خبر رو داده؛ و حدیث‌هاش هم توی کتاب‌های شیعه هست، هم توی صحاحِ اهل سنت.",
+   "shot": {
+    "image": "sahih_volumes",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.08
+   },
+   "card": {
+    "type": "claim",
+    "fa": "خبرِ مهدی از خودِ پیامبر است، نه از ابن سبا"
+   },
+   "punch": [
+    "خودِ پیامبر"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "تازه، خودِ عبدالله بن سبا هم توی تاریخ مسلّم نیست؛ بعضی از دانشمندان می‌گن ساخته‌ی دشمنانِ شیعه‌ست.",
+   "shot": {
+    "image": "ghost_figure",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.08
+   },
+   "card": {
+    "type": "source",
+    "fa": "عبدالله بن سبأ، سید مرتضی عسکری"
+   },
+   "tin": "page",
+   "punch": [
+    "مسلّم نیست"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "یه یهودیِ تازه‌مسلمون، وقتی هیچ‌کس جرئت نداشت از اهل‌بیت حرف بزنه، تشکیلاتِ مخفی راه بندازه، مردم رو بشورونه تا خلیفه رو بکشن، و مأمورای خلیفه بی‌خبر بمونن؟ این فقط توی خیال ممکنه.",
+   "shot": {
+    "image": "medina_siege",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.09
+   },
+   "punch": [
+    "فقط توی خیال"
+   ]
+  },
+  {
+   "speaker": "narrator",
+   "text": "اینکه بقیه هم منتظرِ نجات‌دهنده بودن، چیزی رو ثابت نمی‌کنه. سؤالِ اصلی اینه: کی این خبر رو داد؟ و جوابش روشنه: خودِ پیامبر.",
+   "shot": {
+    "image": "desert_dawn_path",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.15,
+    "push": 0.06
+   },
+   "card": {
+    "type": "summary"
+   },
+   "tin": "page",
+   "punch": [
+    "خودِ پیامبر"
+   ]
+  },
+  {
+   "speaker": "doctor",
+   "text": "یعنی دین‌های دیگه هم واقعاً منتظرِ همچین کسی‌ان؟",
+   "shot": {
+    "image": "doctor_question",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.05
+   },
+   "fx": {
+    "*": {
+     "focus": {
+      "to": "fg",
+      "max": 7
+     },
+     "handheld": {
+      "amp": 0.0035
+     }
+    }
+   },
+   "punch": [
+    "دین‌های دیگه"
+   ]
+  },
+  {
+   "speaker": "narrator",
+   "text": "زرتشتی‌ها بهش می‌گن سوشیانت، مسیحی‌ها مسیحِ موعود. کتاب‌هاشون دقیقاً چی گفتن؟ قسمتِ بعد. ذخیره کن که گمش نکنی.",
+   "shot": {
+    "image": "meeting_end",
+    "focal": [
+     0.5,
+     0.55
+    ],
+    "push": 0.04
+   },
+   "card": {
+    "type": "next",
+    "fa": "قسمت بعد: مهدی در دین‌های دیگر"
+   }
+  }
+ ],
+ "notes": "از فصل «مهدی‌گری و جهود و ایرانیان» (ص ۶۱ تا ۶۵). در کتاب جلسه در خانه‌ی فهیمی است و مهندس ادعا را مطرح می‌کند؛ این قسمت پاسخ تعلیق پایان قسمت ۳ است. جمله‌ی کتاب درباره‌ی «صفات این قوم» عمداً نیامد (تعمیم قومی). فصل «خانواده‌ی پیغمبر و یازده امام از مهدی خبر داده‌اند» (ص ۵۵ تا ۶۰) در این ترتیب جا ماند. سطر دکتر («منطقی به نظر می‌رسه، نه؟») و سؤال پایانی دکتر از کتاب نیستند و برای گفتگو اضافه شده‌اند.",
+ "fxmap": {
+  "saoshyant_fire": {
+   "flicker": {
+    "lights": [
+     [
+      0.46,
+      0.33,
+      0.1
+     ]
+    ],
+    "layer": 0,
+    "alpha": 0.5
+   }
+  },
+  "lamp_search": {
+   "flicker": {
+    "lights": [
+     [
+      0.78,
+      0.47,
+      0.05
+     ]
+    ],
+    "layer": -1,
+    "alpha": 0.55
+   }
+  },
+  "whisper_alley": {
+   "flicker": {
+    "lights": [
+     [
+      0.6,
+      0.22,
+      0.06
+     ]
+    ],
+    "layer": 0,
+    "alpha": 0.5
+   }
+  },
+  "kufa_prison": {
+   "rays": {
+    "origin": [
+     0.62,
+     0.17
+    ],
+    "dir": 110,
+    "spread": 14,
+    "layer": 0,
+    "alpha": 0.28
+   }
+  },
+  "medina_siege": {
+   "flicker": {
+    "lights": [
+     [
+      0.2,
+      0.42,
+      0.06
+     ],
+     [
+      0.35,
+      0.41,
+      0.06,
+      0.4
+     ],
+     [
+      0.5,
+      0.42,
+      0.06,
+      0.8
+     ],
+     [
+      0.65,
+      0.41,
+      0.06,
+      1.2
+     ],
+     [
+      0.8,
+      0.42,
+      0.06,
+      1.6
+     ]
+    ],
+    "layer": -1,
+    "alpha": 0.5
+   }
+  },
+  "karbala_dusk": {
+   "fog": {
+    "y": [
+     0.5,
+     0.9
+    ],
+    "alpha": 0.3,
+    "color": [
+     220,
+     170,
+     150
+    ],
+    "speed": 0.02
+   }
+  },
+  "ghost_figure": {
+   "fog": {
+    "y": [
+     0.4,
+     0.95
+    ],
+    "alpha": 0.35,
+    "color": [
+     225,
+     228,
+     235
+    ],
+    "speed": 0.03
+   }
+  },
+  "desert_dawn_path": {
+   "fog": {
+    "y": [
+     0.45,
+     0.9
+    ],
+    "alpha": 0.3,
+    "color": [
+     255,
+     222,
+     190
+    ],
+    "speed": 0.02
+   }
+  }
+ }
+}

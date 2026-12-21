@@ -1,0 +1,51 @@
+{
+ "duration": 5.761,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.5,
+  0.4
+ ],
+ "base_zoom": 1.16,
+ "push": 0.056,
+ "drift": [
+  -0.0563,
+  0.0
+ ],
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
+ "fx": {
+  "handheld": {
+   "amp": 0.004
+  }
+ },
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
+ "dust": {
+  "count": 230,
+  "color": [
+   255,
+   222,
+   175
+  ],
+  "speed": [
+   0.012,
+   -0.006
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/cu_mohandes/filled/L0_sky.jpg",
+   "depth": 0.15
+  },
+  {
+   "file": "../../layers/cu_mohandes/filled/L2_mid.png",
+   "depth": 1.0
+  }
+ ]
+}

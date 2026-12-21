@@ -1,0 +1,545 @@
+{
+ "episode": 5,
+ "version": 1,
+ "title": "مهدی در دین‌های دیگر",
+ "subtitle": "قسمت پنجم",
+ "book_pages": "۶۶ و ۶۷",
+ "series_nav": [
+  "مهدی‌های دروغین",
+  "افسانه‌ای از ایران و یهود؟",
+  "مهدی در دین‌های دیگر",
+  "…"
+ ],
+ "images": {
+  "meeting4": {
+   "reuse_from": "04"
+  },
+  "cu_mohandes": {
+   "reuse_from": "04"
+  },
+  "cu_hooshyar": {
+   "reuse_from": "04"
+  },
+  "cu_fahimi": {
+   "reuse_from": "04"
+  },
+  "cu_doctor": {
+   "reuse_from": "04"
+  },
+  "hooshyar_book": {
+   "reuse_from": "04"
+  },
+  "meeting_end": {
+   "reuse_from": "04"
+  },
+  "relief_dust": {
+   "reuse_from": "04"
+  },
+  "waiting_faiths": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Present day, golden hour: four people seen strictly from behind stand side by side on a hilltop looking toward a glowing horizon, an elderly Zoroastrian in white with a white cap, a Jewish man with a kippah and prayer shawl, a Christian woman with a simple headscarf and a small cross necklace, and a Muslim man in a white cap and grey jacket, a vast valley and a distant modern city below, warm light breaking through clouds, a shared sense of waiting and hope. Faces not visible. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "converging_paths": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Aerial view at dawn of four long roads crossing a wide Middle Eastern desert from four directions and meeting at one point, where a single column of soft white light rises into the sky, long shadows, warm haze. No people. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "storm_city": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A huge modern city at night under a violent storm, dark towers, flickering neon and screens, traffic jams, smoke rising, lightning over the skyline, a heavy mood of chaos and injustice, but a thin crack of golden light on the far horizon. No people in close-up. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "ancient_books": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. On a dark wooden table lit by an oil lamp: an old Avestan manuscript with Pahlavi-style script, a rolled Hebrew Torah scroll on wooden handles, a worn leather Gospel codex and a palm-leaf Sanskrit manuscript tied with string, dust floating in the lamplight, a sense of many old promises side by side. No people. Script on the pages blurred and unreadable. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "sasanian_princess": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Ctesiphon, Sasanian Persia, 7th century: a young Persian princess in long layered silk robes of deep red and gold with a pearl-trimmed veil, seen strictly from behind and far away, walks under the giant brick arch of the Taq Kasra palace at sunset, Persian carpets, pale dust in the air, dignified and quiet. Face not visible. Shallow depth of field, film grain. No text, no letters, no watermark. No European medieval knights, no plate armour, no Gothic or Romanesque architecture, no castles, no crusader or Viking look, no cathedral."
+  },
+  "abraham_stars": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A night desert in the ancient Near East under a sky crowded with countless stars and the Milky Way, a few dark camel-hair tents with a small fire glowing in front, two faint caravan trails leading away in two different directions, timeless and vast. No people visible. Shallow depth of field, film grain. No text, no letters, no watermark. No European medieval knights, no plate armour, no Gothic or Romanesque architecture, no castles, no crusader or Viking look, no cathedral."
+  },
+  "roman_princess": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Constantinople, Byzantine Roman Empire, 9th century: a young princess in a pale blue silk Byzantine robe and a long white veil, seen strictly from behind, stands at a marble window of a palace looking out across the Bosphorus at dawn, domes and the sea in soft mist, a single beam of warm light falling on her veil, gentle and mysterious. Face not visible. Shallow depth of field, film grain. No text, no letters, no watermark. No Gothic or Romanesque architecture, no castles, no knights."
+  },
+  "revelation_light": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. One broad beam of pure white light falls from an opening in dark clouds onto a wide desert plain, where many small old books and scrolls lie open on stone in a circle, their pages lifting in the wind and all lit by the same light, awe and unity. No people. Shallow depth of field, film grain. No text, no letters, no watermark."
+  }
+ },
+ "scenes": [
+  {
+   "speaker": "narrator",
+   "text": "زرتشتی‌ها منتظرِ سوشیانس‌ان، یهودی‌ها منتظرِ «سرورِ میکائیلی»، مسیحی‌ها منتظرِ مسیحِ موعود، و مسلمونا منتظرِ مهدی.",
+   "shot": {
+    "image": "waiting_faiths",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.12
+   },
+   "style": "hook",
+   "card": {
+    "type": "hook",
+    "fa": "همه‌ی دین‌ها منتظرِ یه نفرن!"
+   },
+   "fx": {
+    "waiting_faiths": {
+     "vertigo": {
+      "amount": 0.14
+     }
+    }
+   },
+   "punch": [
+    "منتظرِ مهدی"
+   ]
+  },
+  {
+   "speaker": "narrator",
+   "text": "چهار اسم برای یه نفر؟ یا چهار نفرِ جدا؟",
+   "shot": {
+    "image": "converging_paths",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.08
+   },
+   "tin": "light",
+   "punch": [
+    "یه نفر"
+   ]
+  },
+  {
+   "speaker": "narrator",
+   "text": "دادگسترِ جهان. قسمت پنجم.",
+   "shot": {
+    "image": "converging_paths",
+    "focal": [
+     0.5,
+     0.3
+    ],
+    "push": 0.05
+   },
+   "card": {
+    "type": "title",
+    "ar": "دادگستر جهان",
+    "fa": "قسمت پنجم · مهدی در دین‌های دیگر",
+    "en": "THE JUST RULER OF THE WORLD",
+    "dur": 2.8
+   },
+   "skip": true
+  },
+  {
+   "speaker": "narrator",
+   "text": "جلسه‌ی بعد. سؤالِ دکتر هنوز توی ذهنِ همه بود؛ این بار مهندس اون رو پرسید.",
+   "shot": {
+    "image": "meeting4",
+    "focal": [
+     0.5,
+     0.55
+    ],
+    "push": 0.07
+   },
+   "card": {
+    "type": "title",
+    "ar": "دادگستر جهان",
+    "fa": "قسمت پنجم · مهدی در دین‌های دیگر",
+    "en": "THE JUST RULER OF THE WORLD",
+    "dur": 2.8
+   },
+   "tin": "light",
+   "fx": {
+    "*": {
+     "handheld": {
+      "amp": 0.0025
+     }
+    }
+   }
+  },
+  {
+   "speaker": "mohandes",
+   "text": "این عقیده فقط مالِ مسلموناست، یا دین‌های دیگه هم همچین باوری دارن؟",
+   "shot": {
+    "image": "cu_mohandes",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.06
+   },
+   "fx": {
+    "*": {
+     "handheld": {
+      "amp": 0.004
+     }
+    }
+   },
+   "punch": [
+    "دین‌های دیگه"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "فقط مالِ مسلمونا نیست. پیروانِ همه‌ی دین‌های آسمونی منتظرِ یه نجات‌دهنده‌ی بزرگ‌ان.",
+   "shot": {
+    "image": "cu_hooshyar",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.06
+   },
+   "fx": {
+    "cu_hooshyar": {
+     "focus": {
+      "to": "fg",
+      "max": 7
+     }
+    }
+   },
+   "punch": [
+    "همه‌ی دین‌های آسمونی"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "باورشون اینه که توی یه دورانِ تاریک، وقتی فساد و ظلم و بی‌دینی همه‌جا رو گرفته، یه نجات‌دهنده می‌آد، دنیا رو اصلاح می‌کنه و خداپرستی رو پیروز می‌کنه.",
+   "shot": {
+    "image": "storm_city",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.09
+   },
+   "tin": "light",
+   "punch": [
+    "نجات‌دهنده"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "این بشارت توی زند و پازند و جاماسب‌نامه‌ی زرتشتی‌ها هست، توی تورات، توی انجیل؛ حتی کم و بیش توی کتاب‌های هندوها و بودایی‌ها.",
+   "shot": {
+    "image": "ancient_books",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.08
+   },
+   "card": {
+    "type": "source",
+    "fa": "دادگستر جهان، ص ۶۶"
+   },
+   "punch": [
+    "بشارت"
+   ]
+  },
+  {
+   "speaker": "fahimi",
+   "text": "پس چرا هر کدوم یه اسمِ دیگه روش گذاشتن؟",
+   "shot": {
+    "image": "cu_fahimi",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.05
+   },
+   "tin": "page",
+   "fx": {
+    "*": {
+     "focus": {
+      "to": "fg",
+      "max": 6
+     },
+     "handheld": {
+      "amp": 0.003
+     }
+    }
+   },
+   "punch": [
+    "یه اسمِ دیگه"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "چون هر ملتی اون رو از خودش می‌دونه. زرتشتی‌ها می‌گن ایرانیه، یهودی‌ها می‌گن از بنی‌اسرائیله، مسیحی‌ها می‌گن هم‌کیشِ خودشونه، و مسلمونا می‌گن از نسلِ پیامبره.",
+   "shot": {
+    "image": "hooshyar_book",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.06
+   },
+   "punch": [
+    "از خودش"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "ولی جالب اینجاست: نشونه‌هایی که اونا گفتن، با مهدیِ اسلام هم جور درمی‌آد.",
+   "shot": {
+    "image": "converging_paths",
+    "focal": [
+     0.5,
+     0.55
+    ],
+    "push": 0.08
+   },
+   "tin": "light",
+   "punch": [
+    "جور درمی‌آد"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "مادرِ امام سجاد، که جدِ امام زمانه، طبقِ روایت‌ها یه شاهزاده‌ی ایرانی بوده: شهربانو، دخترِ یزدگردِ ساسانی.",
+   "shot": {
+    "image": "sasanian_princess",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.08
+   },
+   "punch": [
+    "شهربانو"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "از بنی‌اسرائیل هم حساب می‌شه؛ چون بنی‌هاشم و بنی‌اسرائیل هر دو از نسلِ ابراهیم‌ان: یکی از اسماعیل، یکی از اسحاق.",
+   "shot": {
+    "image": "abraham_stars",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.08
+   },
+   "tin": "page",
+   "punch": [
+    "نسلِ ابراهیم"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "به مسیحی‌ها هم نسبت داره؛ چون طبقِ بعضی روایت‌ها، مادرش نرجس، یه شاهزاده‌ی رومی بوده.",
+   "shot": {
+    "image": "roman_princess",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.08
+   },
+   "card": {
+    "type": "source",
+    "fa": "دادگستر جهان، ص ۶۷"
+   },
+   "punch": [
+    "شاهزاده‌ی رومی"
+   ]
+  },
+  {
+   "speaker": "doctor",
+   "text": "یعنی همون کسیه که همه‌شون رو به هم وصل می‌کنه!",
+   "shot": {
+    "image": "cu_doctor",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.05
+   },
+   "fx": {
+    "*": {
+     "handheld": {
+      "amp": 0.0035
+     }
+    }
+   },
+   "punch": [
+    "به هم وصل"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "اصلاً درست نیست نجات‌دهنده‌ی جهان رو مالِ یه ملت بدونیم؛ اون‌وقت خودش می‌شه بزرگ‌ترین دعوا: این نژاد یا اون نژاد، این دین یا اون دین.",
+   "shot": {
+    "image": "cu_hooshyar",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.06
+   },
+   "tin": "light",
+   "punch": [
+    "مالِ یه ملت"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "اون حامیِ همه‌ی خداپرست‌هاست؛ پیروزیِ اون، پیروزیِ همه‌ی پیامبرا و آدمای درستکاره.",
+   "shot": {
+    "image": "waiting_faiths",
+    "focal": [
+     0.5,
+     0.35
+    ],
+    "push": 0.07
+   },
+   "tin": "page",
+   "punch": [
+    "همه‌ی پیامبرا"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "ما برای اثباتِ مهدی به کتاب‌های قدیمی احتیاجی نداریم. فقط می‌خوایم بگیم: این باور از یه سرچشمه‌ست، از وحی؛ و همه‌ی پیامبرا بشارتش رو دادن.",
+   "shot": {
+    "image": "revelation_light",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.08
+   },
+   "card": {
+    "type": "claim",
+    "fa": "باورِ نجات‌دهنده از وحی است؛ همه‌ی پیامبران بشارتش را داده‌اند"
+   },
+   "punch": [
+    "سرچشمه"
+   ]
+  },
+  {
+   "speaker": "narrator",
+   "text": "همه‌ی ملت‌ها منتظرِ اون‌ان؛ فقط توی شناختنش اشتباه کردن. و اسلام، اون رو کامل معرفی کرده؛ اسمش مهدیه.",
+   "shot": {
+    "image": "relief_dust",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.06
+   },
+   "card": {
+    "type": "summary"
+   },
+   "tin": "page",
+   "punch": [
+    "مهدیه"
+   ]
+  },
+  {
+   "speaker": "fahimi",
+   "text": "اگه داستانِ مهدی درسته، پس چرا حتی اسمش توی قرآن نیومده؟",
+   "shot": {
+    "image": "cu_fahimi",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.05
+   },
+   "fx": {
+    "*": {
+     "focus": {
+      "to": "fg",
+      "max": 7
+     },
+     "handheld": {
+      "amp": 0.0035
+     }
+    }
+   },
+   "punch": [
+    "قرآن"
+   ]
+  },
+  {
+   "speaker": "narrator",
+   "text": "هوشیار جوابش رو از خودِ قرآن آورد. قسمتِ بعد. ذخیره کن که گمش نکنی.",
+   "shot": {
+    "image": "meeting_end",
+    "focal": [
+     0.5,
+     0.55
+    ],
+    "push": 0.04
+   },
+   "card": {
+    "type": "next",
+    "fa": "قسمت بعد: قرآن و مهدی"
+   }
+  }
+ ],
+ "notes": "از فصل «مهدی در سایر ادیان» (ص ۶۶ و ۶۷)؛ در کتاب مهندس می‌پرسد و هوشیار پاسخ می‌دهد. سطرهای فهیمی (صحنه‌ی ۹)، دکتر (صحنه‌ی ۱۵) از کتاب نیستند و برای گفتگو اضافه شده‌اند؛ سؤال پایانی فهیمی جمله‌ی آغاز فصل بعد («قرآن و مهدویت»، ص ۶۸) است. شهربانو و نرجس فقط از پشت و بدون چهره دیده می‌شوند.",
+ "fxmap": {
+  "revelation_light": {
+   "rays": {
+    "origin": [
+     0.5,
+     0.0
+    ],
+    "dir": 90,
+    "spread": 18,
+    "layer": 0,
+    "alpha": 0.3
+   }
+  },
+  "ancient_books": {
+   "flicker": {
+    "lights": [
+     [
+      0.36,
+      0.3,
+      0.08
+     ]
+    ],
+    "layer": 0,
+    "alpha": 0.5
+   }
+  },
+  "abraham_stars": {
+   "flicker": {
+    "lights": [
+     [
+      0.53,
+      0.8,
+      0.06
+     ]
+    ],
+    "layer": 0,
+    "alpha": 0.5
+   }
+  },
+  "roman_princess": {
+   "rays": {
+    "origin": [
+     0.55,
+     0.15
+    ],
+    "dir": 120,
+    "spread": 14,
+    "layer": 0,
+    "alpha": 0.25
+   }
+  },
+  "sasanian_princess": {
+   "fog": {
+    "y": [
+     0.55,
+     0.95
+    ],
+    "alpha": 0.3,
+    "color": [
+     240,
+     220,
+     195
+    ],
+    "speed": 0.02
+   }
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "duration": 17.441,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.5,
+  0.5
+ ],
+ "base_zoom": 1.16,
+ "push": 0.061,
+ "drift": [
+  0.0608,
+  0.0
+ ],
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
+ "fx": {
+  "flicker": {
+   "lights": [
+    [
+     0.2,
+     0.42,
+     0.06
+    ],
+    [
+     0.35,
+     0.41,
+     0.06,
+     0.4
+    ],
+    [
+     0.5,
+     0.42,
+     0.06,
+     0.8
+    ],
+    [
+     0.65,
+     0.41,
+     0.06,
+     1.2
+    ],
+    [
+     0.8,
+     0.42,
+     0.06,
+     1.6
+    ]
+   ],
+   "layer": -1,
+   "alpha": 0.5
+  }
+ },
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
+ "dust": {
+  "count": 230,
+  "color": [
+   255,
+   222,
+   175
+  ],
+  "speed": [
+   0.012,
+   -0.006
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/medina_siege/filled/L0_sky.jpg",
+   "depth": 0.15
+  },
+  {
+   "file": "../../layers/medina_siege/filled/L2_mid.png",
+   "depth": 1.0
+  }
+ ]
+}
