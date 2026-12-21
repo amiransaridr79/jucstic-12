@@ -4,7 +4,13 @@
 - [python3 + isolated .venv](python3-isolated-venv.md) — always python3, packages only in the project .venv, never system Python
 - [Flow "unusual activity" limit](flow-unusual-activity-limit.md) — rapid edits in Flow get flagged; pace slowly, never switch browser to bypass
 - [Windows GPU driver broken](windows-gpu-driver-broken.md) — RX 5700 XT driver in Error state; no AMF/Vulkan encode, use CPU libx264
-- [Flow account order](flow-account-order.md) — use account S first, paced 20-30 s; then A and h
+- [Flow account order](flow-account-order.md) — S first (paced 20-30 s), then A/h; S usage limit ~8 gens; A images are 756x1344
 - [EP02 character choices](ep02-character-choices.md) — new Fahimi (F3, no moustache) / Hooshyar (H1) and modern scenes; on hold until user says go
 - [Flow character consistency](flow-character-consistency.md) — per-person refs + seating in words; group ref copies old layout and re-adds moustache
 - [Change only what was asked](change-only-what-asked.md) — never alter text/voice/subtitles/etc. the user did not mention; announce unavoidable side effects first
+- [No commit/push without permission](no-commit-push-without-permission.md) — commit or push only when the user asks in that message; overrides CLAUDE.md routine
+- [EP01 v3 + EP03 build](ep01-v3-rewrite.md) — both rendered 15 Dec; old layers reused from Flow, new layers via tools/auto_layers.py
+- [Medium pacing](calm-pacing.md) — voice ~8 letters/s, 0.3 s pauses, motion 0.9 (7 too slow, EP02 too fast), subtitles synced to word times, sub_y 1500
+- [Voices locked](voices-locked.md) — EP01–03 voices are the reference, never touch them; EP04+ must match them: several takes in short requests (<760 chars), the user picks by ear (metrics fail); settings locked; EP05 approved 21 Dec
+- [Regional historical look](regional-historical-look.md) — historical images = 7th–8th c. Hijaz/Iraq, never European knights/castles/Gothic; check and regenerate
+- [No smeared plates](no-smeared-plates.md) — parallax background must be a real Flow empty-background plate, not auto_layers inpaint smear
