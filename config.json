@@ -4,11 +4,14 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "pad_seconds": 0.45,
+    "pad_seconds": 0.3,
     "music_volume": 0.12,
     "whoosh_volume": 0.18,
-    "sub_y": 1400,
-    "voice_tempo": 1.1,
+    "sub_y": 1500,
+    "voice_rate": 8.0,
+    "voice_tempo": [0.85, 1.05],
+    "motion_scale": 0.9,
+    "align_model": "large-v3-turbo",
     "encoder": "amf"
   },
   "fonts": {

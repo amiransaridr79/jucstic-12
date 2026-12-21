@@ -146,7 +146,9 @@ class Elements:
     def front(self, frame, sec, e, boxes, W, H):
         OW, OH, fx = self.OW, self.OH, self.fx
         def scr(pos, layer):
-            return to_screen(pos, boxes[layer if layer >= 0 else len(boxes) + layer], W, H, OW, OH)
+            # a layer index past the image's own layers (e.g. a 4-layer FXMAP entry on a 2-layer image) means its nearest layer
+            i = min(layer, len(boxes) - 1) if layer >= 0 else max(0, len(boxes) + layer)
+            return to_screen(pos, boxes[i], W, H, OW, OH)
 
         if "rays" in fx:
             r = fx["rays"]

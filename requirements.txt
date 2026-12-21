@@ -4,3 +4,4 @@
 Pillow>=10
 numpy>=1.26     # voice detection for subtitle timing (tools/render_ep.py)
 PyMuPDF>=1.24   # renders pages of the scanned book (source/034.pdf) for reading
+faster-whisper>=1.1   # word times of the voice, so subtitles follow it (tools/render_ep.py; optional)

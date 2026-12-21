@@ -24,8 +24,8 @@ from config import ROOT, font_path, settings, video_codec_args
 
 CFG = settings()
 W, H, FPS = CFG["video"]["width"], CFG["video"]["height"], CFG["video"]["fps"]
-PAD = 0.12
-TEMPO = CFG["video"].get("voice_tempo", 1.08)  # speeds speech, pitch kept
+PAD = CFG["video"].get("pad_seconds", 0.12)   # breath of silence after every line
+MOTION = CFG["video"].get("motion_scale", 1.0)  # overall speed of the camera moves
 VZ = CFG["fonts"]["vazir"]          # one file per weight: {} = Bold, Black, ... (config.font_path)
 NASKH = font_path(CFG["fonts"]["arabic"])
 GOLD, IVORY, INK, RED = (226, 186, 104), (250, 244, 230), (10, 14, 24), (214, 74, 64)
@@ -100,8 +100,124 @@ FXMAP = {
 RHYTHM = {"mohandes": 1.25, "doctor": 1.2, "fahimi": 1.15, "hooshyar": 0.9, "narrator": 1.0}
 
 
-def voiced_track(audio):
-    """(frame seconds, voiced flags) of a wav, in video time (speech is sped up by TEMPO)."""
+# ------------------------------------------------------------------ voice speed
+
+_TEMPO = {}
+
+
+def _letters(t):
+    return len(re.sub(r"[\s.،,؛:!؟?«»\u064B-\u0652\u200c]", "", t))
+
+
+def tempo_of(ep, sc):
+    """Playback speed of a speaker's voice in this episode (pitch kept). Each speaker is brought
+    toward `voice_rate` letters per second (silences included), within `voice_tempo` [min, max],
+    so a fast voice is slowed more than a calm one and one voice keeps one speed all episode."""
+    vt = CFG["video"].get("voice_tempo", 1.0)
+    if not isinstance(vt, list):
+        return vt
+    key = (str(ep), sc["speaker"])
+    if key not in _TEMPO:
+        script = json.loads((ep / "script.json").read_text(encoding="utf-8"))
+        n = d = 0.0
+        for i, x in enumerate(script["scenes"], 1):
+            a = ep / "audio" / f"{i:02d}.wav"
+            if x["speaker"] == sc["speaker"] and not x.get("skip") and a.exists():
+                n += _letters(x["text"]); d += wav_dur(a)
+        rate = n / d if d else CFG["video"].get("voice_rate", 7.0)
+        _TEMPO[key] = round(min(vt[1], max(vt[0], CFG["video"].get("voice_rate", 7.0) / rate)), 3)
+    return _TEMPO[key]
+
+
+def stretch_filter(t):
+    """ffmpeg filter that plays speech at speed t (rubberband sounds cleaner when the build has it)."""
+    if not hasattr(stretch_filter, "rb"):
+        r = subprocess.run(["ffmpeg", "-hide_banner", "-filters"], capture_output=True, text=True, errors="replace")
+        stretch_filter.rb = " rubberband " in r.stdout
+    if abs(t - 1) < 1e-3:
+        return "anull"
+    return f"rubberband=tempo={t}:pitchq=quality:window=long" if stretch_filter.rb else f"atempo={t}"
+
+
+# ------------------------------------------------------------------ subtitle timing
+
+_WHISPER = []
+FA_NORM = str.maketrans({"ي": "ی", "ى": "ی", "ك": "ک", "ة": "ه", "ۀ": "ه", "أ": "ا", "إ": "ا", "آ": "ا", "ؤ": "و"})
+
+
+def _norm(w):
+    return re.sub(r"[^\w]|[\u064B-\u0652\u0670_]", "", w.translate(FA_NORM))
+
+
+def word_times(ep, i, text, audio):
+    """Start time (seconds of the recording) of every word of `text`, from the voice itself:
+    a speech recogniser (faster-whisper, prompted with the text) gives word times and its
+    letters are matched to the script's letters. None when the recogniser is not installed.
+    Cached in .cache/align by text and recording."""
+    import hashlib
+    words = text.split()
+    h = hashlib.sha1((text + "|" + str(audio.stat().st_size) + "|" + str(audio.stat().st_mtime_ns)).encode()).hexdigest()[:16]
+    cache = ROOT / ".cache" / "align" / f"{ep.name}_{i:02d}_{h}.json"
+    if cache.exists():
+        asr = json.loads(cache.read_text(encoding="utf-8"))
+    else:
+        try:
+            if not _WHISPER:
+                import os
+                os.environ.setdefault("HF_HOME", str(ROOT / ".cache" / "hf"))
+                from faster_whisper import WhisperModel
+                _WHISPER.append(WhisperModel(CFG["video"].get("align_model", "large-v3-turbo"),
+                                             device="cpu", compute_type="int8"))
+        except Exception as e:   # not installed: fall back to the voiced-time estimate
+            print("  (no faster-whisper, subtitles follow voiced time only)", e.__class__.__name__)
+            _WHISPER.append(None)
+        if _WHISPER[0] is None:
+            return None
+        import numpy as np
+        pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(audio), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                             capture_output=True).stdout
+        segs, _ = _WHISPER[0].transcribe(np.frombuffer(pcm, np.int16).astype(np.float32) / 32768, language="fa",
+                                         word_timestamps=True, initial_prompt=text, vad_filter=False)
+        asr = [[w.word.strip(), round(w.start, 3), round(w.end, 3)] for s_ in segs for w in s_.words]
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cache.write_text(json.dumps(asr, ensure_ascii=False), encoding="utf-8")
+    # letters of the script (-> word index) against letters of the recognised words (-> time)
+    import difflib
+    S, sw = [], []
+    for k, w in enumerate(words):
+        for c in _norm(w):
+            S.append(c); sw.append(k)
+    A, at = [], []
+    for w, a, b in asr:
+        n = _norm(w)
+        for j, c in enumerate(n):
+            A.append(c); at.append(a + (b - a) * j / max(1, len(n)))
+    first = [None] * len(words)
+    sm = difflib.SequenceMatcher(None, S, A, autojunk=False)
+    for blk in sm.get_matching_blocks():
+        if blk.size < 3:          # a lone letter or two matching far away is noise, not the word
+            continue
+        for q in range(blk.size):
+            k = sw[blk.a + q]
+            if first[k] is None:
+                first[k] = at[blk.b + q]
+    if not any(t is not None for t in first):
+        return None
+    # words that were not matched: spread between their matched neighbours
+    # (the recording's start and end are anchors too: the recogniser sometimes drops the last words)
+    known = [(-1, 0.0)] + [(k, t) for k, t in enumerate(first) if t is not None] + [(len(words), wav_dur(audio) - 0.3)]
+    for k in range(len(words)):
+        if first[k] is None:
+            lo = max((x for x in known if x[0] < k), key=lambda x: x[0])
+            hi = min((x for x in known if x[0] > k), key=lambda x: x[0])
+            first[k] = lo[1] + (hi[1] - lo[1]) * (k - lo[0]) / (hi[0] - lo[0])
+    for k in range(1, len(first)):            # never backwards
+        first[k] = max(first[k], first[k - 1])
+    return first
+
+
+def voiced_track(audio, tempo):
+    """(frame seconds, voiced flags) of a wav, in video time (speech plays at speed `tempo`)."""
     import numpy as np
     with wave.open(str(audio)) as w:
         sr, n, ch = w.getframerate(), w.getnframes(), w.getnchannels()
@@ -113,7 +229,7 @@ def voiced_track(audio):
     rms = np.sqrt((x[:m * hop].reshape(m, hop) ** 2).mean(1))
     thr = max(0.04 * np.percentile(rms, 95), 1.0)
     voiced = np.convolve((rms > thr).astype(float), np.ones(5) / 5, mode="same") > 0.4
-    return hop / sr / TEMPO, voiced
+    return hop / sr / tempo, voiced
 
 
 def sub_timing(ep, i, sc, D):
@@ -131,8 +247,27 @@ def sub_timing(ep, i, sc, D):
             out.append([g, t0, t0 + dd]); t0 += dd
         out[-1][2] = D
         return out
-    fs, voiced = voiced_track(audio)
+    tempo = tempo_of(ep, sc)
+    fs, voiced = voiced_track(audio, tempo)
     idx = [k for k, v in enumerate(voiced) if v]
+    wt_ = word_times(ep, i, sc["text"], audio)
+    if wt_ and idx:
+        # each group starts when its first word is heard. The recogniser's word times run ~0.2 s
+        # early, so a group start snaps to the real voice onset (after a pause) when one is near,
+        # otherwise it is moved by that bias; then only a hair (0.03 s) before the voice.
+        gap = max(1, int(0.15 / fs))
+        onsets = [k * fs for k in range(1, len(voiced))
+                  if voiced[k] and not voiced[k - 1] and not voiced[max(0, k - gap):k].any()]
+        n, starts = 0, []
+        for g in groups:
+            ts = wt_[n] / tempo; n += len(g.split())
+            near = [o for o in onsets if -0.15 <= o - ts <= 0.45]
+            ts = min(near, key=lambda o: abs(o - ts - 0.2)) if near else ts + 0.2
+            starts.append(max(0.0, ts - 0.03))
+        starts[0] = max(0.0, idx[0] * fs - 0.03)
+        for k in range(1, len(starts)):
+            starts[k] = max(starts[k], starts[k - 1] + 0.3)
+        return [[g, starts[k], starts[k + 1] if k + 1 < len(groups) else D] for k, g in enumerate(groups)]
     if not idx:
         return [[g, 0.04, D] for g in groups][:1] if len(groups) == 1 else sub_timing_flat(groups, wts, D)
     vt = [k * fs for k in idx]                    # times (video seconds) of every voiced frame
@@ -175,7 +310,7 @@ def wav_dur(p):
 def scene_duration(ep, i, sc, silent_ok):
     a = ep / "audio" / f"{i:02d}.wav"
     if a.exists():
-        return wav_dur(a) / TEMPO + PAD
+        return wav_dur(a) / tempo_of(ep, sc) + PAD
     if not silent_ok:
         return None
     return max(3.0, len(sc["text"]) / 13) + PAD
@@ -241,7 +376,7 @@ def build_shots(ep, script, sel, silent_ok):
         # a longer run gets a longer travel instead (up to 1.5x)
         m = 1
         L = T
-        run_amp = min(1.5, max(1.0, T / 7.0)) * RHYTHM.get(script["scenes"][run[0][0] - 1]["speaker"], 1.0)
+        run_amp = MOTION * min(1.5, max(1.0, T / 7.0)) * RHYTHM.get(script["scenes"][run[0][0] - 1]["speaker"], 1.0)
         cam = run[0][1]   # one aim point / move for the whole run (scenes may differ)
         # setup boundaries and scene boundaries both cut the run into pieces
         t = 0.0
@@ -284,7 +419,7 @@ def build_shots(ep, script, sel, silent_ok):
             t_in += pc["dur"]
             st = STYLE.get(key, dict(grade="warm", dust=WARMDUST, sun=None))
             grade = sh.get("grade", st["grade"])
-            if sc.get("style") == "hook" and key != "manuscript_red" and not key.startswith("cu_"):
+            if sc.get("style") == "hook" and key != "manuscript_red" and not key.startswith("cu_") and "grade" not in sh:
                 grade = "red"
             cfg["grade"] = GRADES[grade]
             if st.get("dust"): cfg["dust"] = st["dust"]
@@ -589,7 +724,7 @@ def compose_scene(ep, i, sc, script, D, frame_png, tmp, prev=None):
     chain.append(f"[{last}]format=yuv420p[v]")
     if audio.exists():
         inputs += ["-i", str(audio)]
-        chain.append(f"[{idx}:a]aresample=48000,atempo={TEMPO},loudnorm=I=-16:TP=-1.5:LRA=7,aresample=48000,apad=whole_dur={D:.3f},atrim=0:{D:.3f},"
+        chain.append(f"[{idx}:a]aresample=48000,{stretch_filter(tempo_of(ep, sc))},loudnorm=I=-16:TP=-1.5:LRA=7,aresample=48000,apad=whole_dur={D:.3f},atrim=0:{D:.3f},"
                      f"afade=t=in:d=0.04[a]")
     else:
         inputs += ["-f", "lavfi", "-t", f"{D:.3f}", "-i", "anullsrc=r=48000:cl=mono"]
