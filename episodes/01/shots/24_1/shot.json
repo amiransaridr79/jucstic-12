@@ -1,0 +1,76 @@
+{
+ "duration": 4.97,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.5,
+  0.45
+ ],
+ "base_zoom": 1.16,
+ "push": 0.041,
+ "drift": [
+  0.0405,
+  0.0
+ ],
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
+ "fx": {
+  "flicker": {
+   "lights": [
+    [
+     0.43,
+     0.6,
+     0.14
+    ],
+    [
+     0.6,
+     0.48,
+     0.06
+    ]
+   ],
+   "layer": -1,
+   "alpha": 0.55
+  },
+  "exit": {
+   "to": [
+    0.43,
+    0.6
+   ],
+   "dur": 0.55,
+   "amount": 1.4
+  }
+ },
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
+ "dust": {
+  "count": 230,
+  "color": [
+   255,
+   222,
+   175
+  ],
+  "speed": [
+   0.012,
+   -0.006
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/lamp_flame/filled/L0_sky.jpg",
+   "depth": 0.1
+  },
+  {
+   "file": "../../layers/lamp_flame/filled/L2_mid.png",
+   "depth": 0.6
+  },
+  {
+   "file": "../../layers/lamp_flame/filled/L3_front.png",
+   "depth": 1.0
+  }
+ ]
+}

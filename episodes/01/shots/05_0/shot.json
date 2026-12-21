@@ -1,5 +1,5 @@
 {
- "duration": 4.229,
+ "duration": 4.597,
  "fps": 30,
  "size": [
   1080,
@@ -10,16 +10,16 @@
   0.4
  ],
  "base_zoom": 1.16,
- "push": 0.075,
+ "push": 0.068,
  "drift": [
-  0.075,
+  -0.0675,
   0.0
  ],
  "range": [
-  0.2931,
-  0.6512
+  0.3271,
+  0.71
  ],
- "t_offset": 3.461,
+ "t_offset": 3.928,
  "fx": {
   "handheld": {
    "amp": 0.004
@@ -40,11 +40,11 @@
  },
  "layers": [
   {
-   "file": "../../layers/school_young/L0_sky.jpg",
+   "file": "../../layers/school_young/filled/L0_sky.jpg",
    "depth": 0.15
   },
   {
-   "file": "../../layers/school_young/L2_mid.png",
+   "file": "../../layers/school_young/filled/L2_mid.png",
    "depth": 1.0
   }
  ]

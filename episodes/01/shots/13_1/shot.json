@@ -1,5 +1,5 @@
 {
- "duration": 3.792,
+ "duration": 3.426,
  "fps": 30,
  "size": [
   1080,
@@ -9,11 +9,11 @@
   0.5,
   0.5
  ],
- "base_zoom": 1.06,
- "push": 0.153,
+ "base_zoom": 1.24,
+ "push": -0.13,
  "drift": [
   0.0,
-  -0.0108
+  0.0081
  ],
  "range": [
   0.0,
@@ -35,11 +35,11 @@
  },
  "layers": [
   {
-   "file": "../../layers/library_hands/L0_sky.jpg",
+   "file": "../../layers/library_hands/filled/L0_sky.jpg",
    "depth": 0.15
   },
   {
-   "file": "../../layers/library_hands/L2_mid.png",
+   "file": "../../layers/library_hands/filled/L2_mid.png",
    "depth": 1.0
   }
  ]

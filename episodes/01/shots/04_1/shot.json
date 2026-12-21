@@ -1,5 +1,5 @@
 {
- "duration": 3.461,
+ "duration": 3.928,
  "fps": 30,
  "size": [
   1080,
@@ -9,22 +9,17 @@
   0.5,
   0.4
  ],
- "base_zoom": 1.06,
- "push": 0.17,
+ "base_zoom": 1.16,
+ "push": 0.068,
  "drift": [
-  0.0,
-  -0.012
+  -0.0675,
+  0.0
  ],
  "range": [
   0.0,
-  1.0
+  0.3271
  ],
  "t_offset": 0.0,
- "fx": {
-  "orbit": {
-   "amount": 0.05
-  }
- },
  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
   "count": 230,
@@ -40,11 +35,11 @@
  },
  "layers": [
   {
-   "file": "../../layers/school_teacher/L0_sky.jpg",
+   "file": "../../layers/school_young/filled/L0_sky.jpg",
    "depth": 0.15
   },
   {
-   "file": "../../layers/school_teacher/L2_mid.png",
+   "file": "../../layers/school_young/filled/L2_mid.png",
    "depth": 1.0
   }
  ]

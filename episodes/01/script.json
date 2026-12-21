@@ -1,38 +1,71 @@
 {
  "episode": 1,
- "version": 2,
+ "version": 3,
  "title": "آغاز عقیده به مهدی",
  "subtitle": "قسمت اول",
  "book_pages": "۱۹ تا ۲۴",
  "series_nav": [
   "آغاز عقیده به مهدی",
   "احادیث در کتب اهل سنت",
+  "مهدی‌های دروغین",
   "…"
  ],
  "images": {
+  "meeting4": {
+   "reuse_from": "02"
+  },
+  "cu_hooshyar": {
+   "reuse_from": "02"
+  },
+  "cu_doctor": {
+   "reuse_from": "02"
+  },
+  "cu_fahimi": {
+   "reuse_from": "02"
+  },
+  "meeting_end": {
+   "reuse_from": "02"
+  },
+  "library_hands": {
+   "prompt": "Extreme close-up of an old scholar's weathered hands turning the page of an ancient hand-written manuscript by the light of a brass oil lamp, dust in the light, the script is blurred and unreadable. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
+   "ref": null,
+   "reuse_from": "02"
+  },
+  "scrolls_cities": {
+   "prompt": "Many ancient scrolls and leather-bound books from different lands piled on a wooden table over an old hand-drawn map, candle light, warm amber tones, writing blurred and unreadable. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
+   "ref": null,
+   "reuse_from": "02"
+  },
+  "hadith_books": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. An ancient library at night: towering wooden shelves full of old leather-bound Arabic manuscripts and scrolls from many different lands, several open manuscripts on a reading desk in the foreground under a single oil lamp, warm amber pools of light, deep shadows, floating dust in light beams, shallow depth of field, film grain. No readable text in focus, no watermark.",
+   "reuse_from": "02"
+  },
+  "book_light": {
+   "prompt": "A closed ancient leather-bound book on a wooden lectern, a narrow beam of golden light from a high window, dust in the beam.",
+   "reuse_from": "02"
+  },
   "manuscript_red": {
    "file": "samples/climax.jpg"
-  },
-  "medina_gathering": {
-   "file": "samples/historical.jpg"
-  },
-  "desert_lone": {
-   "prompt": "Cinematic photorealistic film still, vertical frame. A lone robed figure in a dark cloak and turban stands on the crest of a vast sand dune at dusk, seen strictly from behind, wind blowing sand and fabric, a huge pale moon rising over endless dunes, deep teal shadows against a last band of orange light on the horizon, dust in the air, shallow depth of field, anamorphic flare, film grain. No face visible. No text, no letters, no watermark."
-  },
-  "school_night": {
-   "prompt": "Cinematic photorealistic film still, vertical frame. Night courtyard of an old Iranian high school in Tehran decorated for the Mid-Sha'ban celebration: strings of green and warm yellow lights, paper lanterns, a small stage with a microphone, rows of folding chairs. In the middle distance a grey-bearded teacher in a dark jacket stands talking with a young man in a sweater, both small in frame, three-quarter back view. Warm festive bokeh, cool blue night shadows, light haze, film grain. No text, no letters, no banners with writing, no watermark."
-  },
-  "meeting4": {
-   "prompt": "Cinematic photorealistic film still, vertical frame. Present-day Tehran, night, a warm Iranian living room lit by a single floor lamp. Four men sit in a circle on armchairs around a low table with tea glasses and a fruit bowl: a calm grey-bearded teacher in his sixties in a dark jacket and white shirt holding an old open book and speaking; a curious engineer in his thirties in a dark sweater leaning forward; a serious doctor in his fifties with glasses and arms crossed; and a dignified older man with a short white beard in a grey suit listening thoughtfully. Persian carpet, bookshelves with old volumes, teal blue shadows from the window against amber lamplight, shallow depth of field, film grain, intimate documentary mood. No text, no letters, no watermark."
   },
   "radwa": {
    "prompt": "Cinematic photorealistic film still, vertical frame. A remote rugged mountain in the Hejaz desert at dawn, Mount Radwa, its jagged dark peak half hidden in drifting mist, a small black cave mouth high on the cliff, cold blue and violet tones with a thin line of pink light, mysterious and legendary mood, dust and mist layers, film grain. No people. No text, no letters, no watermark."
   },
-  "hadith_books": {
-   "prompt": "Cinematic photorealistic film still, vertical frame. An ancient library at night: towering wooden shelves full of old leather-bound Arabic manuscripts and scrolls from many different lands, several open manuscripts on a reading desk in the foreground under a single oil lamp, warm amber pools of light, deep shadows, floating dust in light beams, shallow depth of field, film grain. No readable text in focus, no watermark."
+  "medina_gathering": {
+   "file": "samples/historical.jpg"
+  },
+  "crowd_listening": {
+   "prompt": "Seen strictly from behind: a group of men in simple seventh-century robes and turbans sitting on the sandy floor of an early mosque of palm-trunk pillars, listening, a shaft of light ahead of them, no faces visible. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
+   "ref": null
   },
   "companion_mosque": {
    "prompt": "Cinematic photorealistic film still, vertical frame. Interior of the simple early mosque of Medina in the 7th century: palm-trunk pillars, a roof of palm fronds letting thin shafts of sunlight through, a dusty floor. A companion in a cream robe and white turban sits cross-legged in the foreground, seen strictly from behind, listening; in the far background a soft brilliant glow of light where a revered figure would be, no person shown there. Warm golden haze, dust in sunbeams, film grain. No faces visible. No text, no watermark."
+  },
+  "mosque_hands": {
+   "prompt": "Close-up of an elderly man's weathered hands resting on his knee holding prayer beads, sitting on a reed mat in an early mosque of palm trunks, a beam of sunlight, face not shown. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
+   "ref": null
+  },
+  "medina_dawn": {
+   "prompt": "First light of dawn over the palm groves and mud-brick houses of ancient Medina, seen from a rooftop."
   },
   "earth_dawn": {
    "prompt": "Cinematic photorealistic film still, vertical frame. Dawn breaking over a vast landscape of old cities, rivers and mountains seen from a high cliff; golden sunlight sweeps across the land pushing away a dark storm that still covers the far edge of the horizon, rays of light through clouds, sense of hope and justice arriving, epic scale, film grain. No people in close view. No text, no watermark."
@@ -40,145 +73,111 @@
   "medina_door": {
    "prompt": "Cinematic photorealistic film still, vertical frame. A narrow mud-brick lane in 7th century Medina at early morning; a simple wooden doorway of a house glows with soft white light from inside; a veiled woman in a long dark cloak stands by the doorway, seen strictly from behind, head slightly bowed as if listening. Warm beige walls, cool shadows, palm leaves overhead, floating dust, film grain. No faces visible. No text, no watermark."
   },
-  "lamps_twelve": {
-   "prompt": "Cinematic photorealistic film still, vertical frame. A dark ancient mosque interior with a long row of exactly twelve brass oil lamps hanging from chains in a gentle curve receding into depth, the last lamp burning brightest with a soft halo, deep blue darkness around warm flames, faint geometric patterns on walls barely visible, floating dust, film grain. No people. No text, no letters, no watermark."
-  },
-  "rope_light": {
-   "prompt": "Cinematic photorealistic film still, vertical frame. A thick braided rope made of glowing golden light descends from a break in dark storm clouds down to a desert plain at night; several people seen from behind, small in frame, reach up and grasp it, their robes blowing in the wind; sparks of light drift upward, deep blue night with warm gold glow, epic and spiritual mood, film grain. No faces visible. No text, no watermark."
-  },
-  "cu_hooshyar": {
-   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). Close-up of the grey-bearded man in the dark jacket and white shirt holding an open book, calm kind expression, warm lamp light, living-room bokeh behind. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
-   "ref": "meeting4"
-  },
-  "cu_mohandes": {
-   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). Close-up of the young man with short black hair in the black sweater, curious and slightly doubtful expression, warm lamp light, bookshelf bokeh. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
-   "ref": "meeting4"
-  },
-  "cu_doctor": {
-   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). Close-up of the man with glasses and grey hair in the dark navy jacket, arms crossed, serious thoughtful expression, warm lamp light. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
-   "ref": "meeting4"
-  },
-  "cu_fahimi": {
-   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). Close-up of the elderly man with white beard in the grey suit, polite but sceptical expression, warm lamp light. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
-   "ref": "meeting4"
-  },
-  "school_teacher": {
-   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). The grey-bearded man in the dark jacket standing at night in a festive old Iranian school courtyard with strings of green and warm yellow lights, medium shot, talking kindly. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
-   "ref": "meeting4"
-  },
-  "school_young": {
-   "prompt": "Same four men as in the reference image (same faces, hair, beards and clothes). The young man in the black sweater standing at night in a festive old Iranian school courtyard with strings of green and warm yellow lights, medium shot, asking a question. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
-   "ref": "meeting4"
-  },
-  "library_hands": {
-   "prompt": "Extreme close-up of an old scholar's weathered hands turning the page of an ancient hand-written manuscript by the light of a brass oil lamp, dust in the light, the script is blurred and unreadable. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
-   "ref": null
-  },
-  "scrolls_cities": {
-   "prompt": "Many ancient scrolls and leather-bound books from different lands piled on a wooden table over an old hand-drawn map, candle light, warm amber tones, writing blurred and unreadable. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
-   "ref": null
-  },
   "door_light": {
    "prompt": "Close-up of an old wooden door in a mud-brick alley of ancient Medina, golden morning light spilling through the gap, dust floating, palm shadow. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
    "ref": null
+  },
+  "lamps_twelve": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A dark ancient mosque interior with a long row of exactly twelve brass oil lamps hanging from chains in a gentle curve receding into depth, the last lamp burning brightest with a soft halo, deep blue darkness around warm flames, faint geometric patterns on walls barely visible, floating dust, film grain. No people. No text, no letters, no watermark."
   },
   "lamp_flame": {
    "prompt": "Macro close-up of one brass oil lamp flame, a long row of hanging lamps receding into dark stone arches behind in soft bokeh. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
    "ref": null
   },
-  "mosque_hands": {
-   "prompt": "Close-up of an elderly man's weathered hands resting on his knee holding prayer beads, sitting on a reed mat in an early mosque of palm trunks, a beam of sunlight, face not shown. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
-   "ref": null
-  },
-  "crowd_listening": {
-   "prompt": "Seen strictly from behind: a group of men in simple seventh-century robes and turbans sitting on the sandy floor of an early mosque of palm-trunk pillars, listening, a shaft of light ahead of them, no faces visible. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark. ",
-   "ref": null
-  },
-  "hourglass": {
-   "prompt": "An ancient brass and wood hourglass on desert sand at night, sand falling, a warm beam of light from above, dark red and amber tones."
-  },
-  "book_light": {
-   "prompt": "A closed ancient leather-bound book on a wooden lectern, a narrow beam of golden light from a high window, dust in the beam."
-  },
-  "medina_dawn": {
-   "prompt": "First light of dawn over the palm groves and mud-brick houses of ancient Medina, seen from a rooftop."
-  },
   "scroll_chain": {
    "prompt": "A long parchment scroll unrolled on a table, a thin line of golden light running along it like a chain, candle light, writing unreadable."
   },
-  "doctor_question": {
-   "prompt": "Same men as in the reference image; the clean-shaven man with glasses raising one hand as he questions, warm lamp light."
+  "school_night": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Night courtyard of an old Iranian high school in Tehran decorated for the Mid-Sha'ban celebration: strings of green and warm yellow lights, paper lanterns, a small stage with a microphone, rows of folding chairs. In the middle distance the teacher (rimless glasses, black hair, short dark beard, dark tweed jacket over a white open-collar shirt) stands talking with the young engineer (black sweater, short black hair), both small in frame, three-quarter back view. Warm festive bokeh, cool blue night shadows, light haze, film grain. No text, no letters, no banners with writing, no watermark.",
+   "refs": [
+    "candidates/hooshyar_a.jpg",
+    ".cache/refs/ref_engineer.jpg"
+   ]
   },
-  "meeting_end": {
-   "prompt": "Same four men as in the reference image; wide shot of them around the low table late at night, tea glasses, lamps."
+  "school_teacher": {
+   "prompt": "Same man as in the reference image: the teacher (rimless glasses, black hair, short dark beard, dark tweed jacket over a white open-collar shirt), standing at night in a festive old Iranian school courtyard with strings of green and warm yellow lights, medium shot, talking kindly, looking to the right. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "refs": [
+    "candidates/hooshyar_a.jpg"
+   ]
+  },
+  "school_young": {
+   "prompt": "Same young man as in the reference image: the young engineer (black sweater, short black hair), standing at night in a festive old Iranian school courtyard with strings of green and warm yellow lights, medium shot, asking a question, looking to the left. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "refs": [
+    ".cache/refs/ref_engineer.jpg"
+   ]
+  },
+  "cu_mohandes": {
+   "prompt": "Same young man as in the reference image: the young engineer (black sweater, short black hair), close-up in the same warm Tehran living room as meeting4 (floor lamp and bookshelves soft behind), leaning forward with curiosity, looking toward the left where the teacher sits off-screen. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "refs": [
+    ".cache/refs/ref_engineer.jpg"
+   ],
+   "ref": "meeting4"
+  },
+  "doctor_question": {
+   "prompt": "Same man as in the reference image: the doctor (glasses, grey hair, navy jacket over a dark shirt), in the same living room as meeting4, raising one hand as he questions, sceptical, glancing toward the left where the teacher sits off-screen, floor lamp soft behind. Cinematic photorealistic film still, vertical frame, shallow depth of field, film grain. No text, no letters, no watermark.",
+   "refs": [
+    ".cache/refs/ref_doctor.jpg"
+   ]
+  },
+  "night_doubt": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A young Iranian man in his mid-twenties with black hair, in a plain black sweater, sits alone at night by a tall window of a modern apartment, his face half-lit by the cold glow of a phone in his hand, outside the window a street strung with green and gold festival lights for a religious celebration, thoughtful and doubtful expression, teal shadows against warm bokeh. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "time_bridge": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A very old hand-written Arabic manuscript lies open on a worn modern school desk at night, a string of small warm festival lights draped beside it, one warm beam of light falls across the yellowed page, dust floating in the beam, the writing blurred and unreadable, a sense of fourteen centuries meeting the present. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "quran_light": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. An old Quran lies open on a carved wooden stand inside a simple early mud-brick mosque at dawn, a soft column of warm white light falls onto its pages from a high window, beyond it rows of worshippers in plain robes sit on reed mats seen strictly from behind, dust floating in the beam, calm and reverent mood, the writing blurred and unreadable. Shallow depth of field, film grain. No faces visible. No text, no letters, no watermark."
   }
  },
  "scenes": [
   {
    "speaker": "narrator",
-   "text": "یه سؤال ساده، که خیلیا جوابشو نمی‌دونن: باور به امام زمان، از کِی شروع شد؟",
+   "text": "اگه یکی جلوت رو بگیره و بپرسه: به مهدی ایمان داری؟ یا فقط چون از بچگی شنیدی؟ چی جواب می‌دی؟",
    "shot": {
-    "image": "manuscript_red",
+    "image": "night_doubt",
     "focal": [
-     0.6,
-     0.45
+     0.5,
+     0.42
     ],
-    "push": 0.12,
-    "seq": [
-     {
-      "image": "manuscript_red",
-      "focal": [
-       0.6,
-       0.45
-      ]
-     },
-     {
-      "image": "hourglass",
-      "focal": [
-       0.5,
-       0.55
-      ]
-     },
-     {
-      "image": "book_light",
-      "focal": [
-       0.45,
-       0.5
-      ]
-     }
-    ]
+    "push": 0.12
    },
    "style": "hook",
    "card": {
     "type": "hook",
-    "fa": "باور به امام زمان، از کِی شروع شد؟"
+    "fa": "به مهدی ایمان داری؟ یا فقط چون از بچگی شنیدی؟"
    },
    "fx": {
-    "manuscript_red": {
+    "night_doubt": {
      "vertigo": {
       "amount": 0.14
      }
     }
-   }
+   },
+   "punch": [
+    "از بچگی شنیدی"
+   ]
   },
   {
    "speaker": "narrator",
-   "text": "از زبونِ خودِ پیامبر؟ یا سال‌ها بعد، یه عده ساختنش؟",
+   "text": "آقای هوشیار یه شب همین سؤال رو شنید؛ و جوابش رو از هزار و چهارصد سال پیش آورد.",
    "shot": {
-    "image": "desert_lone",
+    "image": "time_bridge",
     "focal": [
      0.5,
      0.5
     ],
     "push": 0.08
    },
-   "tin": "light"
+   "tin": "light",
+   "punch": [
+    "هزار و چهارصد سال"
+   ]
   },
   {
    "speaker": "narrator",
    "text": "دادگسترِ جهان. قسمت اول.",
    "shot": {
-    "image": "desert_lone",
+    "image": "time_bridge",
     "focal": [
      0.5,
      0.3
@@ -196,7 +195,7 @@
   },
   {
    "speaker": "narrator",
-   "text": "شب نیمه‌شعبانه. توی یه دبیرستان جشن گرفتن، و آقای هوشیار، دبیرِ باسوادِ مدرسه، تازه حرفاشو تموم کرده.",
+   "text": "شب نیمه‌شعبان، جشنِ یه دبیرستان. آقای هوشیار، دبیرِ مدرسه، تازه حرفش تموم شده که یه مهندسِ جوون جلوش رو می‌گیره.",
    "shot": {
     "image": "school_night",
     "focal": [
@@ -210,15 +209,8 @@
       "focal": [
        0.5,
        0.6
-      ]
-     },
-     {
-      "image": "school_teacher",
-      "focal": [
-       0.5,
-       0.4
       ],
-      "w": 1
+      "w": 2
      },
      {
       "image": "school_young",
@@ -243,7 +235,10 @@
       "amount": 0.05
      }
     }
-   }
+   },
+   "punch": [
+    "مهندسِ جوون"
+   ]
   },
   {
    "speaker": "mohandes",
@@ -269,7 +264,7 @@
   },
   {
    "speaker": "mohandes",
-   "text": "از روی تحقیقه؟ یا فقط از روی تعصب ازش دفاع می‌کنید؟",
+   "text": "از روی تحقیقه؟ یا فقط تعصب؟",
    "shot": {
     "image": "school_young",
     "focal": [
@@ -292,7 +287,7 @@
   },
   {
    "speaker": "hooshyar",
-   "text": "کورکورانه نیست. با تحقیق قبولش کردم. ولی حاضرم دوباره، با هم بررسیش کنیم.",
+   "text": "کورکورانه نیست. با تحقیق قبولش کردم. ولی از سؤال نمی‌ترسم؛ بیاین دوباره بررسیش کنیم.",
    "shot": {
     "seq": [
      {
@@ -326,12 +321,12 @@
     }
    },
    "punch": [
-    "تحقیق"
+    "نمی‌ترسم"
    ]
   },
   {
    "speaker": "narrator",
-   "text": "قرار گذاشتن: شنبه‌شب، خونه‌ی آقای مهندس. دکتر امامی و آقای فهیمی هم اومدن.",
+   "text": "قرار شد شنبه‌شب، خونه‌ی مهندس. دکتر امامی و آقای فهیمی هم اومدن.",
    "shot": {
     "image": "meeting4",
     "focal": [
@@ -354,7 +349,7 @@
   },
   {
    "speaker": "doctor",
-   "text": "بعضیا نوشتن که مهدی‌باوری، اولِ اسلام اصلاً نبوده.",
+   "text": "این باور از کِی شروع شد؟ زمانِ خودِ پیامبر، یا بعدش؟",
    "shot": {
     "image": "cu_doctor",
     "focal": [
@@ -369,11 +364,14 @@
       "amp": 0.0035
      }
     }
-   }
+   },
+   "punch": [
+    "کِی"
+   ]
   },
   {
    "speaker": "doctor",
-   "text": "می‌گن نیمه‌ی دومِ قرنِ اول پیدا شد؛ وقتی یه عده گفتن محمد بن حنفیه نمرده، و توی کوه رَضوی زنده‌ست.",
+   "text": "بعضیا می‌نویسن اولِ اسلام نبوده. نیمه‌ی دومِ قرنِ اول، یه عده گفتن محمد بن حنفیه نمرده، توی کوهِ رَضوی زنده‌ست، و برمی‌گرده.",
    "shot": {
     "image": "radwa",
     "focal": [
@@ -394,12 +392,12 @@
     }
    },
    "punch": [
-    "قرنِ اول"
+    "رَضوی"
    ]
   },
   {
    "speaker": "hooshyar",
-   "text": "نه. این باور، از همون اولِ اسلام بوده.",
+   "text": "نه. این باور، از همون روزِ اول بود.",
    "shot": {
     "image": "cu_hooshyar",
     "focal": [
@@ -423,7 +421,7 @@
   },
   {
    "speaker": "hooshyar",
-   "text": "خودِ پیامبر، نه یه بار، بارها از مهدی خبر داده؛ از نشونه‌هاش، از اسمش، حتی از کُنیه‌اش.",
+   "text": "پیامبر بارها از مهدی خبر داد؛ از نشونه‌هاش، از اسمش، حتی از کُنیه‌اش.",
    "shot": {
     "image": "medina_gathering",
     "focal": [
@@ -456,12 +454,12 @@
     }
    },
    "punch": [
-    "بارها"
+    "کُنیه‌اش"
    ]
   },
   {
    "speaker": "hooshyar",
-   "text": "این حدیث‌ها هم از راهِ شیعه رسیده، هم از راهِ سنی. اون‌قدر زیاد، که به حدِ تواتر رسیده.",
+   "text": "این حدیث‌ها هم از راهِ شیعه رسیده، هم از راهِ سنی؛ اون‌قدر که به حدِ تواتر رسیده.",
    "shot": {
     "image": "hadith_books",
     "focal": [
@@ -522,7 +520,7 @@
   },
   {
    "speaker": "narrator",
-   "text": "تواتر یعنی راویانِ یه خبر اون‌قدر زیاد و پراکنده‌ان، که نمی‌شه گفت همه با هم ساختنش.",
+   "text": "یعنی راویانش اون‌قدر زیاد و پراکنده‌ان، که محاله همه با هم دروغ ساخته باشن.",
    "shot": {
     "image": "scrolls_cities",
     "focal": [
@@ -539,7 +537,7 @@
   },
   {
    "speaker": "hooshyar",
-   "text": "عبدالله بن مسعود از پیامبر نقل می‌کنه: دنیا به پایان نمی‌رسد، تا مردی از اهل‌بیتِ من که مهدی نام دارد، حکومت کند.",
+   "text": "عبدالله بن مسعود از پیامبر نقل می‌کنه: دنیا تمام نمی‌شه، تا مردی از اهل‌بیتِ من، به نامِ مهدی، حکومت کنه.",
    "shot": {
     "image": "companion_mosque",
     "focal": [
@@ -570,7 +568,7 @@
    },
    "tin": "page",
    "punch": [
-    "مهدی نام دارد"
+    "به نامِ مهدی"
    ]
   },
   {
@@ -593,7 +591,7 @@
   },
   {
    "speaker": "hooshyar",
-   "text": "زمین را از عدل و داد پر می‌کند، همان‌گونه که از ظلم و ستم پر شده باشد.",
+   "text": "زمین رو از عدل و داد پر می‌کنه، همون‌طور که از ظلم و ستم پر شده باشه.",
    "shot": {
     "image": "earth_dawn",
     "focal": [
@@ -613,23 +611,44 @@
   },
   {
    "speaker": "hooshyar",
-   "text": "یعنی مهدی برای مسلمونای اون زمان خبرِ تازه‌ای نبود. پیامبر از نشونه‌هاش حرف می‌زد.",
+   "text": "و فرمود: اخلاقش اخلاقِ منه، رفتارش رفتارِ من؛ مردم رو به آیینِ من و به کتابِ خدا برمی‌گردونه.",
    "shot": {
-    "image": "medina_gathering",
+    "image": "quran_light",
     "focal": [
-     0.3,
-     0.75
+     0.5,
+     0.5
     ],
-    "zoom": 1.4,
-    "push": 0.05
+    "push": 0.1
    },
-   "fx": {
-    "*": {
-     "orbit": {
-      "amount": -0.05
-     }
-    }
-   }
+   "card": {
+    "type": "source",
+    "fa": "بحارالانوار، ج ۵۱، ص ۷۳"
+   },
+   "tin": "light",
+   "punch": [
+    "رفتارِ من"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "هر کس قائمِ فرزندانِ منو انکار کنه، منو انکار کرده.",
+   "shot": {
+    "image": "manuscript_red",
+    "focal": [
+     0.45,
+     0.6
+    ],
+    "zoom": 1.3,
+    "push": 0.1
+   },
+   "style": "beat",
+   "card": {
+    "type": "source",
+    "fa": "بحارالانوار، ج ۵۱، ص ۷۳"
+   },
+   "punch": [
+    "انکار"
+   ]
   },
   {
    "speaker": "doctor",
@@ -660,7 +679,7 @@
   },
   {
    "speaker": "hooshyar",
-   "text": "اُمّ‌سَلَمه شنید که پیامبر فرمود: مهدی از عترتِ من، و از فرزندانِ فاطمه است.",
+   "text": "اُمّ‌سَلَمه شنید که پیامبر فرمود: مهدی از فرزندانِ فاطمه‌ست؛ نامش نامِ من، کُنیه‌اش کُنیه‌ی من.",
    "shot": {
     "image": "medina_door",
     "focal": [
@@ -691,28 +710,26 @@
   },
   {
    "speaker": "hooshyar",
-   "text": "و فرمود: نامش نامِ من است، و کُنیه‌اش کُنیه‌ی من.",
+   "text": "امام علی پرسید: مهدی از ماست یا از دیگران؟ فرمود: از ما؛ خدا دین رو با اون ختم می‌کنه.",
    "shot": {
-    "image": "medina_door",
+    "image": "book_light",
     "focal": [
-     0.5,
-     0.4
+     0.45,
+     0.5
     ],
-    "zoom": 1.5,
-    "push": 0.06
+    "push": 0.07
    },
-   "exit": {
-    "to": [
-     0.62,
-     0.45
-    ],
-    "dur": 0.55,
-    "amount": 1.1
-   }
+   "card": {
+    "type": "source",
+    "fa": "بحارالانوار، ج ۵۱، ص ۸۴"
+   },
+   "punch": [
+    "ختم"
+   ]
   },
   {
    "speaker": "hooshyar",
-   "text": "حُذیفه هم نقل کرده: امامانِ پس از من دوازده نفرند؛ نُه نفرشان از نسلِ حسین.",
+   "text": "حُذیفه هم نقل کرده: امامانِ بعد از من دوازده نفرن؛ نُه نفرشون از نسلِ حسین، و مهدیِ این امت از ماست.",
    "shot": {
     "image": "lamps_twelve",
     "focal": [
@@ -750,22 +767,9 @@
     "amount": 0.9
    },
    "punch": [
-    "دوازده نفر",
+    "دوازده نفرن",
     "نسلِ حسین"
-   ]
-  },
-  {
-   "speaker": "hooshyar",
-   "text": "و مهدیِ این امت از ماست. آنان با حق‌اند، و حق با آنان است.",
-   "shot": {
-    "image": "lamp_flame",
-    "focal": [
-     0.5,
-     0.45
-    ],
-    "zoom": 1.15,
-    "push": 0.05
-   },
+   ],
    "exit": {
     "to": [
      0.43,
@@ -775,38 +779,6 @@
     "amount": 1.4
    },
    "tout": "light"
-  },
-  {
-   "speaker": "hooshyar",
-   "text": "هر کس دامنِ آنان را بگیرد، به ریسمانِ محکمِ خدا چنگ زده است.",
-   "shot": {
-    "image": "rope_light",
-    "focal": [
-     0.5,
-     0.35
-    ],
-    "push": 0.09,
-    "drift": [
-     0,
-     -0.015
-    ]
-   },
-   "card": {
-    "type": "source",
-    "fa": "اثبات الهداة، ج ۲، ص ۵۲۶"
-   },
-   "tin": "light",
-   "enter": {
-    "to": [
-     0.5,
-     0.35
-    ],
-    "dur": 0.5,
-    "amount": 1.0
-   },
-   "punch": [
-    "ریسمانِ محکمِ خدا"
-   ]
   },
   {
    "speaker": "narrator",
@@ -830,7 +802,7 @@
   },
   {
    "speaker": "fahimi",
-   "text": "ولی آقای هوشیار، این حدیث‌ها فقط توی کتاب‌های شیعه‌ست، نه کتاب‌های معتبرِ اهل سنت.",
+   "text": "ولی آقای هوشیار، این حدیث‌ها فقط توی کتاب‌های شیعه‌ست. توی کتاب‌های معتبرِ اهل سنت، ازشون اثری نیست!",
    "shot": {
     "image": "cu_fahimi",
     "focal": [
@@ -851,12 +823,12 @@
     }
    },
    "punch": [
-    "اهل سنت"
+    "اثری نیست"
    ]
   },
   {
    "speaker": "narrator",
-   "text": "جوابِ آقای هوشیار رو، قسمتِ بعد ببینید. ذخیره کن که از دستت نره.",
+   "text": "هوشیار چی جواب داد؟ قسمتِ بعد. ذخیره کن که از دستت نره.",
    "shot": {
     "image": "meeting_end",
     "focal": [
@@ -870,5 +842,6 @@
     "fa": "قسمت بعد: احادیث مهدی در کتب اهل سنت"
    }
   }
- ]
+ ],
+ "notes": "نسخه‌ی ۳ (۱۵ دسامبر ۲۰۲۶): متن جذاب‌تر؛ قلاب حدیث «سینه‌خیز روی برف» که وسط قسمت دوباره می‌آید؛ چهره‌های جدید قسمت ۲ (هوشیار H1، فهیمی F3 بدون سبیل، مهندس و دکتر از .cache/refs). نسخه‌ی قبلی: .cache/ep01_script_v2_backup.json"
 }

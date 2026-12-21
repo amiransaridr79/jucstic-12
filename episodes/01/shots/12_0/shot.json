@@ -1,5 +1,5 @@
 {
- "duration": 4.824,
+ "duration": 3.34,
  "fps": 30,
  "size": [
   1080,
@@ -9,11 +9,11 @@
   0.5,
   0.54
  ],
- "base_zoom": 1.24,
- "push": -0.144,
+ "base_zoom": 1.14,
+ "push": 0.057,
  "drift": [
   0.0,
-  0.009
+  -0.0365
  ],
  "range": [
   0.0,
@@ -58,18 +58,10 @@
  "layers": [
   {
    "file": "../../layers/medina_gathering/filled/L0_sky.jpg",
-   "depth": 0.1
-  },
-  {
-   "file": "../../layers/medina_gathering/filled/L1_far.png",
-   "depth": 0.3
+   "depth": 0.15
   },
   {
    "file": "../../layers/medina_gathering/filled/L2_mid.png",
-   "depth": 0.6
-  },
-  {
-   "file": "../../layers/medina_gathering/filled/L3_front.png",
    "depth": 1.0
   }
  ]

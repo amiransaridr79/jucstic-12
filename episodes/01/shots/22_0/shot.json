@@ -1,5 +1,5 @@
 {
- "duration": 5.638,
+ "duration": 4.731,
  "fps": 30,
  "size": [
   1080,
@@ -7,13 +7,13 @@
  ],
  "focal": [
   0.5,
-  0.4
+  0.55
  ],
- "base_zoom": 1.16,
- "push": 0.045,
+ "base_zoom": 1.24,
+ "push": -0.13,
  "drift": [
-  0.045,
-  0.0
+  0.0,
+  0.0081
  ],
  "range": [
   0.0,
@@ -30,14 +30,6 @@
    "spread": 18,
    "layer": 0,
    "alpha": 0.2
-  },
-  "exit": {
-   "to": [
-    0.62,
-    0.45
-   ],
-   "dur": 0.55,
-   "amount": 1.1
   }
  },
  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",

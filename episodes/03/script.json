@@ -1,0 +1,641 @@
+{
+ "episode": 3,
+ "version": 1,
+ "title": "مهدی‌های دروغین",
+ "subtitle": "قسمت سوم",
+ "book_pages": "۳۹ تا ۵۱",
+ "series_nav": [
+  "آغاز عقیده به مهدی",
+  "احادیث در کتب اهل سنت",
+  "مهدی‌های دروغین",
+  "…"
+ ],
+ "images": {
+  "meeting4": {
+   "reuse_from": "02"
+  },
+  "cu_hooshyar": {
+   "reuse_from": "02"
+  },
+  "cu_doctor": {
+   "reuse_from": "02"
+  },
+  "cu_fahimi": {
+   "reuse_from": "02"
+  },
+  "meeting_end": {
+   "reuse_from": "02"
+  },
+  "medina_hand": {
+   "reuse_from": "02"
+  },
+  "cu_mohandes": {
+   "reuse_from": "01"
+  },
+  "doctor_question": {
+   "reuse_from": "01"
+  },
+  "hand_block": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Extreme close-up of a robed man's bare hand pressed flat on a rough wooden block in a torch-lit stone courtyard; blurred behind it a guard raises a long curved sword whose blade catches the firelight, dust and sparks in the air, harsh orange against deep teal shadow, tense and silent. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "false_banner": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A plain black banner with no emblem whipping in a hot desert wind on a lone pole, a dust haze, a hollow red sun low behind it, empty dunes, an eerie and untrustworthy mood. No people. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "forged_coins": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Close-up of a dark wooden table by candlelight scattered with many dull, cracked fake gold coins, and among them a single genuine gold coin that glows warmly; the fakes are clearly worthless; macro, dust floating, markings blurred and unreadable. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "kaaba_dawn": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. The Kaaba draped in its black cloth seen from the pilgrims' courtyard at first light, a few small pilgrims in white seen strictly from behind, soft golden dawn light on the white marble, a sense of ancient sacredness. No faces visible. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "elder_longing": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. An elderly man in a turban and plain cloak, seen strictly from behind and from a distance, stands on a mosque roof at dawn with his hands lifted, gazing toward the glowing horizon with longing, pale gold and blue sky, palm trees below. No face visible. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "kufa_gate": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. The gate of an early Islamic garrison city at dusk: a tired, thin crowd of robed men and women waits in the dust, watching the road, armed riders' shadows on the walls, heavy low clouds, dark amber and grey, hopeless but expectant. Faces in shadow. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "mukhtar_march": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A night march of armed riders carrying torches through the streets of an ancient Iraqi city, long shadows on the mud-brick walls, black dust and smoke, a mood of vengeance, seen from behind and from a distance, faces hidden. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "hanafiyya_silent": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A dignified middle-aged man in a plain cloak and turban sits alone on a rug in a dim mud-brick room, seen strictly from behind, while through a tall arch ahead of him a crowd outside raises their hands toward him in greeting; he does not turn around; warm window light and heavy silence. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "cradle_joy": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Interior of a modest mud-brick home in old Medina at night: women's hands (faces out of frame) lift a swaddled newborn baby toward the warm glow of an oil lamp, other hands clapping softly and a dish of dates, a mood of tender joy and hope. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "father_window": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A grey-bearded old man in a robe and turban sits in a dim room seen from behind and the side, face half in shadow, looking out a small arched window at a stormy evening sky, heavy knowing sadness, a single oil lamp. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "youth_light": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. At the end of a long dark stone corridor stands a tall youthful figure made entirely of soft radiant white-gold light, with no face and no features at all, only a glowing silhouette; beams spill across the floor, dust in the beams, awe and mystery. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "abbasid_throne": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A vast dark palace hall with towering black flags on both sides, a carved throne at the top of steps where a robed ruler sits as a pure silhouette against a bright window so no face is visible, guards in rows of shadow, cold and ruthless mood. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "tear_light": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. In a dim, quiet room in old Medina a single column of soft white light stands where a person would sit, with no body and no face, only radiance; one luminous teardrop of light falls slowly from it toward the rug; an oil lamp and dust motes, deeply sorrowful and sacred. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "pledge_stop": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. Seen strictly from behind, a crowd of robed men in a sunlit Medina courtyard raise their right hands to pledge allegiance, while at the front a bright shaft of white light falls across their path like a raised hand telling them to stop; dust and golden light, faces hidden. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "governor_hall": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A high-ceilinged governor's hall in medieval Medina, the governor a dark silhouette seated far above on a raised seat, a row of elderly scholars in turbans kneeling small in the foreground pleading with open hands, a long shaft of grey light, oppressive and solemn, faces in shadow. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "fugitive_hideout": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A robed scholar hiding in a cramped underground cellar, seen from behind and from the side, crouched beside a tiny candle, books and a travel bag beside him, torch light flickering faintly under the trapdoor above, fear and regret, deep shadows. Shallow depth of field, film grain. No text, no letters, no watermark."
+  },
+  "torches_dawn": {
+   "prompt": "Cinematic photorealistic film still, vertical frame. A wide desert plain at the edge of dawn: in the dark foreground dozens of fallen torches smoulder and die in the sand, while the real sun rises huge and golden on the horizon flooding the land with clean warm light; a sense of false lights fading before a true one. No people. Shallow depth of field, film grain. No text, no letters, no watermark."
+  }
+ },
+ "scenes": [
+  {
+   "speaker": "narrator",
+   "text": "مدینه، سالِ ۱۴۵ هجری. دستِ یه فقیهِ سرشناس روی کُنده‌ست و جلاد منتظرِ فرمان. جرمش؟ فکر کرده بود مهدی اومده!",
+   "shot": {
+    "image": "hand_block",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.12
+   },
+   "style": "hook",
+   "card": {
+    "type": "hook",
+    "fa": "نزدیک بود دستش قطع بشه، چون فکر کرد مهدی اومده!"
+   },
+   "fx": {
+    "hand_block": {
+     "vertigo": {
+      "amount": 0.14
+     }
+    }
+   },
+   "punch": [
+    "فکر کرده بود مهدی اومده"
+   ]
+  },
+  {
+   "speaker": "narrator",
+   "text": "ولی چرا یه عالِم باید این‌طور گول بخوره؟ و چرا تاریخ پُره از مهدی‌های دروغین؟",
+   "shot": {
+    "image": "false_banner",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.08
+   },
+   "tin": "light",
+   "punch": [
+    "مهدی‌های دروغین"
+   ]
+  },
+  {
+   "speaker": "narrator",
+   "text": "دادگسترِ جهان. قسمت سوم.",
+   "shot": {
+    "image": "false_banner",
+    "focal": [
+     0.5,
+     0.3
+    ],
+    "push": 0.05
+   },
+   "card": {
+    "type": "title",
+    "ar": "دادگستر جهان",
+    "fa": "قسمت سوم · مهدی‌های دروغین",
+    "en": "THE JUST RULER OF THE WORLD",
+    "dur": 2.8
+   },
+   "skip": true
+  },
+  {
+   "speaker": "narrator",
+   "text": "خونه‌ی مهندس، همون جلسه. چای‌ها سرد شده بود، ولی بحث تازه داغ شده بود.",
+   "shot": {
+    "image": "meeting4",
+    "focal": [
+     0.5,
+     0.55
+    ],
+    "push": 0.07
+   },
+   "card": {
+    "type": "title",
+    "ar": "دادگستر جهان",
+    "fa": "قسمت سوم · مهدی‌های دروغین",
+    "en": "THE JUST RULER OF THE WORLD",
+    "dur": 2.8
+   },
+   "tin": "light",
+   "fx": {
+    "*": {
+     "handheld": {
+      "amp": 0.0025
+     }
+    }
+   },
+   "punch": [
+    "داغ"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "کسی اسکناسِ تقلبی نمی‌سازه، اگه اسکناسِ اصلی وجود نداشته باشه. مهدیِ دروغین توی تاریخ زیاده؛ یعنی مهدیِ واقعی از اول مطرح بوده.",
+   "shot": {
+    "image": "cu_hooshyar",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.07,
+    "seq": [
+     {
+      "image": "cu_hooshyar",
+      "focal": [
+       0.5,
+       0.4
+      ]
+     },
+     {
+      "image": "forged_coins",
+      "focal": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "fx": {
+    "cu_hooshyar": {
+     "focus": {
+      "to": "fg",
+      "max": 7
+     }
+    }
+   },
+   "punch": [
+    "اسکناسِ تقلبی"
+   ]
+  },
+  {
+   "speaker": "mohandes",
+   "text": "یعنی مردم از همون اولِ اسلام منتظرش بودن؟",
+   "shot": {
+    "image": "cu_mohandes",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.06
+   },
+   "fx": {
+    "*": {
+     "handheld": {
+      "amp": 0.004
+     }
+    }
+   },
+   "punch": [
+    "منتظرش"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "اون‌قدر که صحابه از همین حرف می‌زدن. ابوهریره می‌گفت: میانِ رکن و مقام، با مهدی بیعت می‌شه.",
+   "shot": {
+    "image": "kaaba_dawn",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.08
+   },
+   "card": {
+    "type": "source",
+    "fa": "الملاحم و الفتن، ص ۴۶"
+   },
+   "tin": "page",
+   "punch": [
+    "بیعت"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "و طاووس می‌گفت: آرزو دارم زنده بمونم تا مهدی رو ببینم.",
+   "shot": {
+    "image": "elder_longing",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.08
+   },
+   "card": {
+    "type": "source",
+    "fa": "الملاحم و الفتن، ص ۵۴"
+   },
+   "punch": [
+    "آرزو"
+   ]
+  },
+  {
+   "speaker": "doctor",
+   "text": "پس چرا این‌همه آدم رو مهدی می‌دونستن؟",
+   "shot": {
+    "image": "cu_doctor",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.05
+   },
+   "fx": {
+    "*": {
+     "handheld": {
+      "amp": 0.0035
+     }
+    }
+   },
+   "punch": [
+    "این‌همه"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "چون مردم تشنه‌ی عدالت بودن. هر وقت ظلم بالا می‌گرفت، یکی پیدا می‌شد و می‌گفتن: شاید همینه!",
+   "shot": {
+    "image": "kufa_gate",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.08
+   },
+   "fx": {
+    "*": {
+     "orbit": {
+      "amount": 0.05
+     }
+    }
+   },
+   "punch": [
+    "شاید همینه"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "اولیش، محمد بن حنفیه؛ همون که دکتر گفت. مختار برای انتقام از قاتلانِ کربلا، اسمِ اون رو «مهدی» کرد. خودش ادعا نمی‌کرد، ولی گاهی ساکت می‌موند.",
+   "shot": {
+    "image": "mukhtar_march",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.08,
+    "seq": [
+     {
+      "image": "mukhtar_march",
+      "focal": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "image": "hanafiyya_silent",
+      "focal": [
+       0.5,
+       0.55
+      ]
+     }
+    ]
+   },
+   "card": {
+    "type": "source",
+    "fa": "تاریخ طبری، ج ۴، ص ۴۴۹"
+   },
+   "tin": "page",
+   "punch": [
+    "مختار",
+    "ساکت"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "بعدش محمد بن عبدالله بن حسن. وقتی به دنیا اومد، خانواده‌ش خوشحال شدن: اسمش محمده؛ شاید همون مهدی باشه!",
+   "shot": {
+    "image": "cradle_joy",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.08
+   },
+   "card": {
+    "type": "source",
+    "fa": "مقاتل الطالبیین، ص ۱۶۵"
+   },
+   "tin": "light",
+   "punch": [
+    "محمده"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "ولی پدرِ خودش می‌دونست مهدی نیست.",
+   "shot": {
+    "image": "father_window",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.09
+   },
+   "style": "beat",
+   "punch": [
+    "پدرِ خودش"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "یکی پرسید: محمد کِی خروج می‌کنه؟ گفت: بعد از کشته شدنِ من؛ و خودش هم کشته می‌شه. مهدیِ موعود، جوونیه بیست‌وپنج‌ساله که همه‌ی دشمنان رو نابود می‌کنه.",
+   "shot": {
+    "image": "father_window",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.09,
+    "seq": [
+     {
+      "image": "father_window",
+      "focal": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "image": "youth_light",
+      "focal": [
+       0.5,
+       0.4
+      ]
+     }
+    ]
+   },
+   "card": {
+    "type": "source",
+    "fa": "مقاتل الطالبیین، ص ۱۶۷"
+   },
+   "punch": [
+    "کشته می‌شه",
+    "بیست‌وپنج‌ساله"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "منصورِ عباسی که شنید، گفت: محمد دروغ می‌گه؛ مهدیِ موعود، پسرِ منه!",
+   "shot": {
+    "image": "abbasid_throne",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.09
+   },
+   "card": {
+    "type": "source",
+    "fa": "مقاتل الطالبیین، ص ۱۶۲"
+   },
+   "tin": "page",
+   "punch": [
+    "پسرِ منه"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "امام صادق هر بار محمد رو می‌دید، گریه می‌کرد: مردم فکر می‌کنن اون مهدیه؛ در حالی که کشته می‌شه.",
+   "shot": {
+    "image": "tear_light",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.07
+   },
+   "card": {
+    "type": "source",
+    "fa": "مقاتل الطالبیین، ص ۱۴۲"
+   },
+   "tin": "light",
+   "punch": [
+    "گریه"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "و وقتی جمعی خواستن با محمد بیعت کنن، فرمود: دست نگه دارید! وقتِ ظهورِ مهدی هنوز نرسیده، و محمد هم مهدی نیست.",
+   "shot": {
+    "image": "pledge_stop",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.08
+   },
+   "card": {
+    "type": "source",
+    "fa": "مقاتل الطالبیین، ص ۱۴۱"
+   },
+   "punch": [
+    "مهدی نیست"
+   ]
+  },
+  {
+   "speaker": "doctor",
+   "text": "پس اون فقیهِ مدینه چی؟",
+   "shot": {
+    "image": "doctor_question",
+    "focal": [
+     0.5,
+     0.45
+    ],
+    "push": 0.05
+   },
+   "tin": "page",
+   "fx": {
+    "*": {
+     "focus": {
+      "to": "fg",
+      "max": 7
+     },
+     "handheld": {
+      "amp": 0.0035
+     }
+    }
+   },
+   "punch": [
+    "فقیهِ مدینه"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "ابن‌عجلان، فقیهِ مدینه، چون یقین داشت محمد مهدیه، همراهش خروج کرد. بعد از کشته شدنِ محمد، حکمِ قطعِ دستش رو دادن؛ بزرگانِ شهر شفاعتش کردن.",
+   "shot": {
+    "image": "governor_hall",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.08,
+    "seq": [
+     {
+      "image": "governor_hall",
+      "focal": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "image": "medina_hand",
+      "focal": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "card": {
+    "type": "source",
+    "fa": "مقاتل الطالبیین، ص ۱۹۳"
+   },
+   "punch": [
+    "قطعِ دستش"
+   ]
+  },
+  {
+   "speaker": "hooshyar",
+   "text": "یه عالمِ دیگه، عبدالله بن جعفر، می‌گفت: تا ندیدم کشته شد، شک نداشتم؛ بعد فهمیدم مهدی نیست. دیگه گول کسی رو نمی‌خورم.",
+   "shot": {
+    "image": "fugitive_hideout",
+    "focal": [
+     0.5,
+     0.5
+    ],
+    "push": 0.08
+   },
+   "card": {
+    "type": "source",
+    "fa": "مقاتل الطالبیین، ص ۱۹۵"
+   },
+   "punch": [
+    "گول کسی"
+   ]
+  },
+  {
+   "speaker": "narrator",
+   "text": "حالا معلومه چرا اون فقیه گول خورد: مردم اون‌قدر منتظرِ مهدی بودن که زود باور می‌کردن. امامان هیچ‌کدوم رو تأیید نکردن. و هر اسکناسِ تقلبی، فقط یه چیز رو ثابت می‌کنه: اسکناسِ اصلی وجود داره.",
+   "shot": {
+    "image": "torches_dawn",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "zoom": 1.15,
+    "push": 0.06
+   },
+   "card": {
+    "type": "summary"
+   },
+   "tin": "page",
+   "punch": [
+    "اسکناسِ اصلی"
+   ]
+  },
+  {
+   "speaker": "fahimi",
+   "text": "ولی آقای هوشیار، شاید این باور از یهودی‌ها و ایرانی‌ها اومده باشه!",
+   "shot": {
+    "image": "cu_fahimi",
+    "focal": [
+     0.5,
+     0.4
+    ],
+    "push": 0.05
+   },
+   "fx": {
+    "*": {
+     "focus": {
+      "to": "fg",
+      "max": 6
+     },
+     "handheld": {
+      "amp": 0.003
+     }
+    }
+   },
+   "punch": [
+    "یهودی‌ها"
+   ]
+  },
+  {
+   "speaker": "narrator",
+   "text": "یه باورِ وارداتی؟ یا وعده‌ای از خودِ پیامبر؟ جوابِ هوشیار رو قسمتِ بعد ببین. ذخیره کن که گمش نکنی.",
+   "shot": {
+    "image": "meeting_end",
+    "focal": [
+     0.5,
+     0.55
+    ],
+    "push": 0.04
+   },
+   "card": {
+    "type": "next",
+    "fa": "قسمت بعد: مهدی‌باوری از یهودی‌ها و ایرانی‌ها اومده؟"
+   }
+  }
+ ],
+ "notes": "از نیمه‌ی دوم فصل اول (ص ۳۹ تا ۴۸) و فصل «مهدی‌های غیرواقعی» (ص ۴۹ تا ۵۱). ادعای پایانی فهیمی («از یهودی‌ها و ایرانی‌ها») فقط از روی عنوان فصل بعدی کتاب (ص ۶۱: «مهدی‌گری و جهود ایرانیان») نوشته شد؛ آن صفحه‌ها هنوز خوانده نشده‌اند. بخش «احادیث مجعول» (ص ۵۲ تا ۵۴: پرچم‌های سیاه خراسان و حدیث‌های ساختگی عباسیان) برای کوتاهی کنار گذاشته شد."
+}

@@ -1,71 +1,158 @@
 {
- "duration": 6.502,
+ "duration": 4.97,
  "fps": 30,
  "size": [
   1080,
   1920
  ],
  "focal": [
-  0.5,
-  0.45
+  0.6,
+  0.4
  ],
- "base_zoom": 1.16,
- "push": 0.068,
+ "base_zoom": 1.06,
+ "push": 0.138,
  "drift": [
-  -0.0675,
-  0.0
+  0.0,
+  -0.0097
  ],
  "range": [
-  0.3852,
+  0.0,
   1.0
  ],
- "t_offset": 4.074,
+ "t_offset": 0.0,
  "fx": {
   "flicker": {
+   "layer": 1,
+   "alpha": 0.55,
    "lights": [
     [
-     0.43,
-     0.6,
-     0.14
+     0.16,
+     0.36,
+     0.09,
+     0.2
     ],
     [
+     0.24,
+     0.4,
+     0.08,
+     0.45
+    ],
+    [
+     0.31,
+     0.44,
+     0.075,
+     0.7
+    ],
+    [
+     0.37,
+     0.47,
+     0.07,
+     0.95
+    ],
+    [
+     0.42,
+     0.5,
+     0.065,
+     1.2
+    ],
+    [
+     0.47,
+     0.52,
+     0.06,
+     1.45
+    ],
+    [
+     0.51,
+     0.54,
+     0.055,
+     1.7
+    ],
+    [
+     0.55,
+     0.555,
+     0.05,
+     1.95
+    ],
+    [
+     0.59,
+     0.57,
+     0.045,
+     2.2
+    ],
+    [
+     0.62,
+     0.58,
+     0.04,
+     2.45
+    ],
+    [
+     0.65,
+     0.59,
+     0.035,
+     2.7
+    ],
+    [
+     0.69,
      0.6,
-     0.48,
-     0.06
+     0.03,
+     2.95
     ]
-   ],
-   "layer": -1,
-   "alpha": 0.55
+   ]
   },
-  "exit": {
+  "enter": {
    "to": [
-    0.43,
-    0.6
+    0.6,
+    0.4
    ],
-   "dur": 0.55,
-   "amount": 1.4
+   "dur": 0.5,
+   "amount": 0.9
   }
  },
  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
  "dust": {
-  "count": 230,
+  "count": 200,
   "color": [
    255,
-   222,
-   175
+   214,
+   150
   ],
   "speed": [
-   0.012,
-   -0.006
+   0.008,
+   -0.008
+  ]
+ },
+ "sun": {
+  "screen": true,
+  "pos": [
+   0.55,
+   0.45
+  ],
+  "radius": 0.5,
+  "color": [
+   255,
+   180,
+   90
+  ],
+  "alpha": [
+   0.08,
+   0.26
   ]
  },
  "layers": [
   {
-   "file": "../../layers/lamp_flame/L0_sky.jpg",
-   "depth": 0.15
+   "file": "../../layers/lamps_twelve/filled/L0_sky.jpg",
+   "depth": 0.1
   },
   {
-   "file": "../../layers/lamp_flame/L2_mid.png",
+   "file": "../../layers/lamps_twelve/filled/L1_far.png",
+   "depth": 0.3
+  },
+  {
+   "file": "../../layers/lamps_twelve/filled/L2_mid.png",
+   "depth": 0.6
+  },
+  {
+   "file": "../../layers/lamps_twelve/filled/L3_front.png",
    "depth": 1.0
   }
  ]

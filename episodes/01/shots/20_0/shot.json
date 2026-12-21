@@ -1,19 +1,19 @@
 {
- "duration": 4.44,
+ "duration": 4.729,
  "fps": 30,
  "size": [
   1080,
   1920
  ],
  "focal": [
-  0.5,
-  0.45
+  0.45,
+  0.6
  ],
- "base_zoom": 1.16,
- "push": 0.06,
+ "base_zoom": 1.06,
+ "push": 0.172,
  "drift": [
-  -0.06,
-  0.0
+  0.0,
+  -0.0122
  ],
  "range": [
   0.0,
@@ -21,34 +21,55 @@
  ],
  "t_offset": 0.0,
  "fx": {
-  "focus": {
-   "to": "fg",
-   "max": 7
-  },
   "handheld": {
-   "amp": 0.0035
+   "amp": 0.003
   }
  },
- "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/5",
  "dust": {
-  "count": 230,
+  "count": 260,
   "color": [
    255,
-   222,
-   175
+   170,
+   150
   ],
   "speed": [
-   0.012,
-   -0.006
+   0.01,
+   -0.012
+  ]
+ },
+ "sun": {
+  "screen": true,
+  "pos": [
+   0.3,
+   0.3
+  ],
+  "radius": 0.7,
+  "color": [
+   255,
+   120,
+   100
+  ],
+  "alpha": [
+   0.1,
+   0.3
   ]
  },
  "layers": [
   {
-   "file": "../../layers/doctor_question/L0_sky.jpg",
-   "depth": 0.15
+   "file": "../../layers/manuscript_red/filled/L0_sky.jpg",
+   "depth": 0.1
   },
   {
-   "file": "../../layers/doctor_question/L2_mid.png",
+   "file": "../../layers/manuscript_red/filled/L1_far.png",
+   "depth": 0.3
+  },
+  {
+   "file": "../../layers/manuscript_red/filled/L2_mid.png",
+   "depth": 0.6
+  },
+  {
+   "file": "../../layers/manuscript_red/filled/L3_front.png",
    "depth": 1.0
   }
  ]

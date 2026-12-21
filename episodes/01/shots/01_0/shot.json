@@ -1,19 +1,19 @@
 {
- "duration": 2.295,
+ "duration": 8.624,
  "fps": 30,
  "size": [
   1080,
   1920
  ],
  "focal": [
-  0.6,
-  0.45
+  0.5,
+  0.42
  ],
  "base_zoom": 1.2,
- "push": 0.213,
+ "push": 0.236,
  "drift": [
   0.0,
-  -0.015
+  -0.0166
  ],
  "range": [
   0.0,
@@ -21,58 +21,30 @@
  ],
  "t_offset": 0.0,
  "fx": {
-  "handheld": {
-   "amp": 0.003
-  },
   "vertigo": {
    "amount": 0.14
   }
  },
- "grade": "noise=alls=7:allf=t+u,vignette=PI/5",
+ "grade": "format=gray,format=rgb24,colorchannelmixer=rr=1:rg=0:rb=0:gr=0.13:gg=0:gb=0:br=0.08:bg=0:bb=0,eq=contrast=1.25:brightness=0.03,noise=alls=7:allf=t+u,vignette=PI/4",
  "dust": {
-  "count": 260,
+  "count": 230,
   "color": [
    255,
-   170,
-   150
+   222,
+   175
   ],
   "speed": [
-   0.01,
-   -0.012
-  ]
- },
- "sun": {
-  "screen": true,
-  "pos": [
-   0.3,
-   0.3
-  ],
-  "radius": 0.7,
-  "color": [
-   255,
-   120,
-   100
-  ],
-  "alpha": [
-   0.1,
-   0.3
+   0.012,
+   -0.006
   ]
  },
  "layers": [
   {
-   "file": "../../layers/manuscript_red/filled/L0_sky.jpg",
-   "depth": 0.1
+   "file": "../../layers/night_doubt/filled/L0_sky.jpg",
+   "depth": 0.15
   },
   {
-   "file": "../../layers/manuscript_red/filled/L1_far.png",
-   "depth": 0.3
-  },
-  {
-   "file": "../../layers/manuscript_red/filled/L2_mid.png",
-   "depth": 0.6
-  },
-  {
-   "file": "../../layers/manuscript_red/filled/L3_front.png",
+   "file": "../../layers/night_doubt/filled/L2_mid.png",
    "depth": 1.0
   }
  ]

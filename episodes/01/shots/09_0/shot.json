@@ -1,5 +1,5 @@
 {
- "duration": 4.776,
+ "duration": 5.345,
  "fps": 30,
  "size": [
   1080,
@@ -9,11 +9,11 @@
   0.5,
   0.4
  ],
- "base_zoom": 1.14,
- "push": 0.084,
+ "base_zoom": 1.16,
+ "push": 0.054,
  "drift": [
-  0.0,
-  -0.054
+  0.054,
+  0.0
  ],
  "range": [
   0.0,
@@ -40,11 +40,11 @@
  },
  "layers": [
   {
-   "file": "../../layers/cu_doctor/L0_sky.jpg",
+   "file": "../../layers/cu_doctor/filled/L0_sky.jpg",
    "depth": 0.15
   },
   {
-   "file": "../../layers/cu_doctor/L2_mid.png",
+   "file": "../../layers/cu_doctor/filled/L2_mid.png",
    "depth": 1.0
   }
  ]

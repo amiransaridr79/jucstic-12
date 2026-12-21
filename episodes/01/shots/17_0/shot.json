@@ -1,5 +1,5 @@
 {
- "duration": 4.584,
+ "duration": 4.519,
  "fps": 30,
  "size": [
   1080,
@@ -9,11 +9,11 @@
   0.6,
   0.4
  ],
- "base_zoom": 1.06,
- "push": 0.191,
+ "base_zoom": 1.24,
+ "push": -0.162,
  "drift": [
   0.0,
-  -0.0135
+  0.0101
  ],
  "range": [
   0.0,
@@ -55,11 +55,11 @@
  },
  "layers": [
   {
-   "file": "../../layers/medina_dawn/L0_sky.jpg",
+   "file": "../../layers/medina_dawn/filled/L0_sky.jpg",
    "depth": 0.15
   },
   {
-   "file": "../../layers/medina_dawn/L2_mid.png",
+   "file": "../../layers/medina_dawn/filled/L2_mid.png",
    "depth": 1.0
   }
  ]

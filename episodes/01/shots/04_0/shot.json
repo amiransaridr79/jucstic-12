@@ -1,5 +1,5 @@
 {
- "duration": 3.461,
+ "duration": 7.856,
  "fps": 30,
  "size": [
   1080,
@@ -9,11 +9,11 @@
   0.5,
   0.6
  ],
- "base_zoom": 1.14,
- "push": 0.07,
+ "base_zoom": 1.24,
+ "push": -0.162,
  "drift": [
   0.0,
-  -0.045
+  0.0101
  ],
  "range": [
   0.0,
@@ -53,18 +53,10 @@
  "layers": [
   {
    "file": "../../layers/school_night/filled/L0_sky.jpg",
-   "depth": 0.1
-  },
-  {
-   "file": "../../layers/school_night/filled/L1_far.png",
-   "depth": 0.3
+   "depth": 0.15
   },
   {
    "file": "../../layers/school_night/filled/L2_mid.png",
-   "depth": 0.6
-  },
-  {
-   "file": "../../layers/school_night/filled/L3_front.png",
    "depth": 1.0
   }
  ]

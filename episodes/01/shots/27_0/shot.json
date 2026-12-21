@@ -1,5 +1,5 @@
 {
- "duration": 7.038,
+ "duration": 6.606,
  "fps": 30,
  "size": [
   1080,
@@ -7,13 +7,13 @@
  ],
  "focal": [
   0.5,
-  0.4
+  0.55
  ],
- "base_zoom": 1.16,
- "push": 0.058,
+ "base_zoom": 1.14,
+ "push": 0.063,
  "drift": [
-  0.0578,
-  0.0
+  0.0,
+  -0.0405
  ],
  "range": [
   0.0,
@@ -21,12 +21,21 @@
  ],
  "t_offset": 0.0,
  "fx": {
-  "focus": {
-   "to": "fg",
-   "max": 6
-  },
-  "handheld": {
-   "amp": 0.003
+  "flicker": {
+   "lights": [
+    [
+     0.56,
+     0.49,
+     0.08
+    ],
+    [
+     0.88,
+     0.5,
+     0.07
+    ]
+   ],
+   "layer": 0,
+   "alpha": 0.4
   }
  },
  "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
@@ -44,11 +53,11 @@
  },
  "layers": [
   {
-   "file": "../../layers/cu_fahimi/L0_sky.jpg",
+   "file": "../../layers/meeting_end/filled/L0_sky.jpg",
    "depth": 0.15
   },
   {
-   "file": "../../layers/cu_fahimi/L2_mid.png",
+   "file": "../../layers/meeting_end/filled/L2_mid.png",
    "depth": 1.0
   }
  ]

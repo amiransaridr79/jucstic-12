@@ -1,19 +1,19 @@
 {
- "duration": 2.295,
+ "duration": 12.481,
  "fps": 30,
  "size": [
   1080,
   1920
  ],
  "focal": [
-  0.45,
+  0.5,
   0.5
  ],
- "base_zoom": 1.24,
- "push": -0.2,
+ "base_zoom": 1.2,
+ "push": 0.287,
  "drift": [
   0.0,
-  0.0125
+  -0.0203
  ],
  "range": [
   0.0,
@@ -21,15 +21,8 @@
  ],
  "t_offset": 0.0,
  "fx": {
-  "rays": {
-   "origin": [
-    0.97,
-    0.02
-   ],
-   "dir": 122,
-   "spread": 16,
-   "layer": 0,
-   "alpha": 0.32
+  "vertigo": {
+   "amount": 0.14
   }
  },
  "grade": "format=gray,format=rgb24,colorchannelmixer=rr=1:rg=0:rb=0:gr=0.13:gg=0:gb=0:br=0.08:bg=0:bb=0,eq=contrast=1.25:brightness=0.03,noise=alls=7:allf=t+u,vignette=PI/4",
@@ -47,11 +40,11 @@
  },
  "layers": [
   {
-   "file": "../../layers/book_light/L0_sky.jpg",
+   "file": "../../layers/hand_block/L0_sky.jpg",
    "depth": 0.15
   },
   {
-   "file": "../../layers/book_light/L2_mid.png",
+   "file": "../../layers/hand_block/L2_mid.png",
    "depth": 1.0
   }
  ]

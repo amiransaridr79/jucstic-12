@@ -1,5 +1,5 @@
 {
- "duration": 4.805,
+ "duration": 4.764,
  "fps": 30,
  "size": [
   1080,
@@ -9,11 +9,11 @@
   0.5,
   0.5
  ],
- "base_zoom": 1.14,
- "push": 0.063,
+ "base_zoom": 1.16,
+ "push": 0.041,
  "drift": [
-  0.0,
-  -0.0405
+  0.0405,
+  0.0
  ],
  "range": [
   0.0,
@@ -35,11 +35,11 @@
  },
  "layers": [
   {
-   "file": "../../layers/mosque_hands/L0_sky.jpg",
+   "file": "../../layers/mosque_hands/filled/L0_sky.jpg",
    "depth": 0.15
   },
   {
-   "file": "../../layers/mosque_hands/L2_mid.png",
+   "file": "../../layers/mosque_hands/filled/L2_mid.png",
    "depth": 1.0
   }
  ]
