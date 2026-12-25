@@ -1,0 +1,46 @@
+{
+ "duration": 8.135,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.51,
+  0.63
+ ],
+ "base_zoom": 1.06,
+ "push": 0.109,
+ "drift": [
+  0.0,
+  -0.0077
+ ],
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
+ "dust": {
+  "count": 230,
+  "color": [
+   255,
+   222,
+   175
+  ],
+  "speed": [
+   0.012,
+   -0.006
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/hillside_alley/filled/L0_sky.jpg",
+   "depth": 0.15
+  },
+  {
+   "file": "../../layers/hillside_alley/filled/L2_mid.png",
+   "depth": 1.0
+  }
+ ]
+}

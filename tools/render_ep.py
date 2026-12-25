@@ -621,28 +621,38 @@ def card_image(card, text):
         im.alpha_composite(panel((w, 100), 50, INK + (220,), GOLD, 4), ((W - w) // 2, Y0))
         put(d, txt, f, W / 2, Y0 + 16, GOLD)
     elif t == "arabic":
-        f = ImageFont.truetype(NASKH, 80)
-        lines = wrap(d, card["ar"], f, W - 220)
-        ph = len(lines) * 150 + 150
+        compact = card.get("compact", False)
+        f = ImageFont.truetype(NASKH, 52 if compact else 80)
+        lines = wrap(d, card["ar"], f, W - (160 if compact else 220))
+        step = 90 if compact else 150
+        ph = len(lines) * step + (106 if compact else 150)
         im.alpha_composite(panel((W - 100, ph), 40, INK + (225,), GOLD, 4), (50, Y0))
-        yy = Y0 + 40
+        yy = Y0 + (15 if compact else 40)
         for ln in lines:
-            put(d, ln, f, W / 2, yy, GOLD, 0); yy += 150
+            put(d, ln, f, W / 2, yy, GOLD, 0); yy += step
         put(d, card["fa"].translate(FA), font("Medium", 40), W / 2, yy + 10, (210, 210, 220))
     elif t == "summary":
         tail = text.split(":", 1)[-1]
-        pts = [re.sub(r"^و\s+", "", p.strip().rstrip(".")) for p in tail.split("،")]
-        f = font("Bold", 64)
-        rows = [wrap(d, p, f, W - 300) for p in pts]
-        ph = sum(len(r) * 96 + 44 for r in rows) + 80
+        pts = card.get("points") or [re.sub(r"^و\s+", "", p.strip().rstrip(".")) for p in tail.split("،")]
+        compact = card.get("compact", False)
+        f = font("Bold", 49 if compact else 64)
+        rows = [wrap(d, p, f, W - (240 if compact else 300)) for p in pts]
+        step, gap = (79, 22) if compact else (96, 44)
+        ph = sum(len(r) * step + gap for r in rows) + 80
         im.alpha_composite(panel((W - 100, ph), 40, INK + (225,), GOLD, 4), (50, Y0))
         yy = Y0 + 44
         for r in rows:
             d.ellipse([W - 140, yy + 30, W - 106, yy + 64], fill=GOLD)
             for ln in r:
                 d.text((W - 170 - tw(d, ln, f), yy), ln, font=f, fill=IVORY, direction="rtl", language="fa")
-                yy += 96
-            yy += 44
+                yy += step
+            yy += gap
+    elif t == "next" and card.get("compact"):
+        im.alpha_composite(panel((W - 100, 340), 40, INK + (225,), GOLD, 4), (50, Y0))
+        put(d, "ذخیره کن", font("Black", 84), W / 2, Y0 + 12, GOLD)
+        put(d, "تا قسمت بعد رو از دست ندی", font("Medium", 44), W / 2, Y0 + 135, IVORY)
+        d.line([(210, Y0 + 218), (W - 210, Y0 + 218)], fill=GOLD, width=3)
+        put(d, card["fa"], font("Bold", 47), W / 2, Y0 + 238, IVORY)
     elif t == "next":
         im.alpha_composite(panel((W - 100, 640), 44, INK + (225, ), GOLD, 4), (50, Y0))
         put(d, "ذخیره کن", font("Black", 140), W / 2, Y0 + 40, GOLD, 5, INK)

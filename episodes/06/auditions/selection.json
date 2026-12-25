@@ -1,0 +1,67 @@
+{
+    "selected":  {
+                     "narrator":  {
+                                      "option":  1,
+                                      "source":  "narrator_01_3",
+                                      "scenes":  [
+                                                     1,
+                                                     2,
+                                                     4,
+                                                     24,
+                                                     26
+                                                 ]
+                                  },
+                     "hooshyar":  {
+                                      "option":  1,
+                                      "source":  "hooshyar_07_2",
+                                      "scenes":  [
+                                                     7,
+                                                     8,
+                                                     10,
+                                                     11
+                                                 ],
+                                      "approved_additional":  {
+                                                                  "hooshyar_13_1":  [
+                                                                                        13,
+                                                                                        14,
+                                                                                        15,
+                                                                                        16
+                                                                                    ],
+                                                                  "hooshyar_17_1":  [
+                                                                                        17,
+                                                                                        18
+                                                                                    ],
+                                                                  "hooshyar_21_1":  [
+                                                                                        21,
+                                                                                        22,
+                                                                                        23
+                                                                                    ]
+                                                              }
+                                  },
+                     "mohandes":  {
+                                      "option":  3,
+                                      "source":  "mohandes_09_1",
+                                      "scenes":  [
+                                                     9,
+                                                     19
+                                                 ]
+                                  },
+                     "doctor":  {
+                                    "option":  1,
+                                    "source":  "doctor_12_2",
+                                    "scenes":  [
+                                                   12
+                                               ]
+                                },
+                     "fahimi":  {
+                                    "option":  1,
+                                    "source":  "fahimi_05_2",
+                                    "scenes":  [
+                                                   5,
+                                                   6,
+                                                   20,
+                                                   25
+                                               ]
+                                }
+                 }
+}

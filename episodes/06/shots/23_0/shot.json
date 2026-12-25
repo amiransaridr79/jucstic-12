@@ -1,0 +1,46 @@
+{
+ "duration": 10.024,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.52,
+  0.33
+ ],
+ "base_zoom": 1.24,
+ "push": -0.186,
+ "drift": [
+  0.0,
+  0.0116
+ ],
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/5",
+ "dust": {
+  "count": 230,
+  "color": [
+   255,
+   222,
+   175
+  ],
+  "speed": [
+   0.012,
+   -0.006
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/earth_light/filled/L0_sky.jpg",
+   "depth": 0.15
+  },
+  {
+   "file": "../../layers/earth_light/filled/L2_mid.png",
+   "depth": 1.0
+  }
+ ]
+}

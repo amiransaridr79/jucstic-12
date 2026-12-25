@@ -1,0 +1,676 @@
+{
+  "episode": 6,
+  "version": 1,
+  "title": "قرآن و مهدویت",
+  "subtitle": "قسمت ششم",
+  "book_pages": "۶۸ و ۶۹",
+  "series_nav": [
+    "مهدی در دین‌های دیگر",
+    "قرآن و مهدویت",
+    "نبوت عامه و امامت"
+  ],
+  "images": {
+    "quran_rehal": {
+      "file": "quran_rehal.jpg"
+    },
+    "earth_sunrise": {
+      "file": "earth_sunrise.jpg"
+    },
+    "meeting4": {
+      "reuse_from": "05"
+    },
+    "fahimi_question": {
+      "reuse_from": "02"
+    },
+    "quran_table": {
+      "file": "quran_table.jpg"
+    },
+    "cu_hooshyar": {
+      "reuse_from": "05"
+    },
+    "library_lamp": {
+      "file": "library_lamp.jpg"
+    },
+    "cu_mohandes": {
+      "reuse_from": "05"
+    },
+    "hooshyar_book": {
+      "reuse_from": "05"
+    },
+    "earth_globe": {
+      "file": "earth_globe.jpg"
+    },
+    "cu_doctor": {
+      "reuse_from": "05"
+    },
+    "war_city": {
+      "file": "war_city.jpg"
+    },
+    "family_shelter": {
+      "file": "family_shelter.jpg"
+    },
+    "peace_park": {
+      "file": "peace_park.jpg"
+    },
+    "hillside_alley": {
+      "file": "hillside_alley.jpg"
+    },
+    "hope_rooftop": {
+      "file": "hope_rooftop.jpg"
+    },
+    "mecca_dawn": {
+      "file": "mecca_dawn.jpg"
+    },
+    "cu_fahimi": {
+      "reuse_from": "05"
+    },
+    "green_future": {
+      "file": "green_future.jpg"
+    },
+    "earth_light": {
+      "file": "earth_light.jpg"
+    },
+    "quran_hadith": {
+      "file": "quran_hadith.jpg"
+    },
+    "meeting_end": {
+      "reuse_from": "05"
+    }
+  },
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "text": "شش هزار و دویست و سی و شش آیه... ولی حتی یک بار هم اسم مهدی توی قرآن نیومده!",
+      "shot": {
+        "image": "quran_rehal",
+        "focal": [
+          0.5,
+          0.55
+        ]
+      },
+      "card": {
+        "type": "hook",
+        "fa": "۶۲۳۶ آیه… حتی یک بار هم اسم مهدی نیومده؟"
+      },
+      "style": "hook",
+      "fx": {
+        "*": {
+          "vertigo": {
+            "amount": 0.1
+          }
+        }
+      },
+      "punch": [
+        ""
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "پس چرا باید به ظهور کسی ایمان داشته باشیم، که قراره تمام دنیا رو تغییر بده، اما قرآن حتی اسمش رو هم نگفته؟",
+      "shot": {
+        "image": "earth_sunrise",
+        "focal": [
+          0.4,
+          0.42
+        ],
+        "grade": "none"
+      },
+      "tin": "light",
+      "punch": [
+        "ظهور"
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "دادگسترِ جهان. قسمت ششم.",
+      "shot": {
+        "image": "meeting4",
+        "focal": [
+          0.5,
+          0.52
+        ]
+      },
+      "card": {
+        "type": "title",
+        "ar": "دادگستر جهان",
+        "fa": "قسمت ششم · قرآن و مهدویت",
+        "en": "THE JUST RULER OF THE WORLD",
+        "dur": 2.8
+      },
+      "skip": true,
+      "punch": [
+        ""
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "بحث به جای حساسی رسیده بود. آقای فهیمی این بار، خودِ قرآن رو وسط کشید.",
+      "shot": {
+        "image": "meeting4",
+        "focal": [
+          0.5,
+          0.55
+        ]
+      },
+      "card": {
+        "type": "title",
+        "ar": "دادگستر جهان",
+        "fa": "قسمت ششم · قرآن و مهدویت",
+        "en": "THE JUST RULER OF THE WORLD",
+        "dur": 2.8
+      },
+      "tin": "light",
+      "punch": [
+        "قرآن"
+      ]
+    },
+    {
+      "speaker": "fahimi",
+      "text": "آقای هوشیار، اگه داستان مهدی حقیقت داشت، حتماً باید یه جایی توی قرآن ازش حرف زده می‌شد.",
+      "shot": {
+        "image": "fahimi_question",
+        "focal": [
+          0.61,
+          0.46
+        ]
+      },
+      "fx": {
+        "*": {
+          "handheld": {
+            "amp": 0.0035
+          }
+        }
+      },
+      "punch": [
+        "حقیقت"
+      ]
+    },
+    {
+      "speaker": "fahimi",
+      "text": "در صورتی که حتی لفظِ مهدی هم توی قرآن دیده نمی‌شه!",
+      "shot": {
+        "image": "quran_table",
+        "focal": [
+          0.51,
+          0.56
+        ],
+        "motion": 0.68
+      },
+      "punch": [
+        "مهدی"
+      ]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "اولاً، مگه لازمه هر حقیقتی، با تمام جزئیات و مشخصاتش، توی قرآن اومده باشه؟",
+      "shot": {
+        "image": "cu_hooshyar",
+        "focal": [
+          0.43,
+          0.42
+        ]
+      },
+      "fx": {
+        "*": {
+          "focus": {
+            "to": "fg",
+            "max": 4
+          }
+        }
+      },
+      "punch": [
+        "حقیقتی"
+      ]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "چه بسیار موضوعات درست و واقعی‌ای که قرآن اصلاً به جزئیاتشون نپرداخته.",
+      "shot": {
+        "image": "library_lamp",
+        "focal": [
+          0.5,
+          0.52
+        ]
+      },
+      "punch": [
+        "جزئیات"
+      ]
+    },
+    {
+      "speaker": "mohandes",
+      "text": "یعنی قرآن درباره‌ی آینده‌ی دنیا، هیچ حرفی نزده؟",
+      "shot": {
+        "image": "cu_mohandes",
+        "focal": [
+          0.49,
+          0.4
+        ]
+      },
+      "fx": {
+        "*": {
+          "handheld": {
+            "amp": 0.0035
+          }
+        }
+      },
+      "punch": [
+        "آینده"
+      ]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "اتفاقاً چندین آیه داریم که آینده‌ی دنیا رو به ما نشون می‌دن. بذارید چند نمونه‌ش رو براتون بخونم.",
+      "shot": {
+        "image": "hooshyar_book",
+        "focal": [
+          0.41,
+          0.52
+        ]
+      },
+      "tin": "page",
+      "punch": [
+        "آیه"
+      ]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "خدا توی سوره‌ی انبیا می‌فرماید: در زبور، بعد از ذکر، نوشتیم که زمین را بندگان شایسته‌ی من به ارث خواهند برد.",
+      "shot": {
+        "image": "earth_globe",
+        "focal": [
+          0.5,
+          0.55
+        ],
+        "grade": "none",
+        "motion": 0.68
+      },
+      "card": {
+        "type": "arabic",
+        "ar": "وَلَقَدْ كَتَبْنَا فِي الزَّبُورِ مِنْ بَعْدِ الذِّكْرِ أَنَّ الْأَرْضَ يَرِثُهَا عِبَادِيَ الصَّالِحُونَ",
+        "fa": "سورهٔ انبیاء، آیهٔ ۱۰۵"
+      },
+      "tin": "light",
+      "punch": [
+        "شایسته"
+      ]
+    },
+    {
+      "speaker": "doctor",
+      "text": "یعنی بالاخره یه روزی، اداره‌ی زمین به دست آدم‌های شایسته می‌افته؟",
+      "shot": {
+        "image": "cu_doctor",
+        "focal": [
+          0.58,
+          0.41
+        ]
+      },
+      "fx": {
+        "*": {
+          "handheld": {
+            "amp": 0.0035
+          }
+        }
+      },
+      "punch": [
+        "شایسته"
+      ]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "بله. حالا ببینید خدا توی سوره‌ی نور، چه وعده‌ای داده.",
+      "shot": {
+        "image": "cu_hooshyar",
+        "focal": [
+          0.42,
+          0.42
+        ]
+      },
+      "fx": {
+        "*": {
+          "focus": {
+            "to": "fg",
+            "max": 4
+          }
+        }
+      },
+      "punch": [
+        "وعده"
+      ]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "خدا به کسانی که ایمان آوردن و کارهای شایسته انجام دادن، وعده داده که اون‌ها رو در زمین به قدرت برسونه.",
+      "shot": {
+        "image": "war_city",
+        "focal": [
+          0.5,
+          0.53
+        ],
+        "grade": "none"
+      },
+      "card": {
+        "type": "arabic",
+        "ar": "وَعَدَ اللَّهُ الَّذِينَ آمَنُوا مِنْكُمْ وَعَمِلُوا الصَّالِحَاتِ لَيَسْتَخْلِفَنَّهُمْ فِي الْأَرْضِ",
+        "fa": "بخشی از سورهٔ نور، آیهٔ ۵۵"
+      },
+      "punch": [
+        "قدرت"
+      ]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "دینشون رو استوار کنه، ترسشون رو به امنیت تبدیل کنه، تا فقط خدا رو بپرستن و چیزی رو شریکش قرار ندن.",
+      "shot": {
+        "seq": [
+          {
+            "image": "family_shelter",
+            "focal": [
+              0.42,
+              0.54
+            ],
+            "motion": 0.68,
+            "w": 0.32
+          },
+          {
+            "image": "peace_park",
+            "focal": [
+              0.53,
+              0.64
+            ],
+            "grade": "none",
+            "motion": 0.68,
+            "w": 0.68
+          }
+        ]
+      },
+      "card": {
+        "type": "arabic",
+        "ar": "وَلَيُبَدِّلَنَّهُمْ مِنْ بَعْدِ خَوْفِهِمْ أَمْنًا",
+        "fa": "بخشی از سورهٔ نور، آیهٔ ۵۵"
+      },
+      "punch": [
+        "امنیت"
+      ]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "توی سوره‌ی قصص هم می‌فرماید: ما اراده کردیم بر کسانی که در زمین به ضعف کشیده شدن، منّت بذاریم.",
+      "shot": {
+        "image": "hillside_alley",
+        "focal": [
+          0.51,
+          0.63
+        ],
+        "motion": 0.68
+      },
+      "punch": [
+        "ضعف"
+      ]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "و اون‌ها رو پیشوایان و وارثان زمین قرار بدیم.",
+      "shot": {
+        "image": "hope_rooftop",
+        "focal": [
+          0.5,
+          0.53
+        ],
+        "motion": 0.68
+      },
+      "card": {
+        "type": "arabic",
+        "ar": "وَنُرِيدُ أَنْ نَمُنَّ عَلَى الَّذِينَ اسْتُضْعِفُوا فِي الْأَرْضِ وَنَجْعَلَهُمْ أَئِمَّةً وَنَجْعَلَهُمُ الْوَارِثِينَ",
+        "fa": "سورهٔ قصص، آیهٔ ۵",
+        "compact": true
+      },
+      "punch": [
+        "وارثان"
+      ]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "و توی سوره‌ی صف می‌فرماید: خدا پیامبرش رو با هدایت و دین حق فرستاد، تا اون رو بر تمام ادیان پیروز کنه، هرچند مشرکان خوششون نیاد.",
+      "shot": {
+        "image": "mecca_dawn",
+        "focal": [
+          0.5,
+          0.49
+        ]
+      },
+      "card": {
+        "type": "arabic",
+        "ar": "هُوَ الَّذِي أَرْسَلَ رَسُولَهُ بِالْهُدَىٰ وَدِينِ الْحَقِّ لِيُظْهِرَهُ عَلَى الدِّينِ كُلِّهِ وَلَوْ كَرِهَ الْمُشْرِكُونَ",
+        "fa": "سورهٔ صف، آیهٔ ۹"
+      },
+      "tin": "light",
+      "punch": [
+        "پیروز"
+      ]
+    },
+    {
+      "speaker": "mohandes",
+      "text": "ولی آقای هوشیار، یه لحظه! توی هیچ‌کدوم از این آیه‌ها که اسم مهدی نیومد!",
+      "shot": {
+        "image": "cu_mohandes",
+        "focal": [
+          0.5,
+          0.39
+        ]
+      },
+      "fx": {
+        "*": {
+          "handheld": {
+            "amp": 0.0035
+          }
+        }
+      },
+      "punch": [
+        "مهدی"
+      ]
+    },
+    {
+      "speaker": "fahimi",
+      "text": "دقیقاً! از کجا معلوم این وعده‌ها، مربوط به ظهور مهدی باشه؟",
+      "shot": {
+        "image": "cu_fahimi",
+        "focal": [
+          0.5,
+          0.4
+        ]
+      },
+      "fx": {
+        "*": {
+          "handheld": {
+            "amp": 0.0035
+          }
+        }
+      },
+      "punch": [
+        "ظهور"
+      ]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "درسته. این آیه‌ها اسم مهدی رو نگفتن. ولی به ما خبر دادن که یه روزی، قدرت و اداره‌ی زمین به دست بندگان شایسته‌ی خدا می‌افته.",
+      "shot": {
+        "image": "hooshyar_book",
+        "focal": [
+          0.4,
+          0.52
+        ]
+      },
+      "fx": {
+        "*": {
+          "focus": {
+            "to": "fg",
+            "max": 4
+          }
+        }
+      },
+      "punch": [
+        "شایسته"
+      ]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "روزی که مستضعفان پیشوای مردم می‌شن، یکتاپرستی جای شرک رو می‌گیره و دین حق در سراسر جهان پیروز می‌شه.",
+      "shot": {
+        "image": "green_future",
+        "focal": [
+          0.5,
+          0.5
+        ],
+        "grade": "none"
+      },
+      "punch": [
+        "پیروز"
+      ]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "حالا با توجه به اون همه حدیثی که از پیامبر و امامان خوندیم، این عصر درخشان، همون دوران ظهور مهدی موعوده.",
+      "shot": {
+        "image": "earth_light",
+        "focal": [
+          0.52,
+          0.33
+        ],
+        "grade": "none"
+      },
+      "tin": "light",
+      "punch": [
+        "ظهور"
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "پس طبق این کتاب، قرآن وعده‌ی آینده‌ای روشن رو داده، و پیامبر و امامان، کسی رو که این وعده به دستش محقق می‌شه، معرفی کردن.",
+      "shot": {
+        "image": "quran_hadith",
+        "focal": [
+          0.5,
+          0.56
+        ]
+      },
+      "card": {
+        "type": "summary",
+        "points": [
+          "زمین به بندگان شایسته می‌رسد.",
+          "ترس به امنیت تبدیل می‌شود.",
+          "مستضعفان به پیشوایی می‌رسند.",
+          "دین حق پیروز می‌شود."
+        ],
+        "compact": true
+      },
+      "tin": "page",
+      "punch": [
+        "روشن"
+      ]
+    },
+    {
+      "speaker": "fahimi",
+      "text": "حالا اصلاً یه سؤال دیگه! وقتی پیامبر احکام خدا رو برای مردم گفته، دیگه چه احتیاجی به وجود امام داریم؟ اونم امامی که غایبه!",
+      "shot": {
+        "image": "fahimi_question",
+        "focal": [
+          0.64,
+          0.44
+        ]
+      },
+      "fx": {
+        "*": {
+          "handheld": {
+            "amp": 0.0035
+          }
+        }
+      },
+      "punch": [
+        "امام"
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "واقعاً چرا باید امامی وجود داشته باشه؟ جواب هوشیار رو قسمت بعد ببین. ذخیره کن که گمش نکنی.",
+      "shot": {
+        "image": "meeting_end",
+        "focal": [
+          0.5,
+          0.55
+        ]
+      },
+      "card": {
+        "type": "next",
+        "fa": "قسمت بعد · چرا به امام نیاز داریم؟",
+        "compact": true
+      },
+      "punch": [
+        "امام"
+      ]
+    }
+  ],
+  "fxmap": {
+    "quran_rehal": {
+      "rays": {
+        "origin": [
+          0,
+          0.18
+        ],
+        "dir": 48,
+        "spread": 18,
+        "alpha": 0.16,
+        "layer": 0
+      }
+    },
+    "library_lamp": {
+      "flicker": {
+        "lights": [
+          [
+            0.28,
+            0.26,
+            0.09
+          ]
+        ],
+        "layer": 0,
+        "alpha": 0.19
+      }
+    },
+    "family_shelter": {
+      "flicker": {
+        "lights": [
+          [
+            0.795,
+            0.685,
+            0.058
+          ]
+        ],
+        "layer": -1,
+        "alpha": 0.4
+      }
+    },
+    "mecca_dawn": {
+      "rays": {
+        "origin": [
+          0.68,
+          0.18
+        ],
+        "dir": 100,
+        "spread": 23,
+        "alpha": 0.18,
+        "layer": 0
+      }
+    },
+    "quran_hadith": {
+      "rays": {
+        "origin": [
+          0.16,
+          0.16
+        ],
+        "dir": 60,
+        "spread": 16,
+        "alpha": 0.18,
+        "layer": 0
+      }
+    }
+  }
+}

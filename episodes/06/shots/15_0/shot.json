@@ -1,0 +1,59 @@
+{
+ "duration": 2.965,
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "focal": [
+  0.42,
+  0.54
+ ],
+ "base_zoom": 1.16,
+ "push": 0.028,
+ "drift": [
+  -0.0275,
+  0.0
+ ],
+ "range": [
+  0.0,
+  1.0
+ ],
+ "t_offset": 0.0,
+ "fx": {
+  "flicker": {
+   "lights": [
+    [
+     0.795,
+     0.685,
+     0.058
+    ]
+   ],
+   "layer": -1,
+   "alpha": 0.4
+  }
+ },
+ "grade": "noise=alls=7:allf=t+u,vignette=PI/4.5",
+ "dust": {
+  "count": 230,
+  "color": [
+   255,
+   222,
+   175
+  ],
+  "speed": [
+   0.012,
+   -0.006
+  ]
+ },
+ "layers": [
+  {
+   "file": "../../layers/family_shelter/filled/L0_sky.jpg",
+   "depth": 0.15
+  },
+  {
+   "file": "../../layers/family_shelter/filled/L2_mid.png",
+   "depth": 1.0
+  }
+ ]
+}
