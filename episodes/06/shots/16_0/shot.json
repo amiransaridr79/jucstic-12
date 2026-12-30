@@ -1,5 +1,5 @@
 {
- "duration": 8.135,
+ "duration": 10.75,
  "fps": 30,
  "size": [
   1080,
@@ -10,10 +10,10 @@
   0.63
  ],
  "base_zoom": 1.06,
- "push": 0.109,
+ "push": 0.14,
  "drift": [
   0.0,
-  -0.0077
+  -0.0099
  ],
  "range": [
   0.0,
@@ -35,12 +35,8 @@
  },
  "layers": [
   {
-   "file": "../../layers/hillside_alley/filled/L0_sky.jpg",
-   "depth": 0.15
-  },
-  {
-   "file": "../../layers/hillside_alley/filled/L2_mid.png",
-   "depth": 1.0
+   "file": "../../layers/hillside_alley/L0_sky.jpg",
+   "depth": 0.1
   }
  ]
 }

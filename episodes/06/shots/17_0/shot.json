@@ -1,5 +1,5 @@
 {
- "duration": 5.526,
+ "duration": 4.691,
  "fps": 30,
  "size": [
   1080,
@@ -35,12 +35,8 @@
  },
  "layers": [
   {
-   "file": "../../layers/hope_rooftop/filled/L0_sky.jpg",
-   "depth": 0.15
-  },
-  {
-   "file": "../../layers/hope_rooftop/filled/L2_mid.png",
-   "depth": 1.0
+   "file": "../../layers/hope_rooftop/L0_sky.jpg",
+   "depth": 0.1
   }
  ]
 }

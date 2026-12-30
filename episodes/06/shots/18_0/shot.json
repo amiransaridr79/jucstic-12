@@ -1,5 +1,5 @@
 {
- "duration": 12.574,
+ "duration": 13.867,
  "fps": 30,
  "size": [
   1080,
@@ -47,12 +47,8 @@
  },
  "layers": [
   {
-   "file": "../../layers/mecca_dawn/filled/L0_sky.jpg",
-   "depth": 0.15
-  },
-  {
-   "file": "../../layers/mecca_dawn/filled/L2_mid.png",
-   "depth": 1.0
+   "file": "../../layers/mecca_dawn/L0_sky.jpg",
+   "depth": 0.1
   }
  ]
 }

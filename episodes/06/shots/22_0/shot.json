@@ -1,5 +1,5 @@
 {
- "duration": 11.245,
+ "duration": 10.396,
  "fps": 30,
  "size": [
   1080,
@@ -10,9 +10,9 @@
   0.5
  ],
  "base_zoom": 1.16,
- "push": 0.061,
+ "push": 0.06,
  "drift": [
-  0.0608,
+  0.0601,
   0.0
  ],
  "range": [
@@ -35,12 +35,8 @@
  },
  "layers": [
   {
-   "file": "../../layers/green_future/filled/L0_sky.jpg",
-   "depth": 0.15
-  },
-  {
-   "file": "../../layers/green_future/filled/L2_mid.png",
-   "depth": 1.0
+   "file": "../../layers/green_future/L0_sky.jpg",
+   "depth": 0.1
   }
  ]
 }

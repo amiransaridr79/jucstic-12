@@ -1,5 +1,5 @@
 {
- "duration": 8.45,
+ "duration": 8.814,
  "fps": 30,
  "size": [
   1080,
@@ -10,10 +10,10 @@
   0.53
  ],
  "base_zoom": 1.24,
- "push": -0.156,
+ "push": -0.163,
  "drift": [
   0.0,
-  0.0098
+  0.0102
  ],
  "range": [
   0.0,
@@ -35,12 +35,8 @@
  },
  "layers": [
   {
-   "file": "../../layers/war_city/filled/L0_sky.jpg",
-   "depth": 0.15
-  },
-  {
-   "file": "../../layers/war_city/filled/L2_mid.png",
-   "depth": 1.0
+   "file": "../../layers/war_city/L0_sky.jpg",
+   "depth": 0.1
   }
  ]
 }

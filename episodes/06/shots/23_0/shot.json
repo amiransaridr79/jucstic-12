@@ -1,5 +1,5 @@
 {
- "duration": 10.024,
+ "duration": 9.42,
  "fps": 30,
  "size": [
   1080,
@@ -10,10 +10,10 @@
   0.33
  ],
  "base_zoom": 1.24,
- "push": -0.186,
+ "push": -0.174,
  "drift": [
   0.0,
-  0.0116
+  0.0109
  ],
  "range": [
   0.0,
@@ -35,12 +35,8 @@
  },
  "layers": [
   {
-   "file": "../../layers/earth_light/filled/L0_sky.jpg",
-   "depth": 0.15
-  },
-  {
-   "file": "../../layers/earth_light/filled/L2_mid.png",
-   "depth": 1.0
+   "file": "../../layers/earth_light/L0_sky.jpg",
+   "depth": 0.1
   }
  ]
 }
