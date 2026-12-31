@@ -1,0 +1,456 @@
+{
+  "episode": 7,
+  "version": 1,
+  "title": "نبوت عامه و امامت",
+  "subtitle": "قسمت هفتم",
+  "book_pages": "۷۰ تا ۸۳",
+  "series_nav": [
+    "قرآن و مهدویت",
+    "نبوت عامه و امامت",
+    "عالم هورقلیا و امام زمان"
+  ],
+  "images": {
+    "balance_scales": {
+      "file": "balance_scales.jpg"
+    },
+    "modern_city_night": {
+      "file": "modern_city_night.jpg"
+    },
+    "meeting4": {
+      "reuse_from": "05"
+    },
+    "fahimi_question": {
+      "reuse_from": "02"
+    },
+    "cu_hooshyar": {
+      "reuse_from": "05"
+    },
+    "courthouse_books": {
+      "file": "courthouse_books.jpg"
+    },
+    "cu_mohandes": {
+      "reuse_from": "05"
+    },
+    "soul_lantern": {
+      "file": "soul_lantern.jpg"
+    },
+    "library_lamp": {
+      "reuse_from": "06"
+    },
+    "straight_path_arch": {
+      "file": "straight_path_arch.jpg"
+    },
+    "cu_doctor": {
+      "reuse_from": "05"
+    },
+    "hooshyar_book": {
+      "reuse_from": "05"
+    },
+    "earth_globe": {
+      "reuse_from": "06"
+    },
+    "starry_desert_sky": {
+      "file": "starry_desert_sky.jpg"
+    },
+    "earth_light": {
+      "reuse_from": "06"
+    },
+    "cu_fahimi": {
+      "reuse_from": "05"
+    },
+    "quran_hadith": {
+      "reuse_from": "06"
+    },
+    "meeting_end": {
+      "reuse_from": "05"
+    }
+  },
+  "scenes": [
+    {
+      "speaker": "narrator",
+      "text": "اگه پیامبر همه‌ی احکام خدا رو گفته، پس اصلاً چرا باید یه امام همیشه روی زمین باشه؟",
+      "shot": {
+        "image": "balance_scales",
+        "focal": [0.5, 0.54]
+      },
+      "card": {
+        "type": "hook",
+        "fa": "پیامبر که همه‌چیز رو گفت… چرا بازم به امام نیاز داریم؟"
+      },
+      "style": "hook",
+      "fx": {
+        "*": {
+          "vertigo": {
+            "amount": 0.1
+          }
+        }
+      },
+      "punch": [""]
+    },
+    {
+      "speaker": "narrator",
+      "text": "اونم امامی که حتی اگه دیدنی نباشه، می‌گن زمین بدون وجودش نمی‌تونه پابرجا بمونه!",
+      "shot": {
+        "image": "earth_globe",
+        "focal": [0.5, 0.55],
+        "grade": "none"
+      },
+      "tin": "light",
+      "punch": ["پابرجا"]
+    },
+    {
+      "speaker": "narrator",
+      "text": "دادگسترِ جهان. قسمت هفتم.",
+      "shot": {
+        "image": "meeting4",
+        "focal": [0.5, 0.52]
+      },
+      "card": {
+        "type": "title",
+        "ar": "دادگستر جهان",
+        "fa": "قسمت هفتم · نبوت عامه و امامت",
+        "en": "THE JUST RULER OF THE WORLD",
+        "dur": 2.8
+      },
+      "skip": true,
+      "punch": [""]
+    },
+    {
+      "speaker": "narrator",
+      "text": "سؤال آقای فهیمی بحث رو برد به پایه‌ای‌ترین نقطه‌ی اعتقاد به امامت.",
+      "shot": {
+        "image": "meeting4",
+        "focal": [0.5, 0.55]
+      },
+      "card": {
+        "type": "title",
+        "ar": "دادگستر جهان",
+        "fa": "قسمت هفتم · نبوت عامه و امامت",
+        "en": "THE JUST RULER OF THE WORLD",
+        "dur": 2.8
+      },
+      "tin": "light",
+      "punch": ["امامت"]
+    },
+    {
+      "speaker": "fahimi",
+      "text": "وقتی پیامبران احکام خدا رو کامل بیان کردن، چه اصراری هست که حتماً یک امام زنده باشه؟ حتی اگه بگید غایبه!",
+      "shot": {
+        "image": "fahimi_question",
+        "focal": [0.61, 0.46]
+      },
+      "fx": {
+        "*": {
+          "handheld": {
+            "amp": 0.0035
+          }
+        }
+      },
+      "punch": ["غایبه"]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "همون دلیلی که فرستادن پیامبر و قانون الهی رو لازم می‌کنه، عیناً وجود امام و نگهبان قانون رو هم ایجاب می‌کنه.",
+      "shot": {
+        "image": "cu_hooshyar",
+        "focal": [0.43, 0.42]
+      },
+      "fx": {
+        "*": {
+          "focus": {
+            "to": "fg",
+            "max": 4
+          }
+        }
+      },
+      "punch": ["نگهبان"]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "ببینید، انسان تنها نمی‌تونه زندگی کنه و ناچار توی جامعه‌ست. وقتی منافع با هم گره می‌خوره، اختلاف و تعدی هم پیش میاد.",
+      "shot": {
+        "image": "modern_city_night",
+        "focal": [0.5, 0.52],
+        "grade": "none"
+      },
+      "punch": ["اختلاف"]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "برای همین، قانون بهترین گنجیه که بشر برای حفظ حقوق آدم‌ها پیدا کرده.",
+      "shot": {
+        "image": "balance_scales",
+        "focal": [0.5, 0.52]
+      },
+      "punch": ["قانون"]
+    },
+    {
+      "speaker": "mohandes",
+      "text": "خب مگه خودِ آدم‌ها نمی‌تونن قانون خوب بنویسن؟ چه نیازی به قانون پیامبران داریم؟",
+      "shot": {
+        "image": "cu_mohandes",
+        "focal": [0.49, 0.4]
+      },
+      "fx": {
+        "*": {
+          "handheld": {
+            "amp": 0.0035
+          }
+        }
+      },
+      "punch": ["قانون"]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "قانون‌های بشری چهار ایراد بزرگ دارن: دانش آدم محدوده، اثر کارهای بیرونی رو بر روح نمی‌بینه، خودخواهه و اسیر تعصبه.",
+      "shot": {
+        "image": "courthouse_books",
+        "focal": [0.5, 0.54]
+      },
+      "punch": ["محدوده"]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "چون انسان هم جسم داره هم روح، فقط آفریننده می‌دونه چه برنامه‌ای هم زندگی دنیا و هم آرامش روح رو می‌سازه.",
+      "shot": {
+        "image": "soul_lantern",
+        "focal": [0.5, 0.48],
+        "grade": "none"
+      },
+      "tin": "light",
+      "punch": ["آفریننده"]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "و برای رسوندن این قانون بی‌نقص، باید پیامبری معصوم بیاد که حقیقت رو مستقیم ببینه و خودش به حرفش عمل کنه.",
+      "shot": {
+        "image": "library_lamp",
+        "focal": [0.5, 0.52]
+      },
+      "punch": ["معصوم"]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "حالا دقیقاً همین برهان می‌گه: بعد از پیامبر هم باید یک انسان کامل و معصوم، نگهبانِ دست‌نخورده‌ی دین باقی بمونه.",
+      "shot": {
+        "image": "straight_path_arch",
+        "focal": [0.5, 0.5],
+        "grade": "none"
+      },
+      "tin": "light",
+      "punch": ["کامل"]
+    },
+    {
+      "speaker": "doctor",
+      "text": "ببخشید، مگه لازمه همه‌ی احکام توی یک نفر جمع باشه؟ اگه هر گروهی بخشی از قانون رو حفظ کنه چی؟",
+      "shot": {
+        "image": "cu_doctor",
+        "focal": [0.58, 0.41]
+      },
+      "fx": {
+        "*": {
+          "handheld": {
+            "amp": 0.0035
+          }
+        }
+      },
+      "punch": ["بخشی"]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "نه، دو اشکال داره: اول اینکه راه راست یکپارچه‌ست؛ الگوی کامل باید همه‌ی احکام رو یکجا در عمل نشون بده.",
+      "shot": {
+        "image": "cu_hooshyar",
+        "focal": [0.42, 0.42]
+      },
+      "fx": {
+        "*": {
+          "focus": {
+            "to": "fg",
+            "max": 4
+          }
+        }
+      },
+      "punch": ["یکپارچه"]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "دوم اینکه آدم‌های عادی ممکنه اشتباه کنن یا فراموش کنن. فقط نگهبان معصوم می‌تونه قانون خدا رو از تحریف حفظ کنه.",
+      "shot": {
+        "image": "courthouse_books",
+        "focal": [0.5, 0.52]
+      },
+      "punch": ["تحریف"]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "توی احادیث معتبر هم دقیقاً همین حقیقت اومده. بذارید چند نمونه از کتاب‌های خودمون براتون بخونم.",
+      "shot": {
+        "image": "hooshyar_book",
+        "focal": [0.41, 0.52]
+      },
+      "tin": "page",
+      "punch": ["احادیث"]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "از امام صادق و امام رضا پرسیدن آیا زمین بی‌امام می‌مونه؟ فرمودن: نه، اگه بی‌امام بمونه فرو می‌ره.",
+      "shot": {
+        "image": "earth_globe",
+        "focal": [0.5, 0.54],
+        "grade": "none"
+      },
+      "card": {
+        "type": "arabic",
+        "ar": "هَلْ تَبْقَى الْأَرْضُ بِغَيْرِ إِمَامٍ؟ قَالَ: لَا... إِذَنْ لَسَاخَتْ",
+        "fa": "اصول کافی، ج ۱، ص ۳۳۴"
+      },
+      "tin": "light",
+      "punch": ["فرو"]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "امام باقر هم فرمودن: نور امام توی دل مؤمنان، از خورشید روز هم تابنده‌تره.",
+      "shot": {
+        "image": "earth_light",
+        "focal": [0.52, 0.35],
+        "grade": "none"
+      },
+      "card": {
+        "type": "arabic",
+        "ar": "لَنُورُ الْإِمَامِ فِي قُلُوبِ الْمُؤْمِنِينَ أَنْوَرُ مِنَ الشَّمْسِ الْمُضِيئَةِ بِالنَّهَارِ",
+        "fa": "اصول کافی، ج ۱، ص ۳۷۲",
+        "compact": true
+      },
+      "punch": ["نور"]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "و پیامبر فرمودن: همون‌طور که ستارگان مایه‌ی امان آسمونن، اهل‌بیت من هم مایه‌ی امان اهل زمین هستن.",
+      "shot": {
+        "image": "starry_desert_sky",
+        "focal": [0.5, 0.42],
+        "grade": "none"
+      },
+      "card": {
+        "type": "source",
+        "fa": "تذکرة خواص‌الامة، ص ۱۸۲"
+      },
+      "punch": ["امان"]
+    },
+    {
+      "speaker": "hooshyar",
+      "text": "حضرت علی هم می‌فرمایند: زمین هیچ‌وقت از حجت خدا خالی نمی‌مونه؛ چه آشکار و شناخته‌شده، و چه پنهان و ناپیدا.",
+      "shot": {
+        "image": "straight_path_arch",
+        "focal": [0.5, 0.48],
+        "grade": "none"
+      },
+      "card": {
+        "type": "arabic",
+        "ar": "اللَّهُمَّ بَلَى لَا تَخْلُو الْأَرْضُ مِنْ قَائِمٍ لِلَّهِ بِحُجَّةٍ إِمَّا ظَاهِرًا مَشْهُورًا أَوْ خَائِفًا مَغْمُورًا",
+        "fa": "نهج‌البلاغه، ج ۳، خطبهٔ ۱۴۷",
+        "compact": true
+      },
+      "tin": "light",
+      "punch": ["حجت"]
+    },
+    {
+      "speaker": "fahimi",
+      "text": "پس نتیجه‌ش این می‌شه که اگه الان امامی دیده نمی‌شه، باید پنهان و غایب باشه!",
+      "shot": {
+        "image": "cu_fahimi",
+        "focal": [0.5, 0.4]
+      },
+      "fx": {
+        "*": {
+          "handheld": {
+            "amp": 0.0035
+          }
+        }
+      },
+      "punch": ["غایب"]
+    },
+    {
+      "speaker": "narrator",
+      "text": "درست همینه. چه با عقل و چه با روایت، هیچ دورانی بی‌امام نمی‌مونه؛ و چون الان ظاهر نیست، در غیبته.",
+      "shot": {
+        "image": "quran_hadith",
+        "focal": [0.5, 0.56]
+      },
+      "card": {
+        "type": "summary",
+        "points": [
+          "قانون بشری محدود و ناکافی است.",
+          "دین نیاز به نگهبان معصوم دارد.",
+          "زمین هیچ‌گاه بی‌حجت نمی‌ماند.",
+          "امام عصر امروز در غیبت است."
+        ],
+        "compact": true
+      },
+      "tin": "page",
+      "punch": ["غیبته"]
+    },
+    {
+      "speaker": "narrator",
+      "text": "اما یه نظریه می‌گه امام از دنیای مادی رفته به عالمی به اسم «هورقلیا». درسته یا نه؟ قسمت بعد رو ذخیره کن.",
+      "shot": {
+        "image": "meeting_end",
+        "focal": [0.5, 0.55]
+      },
+      "card": {
+        "type": "next",
+        "fa": "قسمت بعد · عالم هورقلیا و امام زمان",
+        "compact": true
+      },
+      "punch": ["هورقلیا"]
+    }
+  ],
+  "fxmap": {
+    "balance_scales": {
+      "rays": {
+        "origin": [0.132, 0.186],
+        "dir": 52,
+        "spread": 18,
+        "alpha": 0.18,
+        "layer": 0
+      }
+    },
+    "soul_lantern": {
+      "flicker": {
+        "lights": [
+          [0.503, 0.506, 0.08]
+        ],
+        "layer": -1,
+        "alpha": 0.35
+      }
+    },
+    "straight_path_arch": {
+      "rays": {
+        "origin": [0.491, 0.512],
+        "dir": 90,
+        "spread": 24,
+        "alpha": 0.2,
+        "layer": 0
+      }
+    },
+    "library_lamp": {
+      "flicker": {
+        "lights": [
+          [0.267, 0.364, 0.09]
+        ],
+        "layer": 0,
+        "alpha": 0.19
+      }
+    },
+    "quran_hadith": {
+      "rays": {
+        "origin": [0.16, 0.16],
+        "dir": 60,
+        "spread": 16,
+        "alpha": 0.18,
+        "layer": 0
+      }
+    }
+  }
+}
